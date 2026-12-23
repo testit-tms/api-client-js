@@ -108,6 +108,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property layer (base name: "layer")', function() {
+      // uncomment below and update the code to test the property layer
+      //var instance = new TestitApiClient.AutoTestCreateApiModel();
+      //expect(instance).to.be();
+    });
+
     it('should have the property steps (base name: "steps")', function() {
       // uncomment below and update the code to test the property steps
       //var instance = new TestitApiClient.AutoTestCreateApiModel();

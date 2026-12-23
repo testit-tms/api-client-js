@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The WorkItemLinkUrlApiResult model module.
  * @module model/WorkItemLinkUrlApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemLinkUrlApiResult {
     /**

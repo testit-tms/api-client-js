@@ -17,7 +17,7 @@ import GuidExtractionModel from './GuidExtractionModel';
 /**
  * The WorkItemExtractionModel model module.
  * @module model/WorkItemExtractionModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemExtractionModel {
     /**

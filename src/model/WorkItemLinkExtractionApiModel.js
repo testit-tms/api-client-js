@@ -18,7 +18,7 @@ import StringExtractionModel from './StringExtractionModel';
 /**
  * The WorkItemLinkExtractionApiModel model module.
  * @module model/WorkItemLinkExtractionApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemLinkExtractionApiModel {
     /**

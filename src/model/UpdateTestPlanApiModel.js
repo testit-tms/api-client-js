@@ -17,7 +17,7 @@ import TagApiModel from './TagApiModel';
 /**
  * The UpdateTestPlanApiModel model module.
  * @module model/UpdateTestPlanApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class UpdateTestPlanApiModel {
     /**
@@ -90,6 +90,12 @@ class UpdateTestPlanApiModel {
             if (data.hasOwnProperty('tags')) {
                 obj['tags'] = ApiClient.convertToType(data['tags'], [TagApiModel]);
             }
+            if (data.hasOwnProperty('url')) {
+                obj['url'] = ApiClient.convertToType(data['url'], 'String');
+            }
+            if (data.hasOwnProperty('bindDefectsToExternalIssueEnabled')) {
+                obj['bindDefectsToExternalIssueEnabled'] = ApiClient.convertToType(data['bindDefectsToExternalIssueEnabled'], 'Boolean');
+            }
         }
         return obj;
     }
@@ -143,6 +149,10 @@ class UpdateTestPlanApiModel {
             for (const item of data['tags']) {
                 TagApiModel.validateJSON(item);
             };
+        }
+        // ensure the json data is a string
+        if (data['url'] && !(typeof data['url'] === 'string' || data['url'] instanceof String)) {
+            throw new Error("Expected the field `url` to be a primitive type in the JSON string but got " + data['url']);
         }
 
         return true;
@@ -224,6 +234,18 @@ UpdateTestPlanApiModel.prototype['attributes'] = undefined;
  * @member {Array.<module:model/TagApiModel>} tags
  */
 UpdateTestPlanApiModel.prototype['tags'] = undefined;
+
+/**
+ * Url of the task-tracker issue linked to the test plan. Null leaves the existing link and the issue relation unchanged; set BindDefectsToExternalIssueEnabled to false to remove them.
+ * @member {String} url
+ */
+UpdateTestPlanApiModel.prototype['url'] = undefined;
+
+/**
+ * Indicates whether created defects are linked to the test plan external issue. Null leaves the existing setting unchanged; when set to true, Url must be specified as well; false disables the linking and removes the existing relation, and removes the linked issue Url too when Url is not specified.
+ * @member {Boolean} bindDefectsToExternalIssueEnabled
+ */
+UpdateTestPlanApiModel.prototype['bindDefectsToExternalIssueEnabled'] = undefined;
 
 
 

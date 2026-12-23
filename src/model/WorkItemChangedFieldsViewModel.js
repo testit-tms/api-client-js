@@ -19,6 +19,7 @@ import GuidChangedFieldViewModel from './GuidChangedFieldViewModel';
 import GuidNullableChangedFieldViewModel from './GuidNullableChangedFieldViewModel';
 import Int32ChangedFieldViewModel from './Int32ChangedFieldViewModel';
 import Int64ChangedFieldViewModel from './Int64ChangedFieldViewModel';
+import RelatedWorkItemChangeViewModelArrayChangedFieldViewModel from './RelatedWorkItemChangeViewModelArrayChangedFieldViewModel';
 import StringArrayChangedFieldViewModel from './StringArrayChangedFieldViewModel';
 import StringChangedFieldViewModel from './StringChangedFieldViewModel';
 import StringChangedFieldWithDiffsViewModel from './StringChangedFieldWithDiffsViewModel';
@@ -29,7 +30,7 @@ import WorkItemStepChangeViewModelArrayChangedFieldWithDiffsViewModel from './Wo
 /**
  * The WorkItemChangedFieldsViewModel model module.
  * @module model/WorkItemChangedFieldsViewModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemChangedFieldsViewModel {
     /**
@@ -161,6 +162,9 @@ class WorkItemChangedFieldsViewModel {
             if (data.hasOwnProperty('parentId')) {
                 obj['parentId'] = ApiClient.convertToType(data['parentId'], GuidNullableChangedFieldViewModel);
             }
+            if (data.hasOwnProperty('relatedWorkItems')) {
+                obj['relatedWorkItems'] = ApiClient.convertToType(data['relatedWorkItems'], RelatedWorkItemChangeViewModelArrayChangedFieldViewModel);
+            }
         }
         return obj;
     }
@@ -256,6 +260,10 @@ class WorkItemChangedFieldsViewModel {
         // validate the optional field `parentId`
         if (data['parentId']) { // data not null
           GuidNullableChangedFieldViewModel.validateJSON(data['parentId']);
+        }
+        // validate the optional field `relatedWorkItems`
+        if (data['relatedWorkItems']) { // data not null
+          RelatedWorkItemChangeViewModelArrayChangedFieldViewModel.validateJSON(data['relatedWorkItems']);
         }
 
         return true;
@@ -370,6 +378,11 @@ WorkItemChangedFieldsViewModel.prototype['entityTypeName'] = undefined;
  * @member {module:model/GuidNullableChangedFieldViewModel} parentId
  */
 WorkItemChangedFieldsViewModel.prototype['parentId'] = undefined;
+
+/**
+ * @member {module:model/RelatedWorkItemChangeViewModelArrayChangedFieldViewModel} relatedWorkItems
+ */
+WorkItemChangedFieldsViewModel.prototype['relatedWorkItems'] = undefined;
 
 
 

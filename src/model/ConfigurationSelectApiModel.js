@@ -18,7 +18,7 @@ import ConfigurationFilterApiModel from './ConfigurationFilterApiModel';
 /**
  * The ConfigurationSelectApiModel model module.
  * @module model/ConfigurationSelectApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ConfigurationSelectApiModel {
     /**

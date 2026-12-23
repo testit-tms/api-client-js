@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The WorkflowShortApiResultCountReply model module.
  * @module model/WorkflowShortApiResultCountReply
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkflowShortApiResultCountReply {
     /**

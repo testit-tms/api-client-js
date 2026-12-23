@@ -18,7 +18,7 @@ import WebHookEventTypeModel from './WebHookEventTypeModel';
 /**
  * The SearchWebhooksQueryModel model module.
  * @module model/SearchWebhooksQueryModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class SearchWebhooksQueryModel {
     /**

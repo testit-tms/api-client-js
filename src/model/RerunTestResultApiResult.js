@@ -17,7 +17,7 @@ import TestStatusShortApiResult from './TestStatusShortApiResult';
 /**
  * The RerunTestResultApiResult model module.
  * @module model/RerunTestResultApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class RerunTestResultApiResult {
     /**

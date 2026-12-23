@@ -18,7 +18,7 @@ import ConfigurationParameterValueApiModel from './ConfigurationParameterValueAp
 /**
  * The ConfigurationParameterApiModel model module.
  * @module model/ConfigurationParameterApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ConfigurationParameterApiModel {
     /**

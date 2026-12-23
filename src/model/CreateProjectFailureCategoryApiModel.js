@@ -18,7 +18,7 @@ import FailureCategory from './FailureCategory';
 /**
  * The CreateProjectFailureCategoryApiModel model module.
  * @module model/CreateProjectFailureCategoryApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class CreateProjectFailureCategoryApiModel {
     /**

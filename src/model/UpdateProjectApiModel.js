@@ -12,11 +12,13 @@
  */
 
 import ApiClient from '../ApiClient';
+import TestCaseCoverageMode from './TestCaseCoverageMode';
+import TestStrategy from './TestStrategy';
 
 /**
  * The UpdateProjectApiModel model module.
  * @module model/UpdateProjectApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class UpdateProjectApiModel {
     /**
@@ -24,10 +26,12 @@ class UpdateProjectApiModel {
      * @alias module:model/UpdateProjectApiModel
      * @param id {String} Unique ID of the project
      * @param name {String} Name of the project
+     * @param testStrategy {module:model/TestStrategy} 
+     * @param testCaseCoverageMode {module:model/TestCaseCoverageMode} 
      */
-    constructor(id, name) { 
+    constructor(id, name, testStrategy, testCaseCoverageMode) { 
         
-        UpdateProjectApiModel.initialize(this, id, name);
+        UpdateProjectApiModel.initialize(this, id, name, testStrategy, testCaseCoverageMode);
     }
 
     /**
@@ -35,9 +39,11 @@ class UpdateProjectApiModel {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj, id, name) { 
+    static initialize(obj, id, name, testStrategy, testCaseCoverageMode) { 
         obj['id'] = id;
         obj['name'] = name;
+        obj['testStrategy'] = testStrategy;
+        obj['testCaseCoverageMode'] = testCaseCoverageMode;
     }
 
     /**
@@ -65,6 +71,12 @@ class UpdateProjectApiModel {
             }
             if (data.hasOwnProperty('workflowId')) {
                 obj['workflowId'] = ApiClient.convertToType(data['workflowId'], 'String');
+            }
+            if (data.hasOwnProperty('testStrategy')) {
+                obj['testStrategy'] = ApiClient.convertToType(data['testStrategy'], TestStrategy);
+            }
+            if (data.hasOwnProperty('testCaseCoverageMode')) {
+                obj['testCaseCoverageMode'] = ApiClient.convertToType(data['testCaseCoverageMode'], TestCaseCoverageMode);
             }
         }
         return obj;
@@ -105,7 +117,7 @@ class UpdateProjectApiModel {
 
 }
 
-UpdateProjectApiModel.RequiredProperties = ["id", "name"];
+UpdateProjectApiModel.RequiredProperties = ["id", "name", "testStrategy", "testCaseCoverageMode"];
 
 /**
  * Unique ID of the project
@@ -136,6 +148,16 @@ UpdateProjectApiModel.prototype['isFavorite'] = undefined;
  * @member {String} workflowId
  */
 UpdateProjectApiModel.prototype['workflowId'] = undefined;
+
+/**
+ * @member {module:model/TestStrategy} testStrategy
+ */
+UpdateProjectApiModel.prototype['testStrategy'] = undefined;
+
+/**
+ * @member {module:model/TestCaseCoverageMode} testCaseCoverageMode
+ */
+UpdateProjectApiModel.prototype['testCaseCoverageMode'] = undefined;
 
 
 

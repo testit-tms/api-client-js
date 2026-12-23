@@ -138,6 +138,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property relatedWorkItems (base name: "relatedWorkItems")', function() {
+      // uncomment below and update the code to test the property relatedWorkItems
+      //var instance = new TestitApiClient.UpdateWorkItemApiModel();
+      //expect(instance).to.be();
+    });
+
     it('should have the property attachments (base name: "attachments")', function() {
       // uncomment below and update the code to test the property attachments
       //var instance = new TestitApiClient.UpdateWorkItemApiModel();
@@ -152,6 +158,24 @@
 
     it('should have the property parameters (base name: "parameters")', function() {
       // uncomment below and update the code to test the property parameters
+      //var instance = new TestitApiClient.UpdateWorkItemApiModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property layerName (base name: "layerName")', function() {
+      // uncomment below and update the code to test the property layerName
+      //var instance = new TestitApiClient.UpdateWorkItemApiModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property layerSource (base name: "layerSource")', function() {
+      // uncomment below and update the code to test the property layerSource
+      //var instance = new TestitApiClient.UpdateWorkItemApiModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property resetLayer (base name: "resetLayer")', function() {
+      // uncomment below and update the code to test the property resetLayer
       //var instance = new TestitApiClient.UpdateWorkItemApiModel();
       //expect(instance).to.be();
     });

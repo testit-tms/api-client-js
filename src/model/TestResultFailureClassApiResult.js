@@ -17,7 +17,7 @@ import FailureCategory from './FailureCategory';
 /**
  * The TestResultFailureClassApiResult model module.
  * @module model/TestResultFailureClassApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestResultFailureClassApiResult {
     /**

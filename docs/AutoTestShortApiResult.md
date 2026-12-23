@@ -4,10 +4,11 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**globalId** | **Number** |  | 
 **id** | **String** |  | 
 **projectId** | **String** |  | 
-**name** | **String** |  | 
 **externalId** | **String** |  | 
-**globalId** | **Number** |  | 
+**name** | **String** |  | 
+**autoTestCaseGlobalId** | **Number** |  | [optional] 
 
 

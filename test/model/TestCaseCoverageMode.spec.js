@@ -28,7 +28,6 @@
   var instance;
 
   beforeEach(function() {
-    instance = new TestitApiClient.AutoTestCaseApiModel();
   });
 
   var getProperty = function(object, getter, property) {
@@ -47,17 +46,11 @@
       object[property] = value;
   }
 
-  describe('AutoTestCaseApiModel', function() {
-    it('should create an instance of AutoTestCaseApiModel', function() {
-      // uncomment below and update the code to test AutoTestCaseApiModel
-      //var instance = new TestitApiClient.AutoTestCaseApiModel();
-      //expect(instance).to.be.a(TestitApiClient.AutoTestCaseApiModel);
-    });
-
-    it('should have the property id (base name: "id")', function() {
-      // uncomment below and update the code to test the property id
-      //var instance = new TestitApiClient.AutoTestCaseApiModel();
-      //expect(instance).to.be();
+  describe('TestCaseCoverageMode', function() {
+    it('should create an instance of TestCaseCoverageMode', function() {
+      // uncomment below and update the code to test TestCaseCoverageMode
+      //var instance = new TestitApiClient.TestCaseCoverageMode();
+      //expect(instance).to.be.a(TestitApiClient.TestCaseCoverageMode);
     });
 
   });

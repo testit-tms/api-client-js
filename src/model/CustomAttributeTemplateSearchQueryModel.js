@@ -17,7 +17,7 @@ import CustomAttributeTypesEnum from './CustomAttributeTypesEnum';
 /**
  * The CustomAttributeTemplateSearchQueryModel model module.
  * @module model/CustomAttributeTemplateSearchQueryModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class CustomAttributeTemplateSearchQueryModel {
     /**

@@ -24,7 +24,7 @@ import UserNameApiResult from './UserNameApiResult';
 /**
  * The TestPlanTestPointsSearchApiResult model module.
  * @module model/TestPlanTestPointsSearchApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPlanTestPointsSearchApiResult {
     /**

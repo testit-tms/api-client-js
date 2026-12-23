@@ -126,6 +126,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property type (base name: "type")', function() {
+      // uncomment below and update the code to test the property type
+      //var instance = new TestitApiClient.TestPlanTestPointsWorkItemSearchApiResult();
+      //expect(instance).to.be();
+    });
+
     it('should have the property name (base name: "name")', function() {
       // uncomment below and update the code to test the property name
       //var instance = new TestitApiClient.TestPlanTestPointsWorkItemSearchApiResult();

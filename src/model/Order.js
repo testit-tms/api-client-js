@@ -17,7 +17,7 @@ import ListSortDirection from './ListSortDirection';
 /**
  * The Order model module.
  * @module model/Order
- * @version 7.2.7
+ * @version 7.2.8
  */
 class Order {
     /**

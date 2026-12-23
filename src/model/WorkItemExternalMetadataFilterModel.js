@@ -17,7 +17,7 @@ import WorkItemExternalMetadataFieldFilterModel from './WorkItemExternalMetadata
 /**
  * The WorkItemExternalMetadataFilterModel model module.
  * @module model/WorkItemExternalMetadataFilterModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemExternalMetadataFilterModel {
     /**

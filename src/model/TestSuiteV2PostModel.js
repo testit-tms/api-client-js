@@ -17,7 +17,7 @@ import TestSuiteType from './TestSuiteType';
 /**
  * The TestSuiteV2PostModel model module.
  * @module model/TestSuiteV2PostModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestSuiteV2PostModel {
     /**

@@ -17,7 +17,7 @@ import ConfigurationParameterPreviewApiResult from './ConfigurationParameterPrev
 /**
  * The ConfigurationParameterPreviewApiResultReply model module.
  * @module model/ConfigurationParameterPreviewApiResultReply
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ConfigurationParameterPreviewApiResultReply {
     /**

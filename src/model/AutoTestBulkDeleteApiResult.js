@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AutoTestBulkDeleteApiResult model module.
  * @module model/AutoTestBulkDeleteApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AutoTestBulkDeleteApiResult {
     /**

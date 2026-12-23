@@ -17,7 +17,7 @@ import AIServiceModelApiResultGroup from './AIServiceModelApiResultGroup';
 /**
  * The AIServiceModelApiResultGroupedReply model module.
  * @module model/AIServiceModelApiResultGroupedReply
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AIServiceModelApiResultGroupedReply {
     /**

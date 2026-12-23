@@ -26,5 +26,8 @@ Name | Type | Description | Notes
 **lastTestResultConfigurationIds** | **[String]** | Specifies an autotest configuration IDs of the last test result to search for | [optional] 
 **tags** | **[String]** | Specifies an autotest tags to search for | [optional] 
 **excludeTags** | **[String]** | Specifies an autotest tags to exclude | [optional] 
+**layers** | **[String]** | Specifies auto test layers to search for | [optional] 
+**layerSources** | [**[LayerSource]**](LayerSource.md) | Specifies list of auto test layer sources to search for | [optional] 
+**autoTestCaseIds** | **[String]** | Specifies auto test case IDs to search for | [optional] 
 
 

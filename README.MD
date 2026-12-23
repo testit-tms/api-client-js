@@ -25,7 +25,7 @@
 | 5.6     | 7.1.0-TMS-5.6   |
 | 5.7     | 7.2.6-TMS-5.7   |
 | 5.8     | 7.3.1-TMS-5.8   |
-| Cloud   | 7.2.4 +         |
+| Cloud   | 7.2.8 +         |
 
 
 1. For current versions, see the releases tab. 
@@ -99,6 +99,7 @@ Class | Method | HTTP request | Description
 *TestitApiClient.AutoTestsApi* | [**linkAutoTestToWorkItem**](docs/AutoTestsApi.md#linkAutoTestToWorkItem) | **POST** /api/v2/autoTests/{id}/workItems | Link autotest with work items
 *TestitApiClient.AutoTestsApi* | [**updateAutoTest**](docs/AutoTestsApi.md#updateAutoTest) | **PUT** /api/v2/autoTests | Update autotest
 *TestitApiClient.AutoTestsApi* | [**updateMultiple**](docs/AutoTestsApi.md#updateMultiple) | **PUT** /api/v2/autoTests/bulk | Update multiple autotests
+*TestitApiClient.AutoTestsProjectApi* | [**apiV2ProjectsProjectIdAutoTestsImportPost**](docs/AutoTestsProjectApi.md#apiV2ProjectsProjectIdAutoTestsImportPost) | **POST** /api/v2/projects/{projectId}/auto-tests/import | Schedules import of auto tests JUnit XML report.
 *TestitApiClient.BackgroundJobsApi* | [**apiV2BackgroundJobsCompletedDelete**](docs/BackgroundJobsApi.md#apiV2BackgroundJobsCompletedDelete) | **DELETE** /api/v2/backgroundJobs/completed | Delete all completed background jobs
 *TestitApiClient.BackgroundJobsApi* | [**apiV2BackgroundJobsGet**](docs/BackgroundJobsApi.md#apiV2BackgroundJobsGet) | **GET** /api/v2/backgroundJobs | 
 *TestitApiClient.BackgroundJobsApi* | [**apiV2BackgroundJobsIdCancelPost**](docs/BackgroundJobsApi.md#apiV2BackgroundJobsIdCancelPost) | **POST** /api/v2/backgroundJobs/{id}/cancel | Cancel current user background job
@@ -230,8 +231,6 @@ Class | Method | HTTP request | Description
 *TestitApiClient.TagsApi* | [**apiV2TagsPut**](docs/TagsApi.md#apiV2TagsPut) | **PUT** /api/v2/tags | Update tag
 *TestitApiClient.TagsApi* | [**apiV2TagsSearchGet**](docs/TagsApi.md#apiV2TagsSearchGet) | **GET** /api/v2/tags/search | Search tags
 *TestitApiClient.TagsApi* | [**apiV2TagsTestPlansTagsGet**](docs/TagsApi.md#apiV2TagsTestPlansTagsGet) | **GET** /api/v2/tags/testPlansTags | Get all Tags that are used in TestPlans
-*TestitApiClient.TestPlansApi* | [**addTestPointsWithSections**](docs/TestPlansApi.md#addTestPointsWithSections) | **POST** /api/v2/testPlans/{id}/test-points/withSections | Add test-points to TestPlan with sections
-*TestitApiClient.TestPlansApi* | [**addWorkItemsWithSections**](docs/TestPlansApi.md#addWorkItemsWithSections) | **POST** /api/v2/testPlans/{id}/workItems/withSections | Add WorkItems to TestPlan with Sections as TestSuites
 *TestitApiClient.TestPlansApi* | [**apiV2TestPlansIdAnalyticsGet**](docs/TestPlansApi.md#apiV2TestPlansIdAnalyticsGet) | **GET** /api/v2/testPlans/{id}/analytics | Get analytics by TestPlan
 *TestitApiClient.TestPlansApi* | [**apiV2TestPlansIdAutobalancePost**](docs/TestPlansApi.md#apiV2TestPlansIdAutobalancePost) | **POST** /api/v2/testPlans/{id}/autobalance | Distribute test points between the users
 *TestitApiClient.TestPlansApi* | [**apiV2TestPlansIdConfigurationsGet**](docs/TestPlansApi.md#apiV2TestPlansIdConfigurationsGet) | **GET** /api/v2/testPlans/{id}/configurations | Get TestPlan configurations
@@ -241,7 +240,6 @@ Class | Method | HTTP request | Description
 *TestitApiClient.TestPlansApi* | [**apiV2TestPlansIdLinksGet**](docs/TestPlansApi.md#apiV2TestPlansIdLinksGet) | **GET** /api/v2/testPlans/{id}/links | Get Links of TestPlan
 *TestitApiClient.TestPlansApi* | [**apiV2TestPlansIdPatch**](docs/TestPlansApi.md#apiV2TestPlansIdPatch) | **PATCH** /api/v2/testPlans/{id} | Patch test plan
 *TestitApiClient.TestPlansApi* | [**apiV2TestPlansIdSummariesGet**](docs/TestPlansApi.md#apiV2TestPlansIdSummariesGet) | **GET** /api/v2/testPlans/{id}/summaries | Get summary by TestPlan
-*TestitApiClient.TestPlansApi* | [**apiV2TestPlansIdTestPointsLastResultsGet**](docs/TestPlansApi.md#apiV2TestPlansIdTestPointsLastResultsGet) | **GET** /api/v2/testPlans/{id}/testPoints/lastResults | Get TestPoints with last result from TestPlan
 *TestitApiClient.TestPlansApi* | [**apiV2TestPlansIdTestPointsResetPost**](docs/TestPlansApi.md#apiV2TestPlansIdTestPointsResetPost) | **POST** /api/v2/testPlans/{id}/testPoints/reset | Reset TestPoints status of TestPlan
 *TestitApiClient.TestPlansApi* | [**apiV2TestPlansIdTestPointsTesterDelete**](docs/TestPlansApi.md#apiV2TestPlansIdTestPointsTesterDelete) | **DELETE** /api/v2/testPlans/{id}/testPoints/tester | Unassign users from multiple test points
 *TestitApiClient.TestPlansApi* | [**apiV2TestPlansIdTestPointsTesterUserIdPost**](docs/TestPlansApi.md#apiV2TestPlansIdTestPointsTesterUserIdPost) | **POST** /api/v2/testPlans/{id}/testPoints/tester/{userId} | Assign user as a tester to multiple test points
@@ -393,8 +391,8 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.ActionUpdate](docs/ActionUpdate.md)
  - [TestitApiClient.ApiExternalServiceCategory](docs/ApiExternalServiceCategory.md)
  - [TestitApiClient.AssignAttachmentApiModel](docs/AssignAttachmentApiModel.md)
- - [TestitApiClient.AssignAutoTestCaseIdApiModel](docs/AssignAutoTestCaseIdApiModel.md)
  - [TestitApiClient.AssignIterationApiModel](docs/AssignIterationApiModel.md)
+ - [TestitApiClient.AssignRelatedTestCaseIdApiModel](docs/AssignRelatedTestCaseIdApiModel.md)
  - [TestitApiClient.AttachmentApiResult](docs/AttachmentApiResult.md)
  - [TestitApiClient.AttachmentChangeViewModel](docs/AttachmentChangeViewModel.md)
  - [TestitApiClient.AttachmentChangeViewModelArrayChangedFieldViewModel](docs/AttachmentChangeViewModelArrayChangedFieldViewModel.md)
@@ -408,8 +406,8 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.AutoTestAverageDurationApiResult](docs/AutoTestAverageDurationApiResult.md)
  - [TestitApiClient.AutoTestBulkDeleteApiModel](docs/AutoTestBulkDeleteApiModel.md)
  - [TestitApiClient.AutoTestBulkDeleteApiResult](docs/AutoTestBulkDeleteApiResult.md)
- - [TestitApiClient.AutoTestCaseApiModel](docs/AutoTestCaseApiModel.md)
- - [TestitApiClient.AutoTestCaseResult](docs/AutoTestCaseResult.md)
+ - [TestitApiClient.AutoTestCase](docs/AutoTestCase.md)
+ - [TestitApiClient.AutoTestCaseModel](docs/AutoTestCaseModel.md)
  - [TestitApiClient.AutoTestChangeViewModel](docs/AutoTestChangeViewModel.md)
  - [TestitApiClient.AutoTestChangeViewModelArrayChangedFieldViewModel](docs/AutoTestChangeViewModelArrayChangedFieldViewModel.md)
  - [TestitApiClient.AutoTestClassCountApiModel](docs/AutoTestClassCountApiModel.md)
@@ -419,6 +417,7 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.AutoTestFilterModel](docs/AutoTestFilterModel.md)
  - [TestitApiClient.AutoTestFlakyBulkApiModel](docs/AutoTestFlakyBulkApiModel.md)
  - [TestitApiClient.AutoTestIdModel](docs/AutoTestIdModel.md)
+ - [TestitApiClient.AutoTestLayerModel](docs/AutoTestLayerModel.md)
  - [TestitApiClient.AutoTestModel](docs/AutoTestModel.md)
  - [TestitApiClient.AutoTestModelV2GetModel](docs/AutoTestModelV2GetModel.md)
  - [TestitApiClient.AutoTestNamespaceApiResult](docs/AutoTestNamespaceApiResult.md)
@@ -458,6 +457,7 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.BackgroundJobType](docs/BackgroundJobType.md)
  - [TestitApiClient.BooleanChangedFieldViewModel](docs/BooleanChangedFieldViewModel.md)
  - [TestitApiClient.BooleanNullableChangedFieldViewModel](docs/BooleanNullableChangedFieldViewModel.md)
+ - [TestitApiClient.CloneTestPlanApiModel](docs/CloneTestPlanApiModel.md)
  - [TestitApiClient.CollectionFilter](docs/CollectionFilter.md)
  - [TestitApiClient.CollectionOperator](docs/CollectionOperator.md)
  - [TestitApiClient.CompositeFilter](docs/CompositeFilter.md)
@@ -504,7 +504,6 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.CreateTestStatusApiModel](docs/CreateTestStatusApiModel.md)
  - [TestitApiClient.CreateWorkItemApiModel](docs/CreateWorkItemApiModel.md)
  - [TestitApiClient.CreateWorkItemCommentApiModel](docs/CreateWorkItemCommentApiModel.md)
- - [TestitApiClient.CreateWorkItemPreviewsApiModel](docs/CreateWorkItemPreviewsApiModel.md)
  - [TestitApiClient.CreateWorkflowApiModel](docs/CreateWorkflowApiModel.md)
  - [TestitApiClient.CustomAttributeApiResult](docs/CustomAttributeApiResult.md)
  - [TestitApiClient.CustomAttributeChangeModel](docs/CustomAttributeChangeModel.md)
@@ -569,8 +568,6 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.Filter](docs/Filter.md)
  - [TestitApiClient.FilterModel](docs/FilterModel.md)
  - [TestitApiClient.FilterOperator](docs/FilterOperator.md)
- - [TestitApiClient.GenerateWorkItemPreviewsApiModel](docs/GenerateWorkItemPreviewsApiModel.md)
- - [TestitApiClient.GenerateWorkItemPreviewsApiResult](docs/GenerateWorkItemPreviewsApiResult.md)
  - [TestitApiClient.GetAIServiceModelsApiModel](docs/GetAIServiceModelsApiModel.md)
  - [TestitApiClient.GetExternalFormApiResult](docs/GetExternalFormApiResult.md)
  - [TestitApiClient.GetExternalIssueSuggestionsApiModel](docs/GetExternalIssueSuggestionsApiModel.md)
@@ -636,8 +633,6 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.ParametersFilterApiModel](docs/ParametersFilterApiModel.md)
  - [TestitApiClient.PeriodViewModel](docs/PeriodViewModel.md)
  - [TestitApiClient.PeriodViewModelChangedFieldViewModel](docs/PeriodViewModelChangedFieldViewModel.md)
- - [TestitApiClient.PreviewsIssueLinkApiModel](docs/PreviewsIssueLinkApiModel.md)
- - [TestitApiClient.PreviewsIssueLinkApiResult](docs/PreviewsIssueLinkApiResult.md)
  - [TestitApiClient.ProblemDetails](docs/ProblemDetails.md)
  - [TestitApiClient.ProjectApiResult](docs/ProjectApiResult.md)
  - [TestitApiClient.ProjectAttributesFilterModel](docs/ProjectAttributesFilterModel.md)
@@ -665,6 +660,10 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.ProjectType](docs/ProjectType.md)
  - [TestitApiClient.ProjectTypeModel](docs/ProjectTypeModel.md)
  - [TestitApiClient.ProjectsFilterModel](docs/ProjectsFilterModel.md)
+ - [TestitApiClient.RelatedTestCaseApiModel](docs/RelatedTestCaseApiModel.md)
+ - [TestitApiClient.RelatedTestCaseResult](docs/RelatedTestCaseResult.md)
+ - [TestitApiClient.RelatedWorkItemChangeViewModel](docs/RelatedWorkItemChangeViewModel.md)
+ - [TestitApiClient.RelatedWorkItemChangeViewModelArrayChangedFieldViewModel](docs/RelatedWorkItemChangeViewModelArrayChangedFieldViewModel.md)
  - [TestitApiClient.ReplaceProjectExternalServiceApiModel](docs/ReplaceProjectExternalServiceApiModel.md)
  - [TestitApiClient.RequestType](docs/RequestType.md)
  - [TestitApiClient.RequestTypeApiModel](docs/RequestTypeApiModel.md)
@@ -712,6 +711,7 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.TagShortApiResult](docs/TagShortApiResult.md)
  - [TestitApiClient.TagsExtractionApiModel](docs/TagsExtractionApiModel.md)
  - [TestitApiClient.TagsFilterApiModel](docs/TagsFilterApiModel.md)
+ - [TestitApiClient.TestCaseCoverageMode](docs/TestCaseCoverageMode.md)
  - [TestitApiClient.TestPlanApiResult](docs/TestPlanApiResult.md)
  - [TestitApiClient.TestPlanChangeModel](docs/TestPlanChangeModel.md)
  - [TestitApiClient.TestPlanChangedFieldsViewModel](docs/TestPlanChangedFieldsViewModel.md)
@@ -770,7 +770,6 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.TestPointShortModel](docs/TestPointShortModel.md)
  - [TestitApiClient.TestPointShortResponseModel](docs/TestPointShortResponseModel.md)
  - [TestitApiClient.TestPointStatus](docs/TestPointStatus.md)
- - [TestitApiClient.TestPointWithLastResultResponseModel](docs/TestPointWithLastResultResponseModel.md)
  - [TestitApiClient.TestPointsExtractionModel](docs/TestPointsExtractionModel.md)
  - [TestitApiClient.TestResultApiResult](docs/TestResultApiResult.md)
  - [TestitApiClient.TestResultChangeViewModel](docs/TestResultChangeViewModel.md)
@@ -821,6 +820,7 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.TestStatusModel](docs/TestStatusModel.md)
  - [TestitApiClient.TestStatusShortApiResult](docs/TestStatusShortApiResult.md)
  - [TestitApiClient.TestStatusType](docs/TestStatusType.md)
+ - [TestitApiClient.TestStrategy](docs/TestStrategy.md)
  - [TestitApiClient.TestSuiteApiResult](docs/TestSuiteApiResult.md)
  - [TestitApiClient.TestSuiteChangeViewModel](docs/TestSuiteChangeViewModel.md)
  - [TestitApiClient.TestSuiteChangeViewModelChangedFieldViewModel](docs/TestSuiteChangeViewModelChangedFieldViewModel.md)
@@ -906,8 +906,6 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.WorkItemParameterKeyApiModel](docs/WorkItemParameterKeyApiModel.md)
  - [TestitApiClient.WorkItemParameterKeyApiResult](docs/WorkItemParameterKeyApiResult.md)
  - [TestitApiClient.WorkItemParameterKeyModel](docs/WorkItemParameterKeyModel.md)
- - [TestitApiClient.WorkItemPreviewApiModel](docs/WorkItemPreviewApiModel.md)
- - [TestitApiClient.WorkItemPreviewStepApiModel](docs/WorkItemPreviewStepApiModel.md)
  - [TestitApiClient.WorkItemPriority](docs/WorkItemPriority.md)
  - [TestitApiClient.WorkItemPriorityApiModel](docs/WorkItemPriorityApiModel.md)
  - [TestitApiClient.WorkItemPriorityModel](docs/WorkItemPriorityModel.md)

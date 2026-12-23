@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ConfigurationParameterPreviewApiResultCountReply model module.
  * @module model/ConfigurationParameterPreviewApiResultCountReply
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ConfigurationParameterPreviewApiResultCountReply {
     /**

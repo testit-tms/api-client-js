@@ -18,7 +18,7 @@ import StepPutModel from './StepPutModel';
 /**
  * The SectionPutModel model module.
  * @module model/SectionPutModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class SectionPutModel {
     /**

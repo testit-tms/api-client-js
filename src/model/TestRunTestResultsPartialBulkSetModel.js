@@ -18,7 +18,7 @@ import TestRunTestResultsSelectModel from './TestRunTestResultsSelectModel';
 /**
  * The TestRunTestResultsPartialBulkSetModel model module.
  * @module model/TestRunTestResultsPartialBulkSetModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestRunTestResultsPartialBulkSetModel {
     /**

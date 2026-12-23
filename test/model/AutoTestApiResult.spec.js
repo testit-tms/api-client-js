@@ -138,6 +138,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property autoTestCaseGlobalId (base name: "autoTestCaseGlobalId")', function() {
+      // uncomment below and update the code to test the property autoTestCaseGlobalId
+      //var instance = new TestitApiClient.AutoTestApiResult();
+      //expect(instance).to.be();
+    });
+
     it('should have the property isDeleted (base name: "isDeleted")', function() {
       // uncomment below and update the code to test the property isDeleted
       //var instance = new TestitApiClient.AutoTestApiResult();

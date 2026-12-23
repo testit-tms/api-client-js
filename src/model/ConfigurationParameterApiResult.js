@@ -18,7 +18,7 @@ import ProjectNameApiResult from './ProjectNameApiResult';
 /**
  * The ConfigurationParameterApiResult model module.
  * @module model/ConfigurationParameterApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ConfigurationParameterApiResult {
     /**

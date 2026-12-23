@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The StringChangedFieldWithDiffsViewModel model module.
  * @module model/StringChangedFieldWithDiffsViewModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class StringChangedFieldWithDiffsViewModel {
     /**

@@ -2,7 +2,7 @@ declare module 'testit-api-client/api/AttachmentsApi' {
   /**
   * Attachments service.
   * @module api/AttachmentsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class AttachmentsApi {
       /**
@@ -103,7 +103,7 @@ declare module 'testit-api-client/api/AutoTestsApi' {
   /**
   * AutoTests service.
   * @module api/AutoTestsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class AutoTestsApi {
       /**
@@ -571,11 +571,48 @@ declare module 'testit-api-client/api/AutoTestsApi' {
   }
 
 }
+declare module 'testit-api-client/api/AutoTestsProjectApi' {
+  /**
+  * AutoTestsProject service.
+  * @module api/AutoTestsProjectApi
+  * @version 7.2.8
+  */
+  export default class AutoTestsProjectApi {
+      /**
+      * Constructs a new AutoTestsProjectApi.
+      * @alias module:api/AutoTestsProjectApi
+      * @class
+      * @param {module:ApiClient} [apiClient] Optional API client implementation to use,
+      * default to {@link module:ApiClient#instance} if unspecified.
+      */
+      constructor(apiClient?: any);
+      apiClient: any;
+      /**
+       * Schedules import of auto tests JUnit XML report.
+       * @param {String} projectId Project ID
+       * @param {Object} opts Optional parameters
+       * @param {module:model/ScheduleAutoTestsReportImportsApiModel} [scheduleAutoTestsReportImportsApiModel] The request model with collection of reports to import.
+       * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing HTTP response
+       */
+      apiV2ProjectsProjectIdAutoTestsImportPostWithHttpInfo(projectId: string, opts: any): Promise<any>;
+      /**
+       * Schedules import of auto tests JUnit XML report.
+       * @param {String} projectId Project ID
+       * @param {Object} opts Optional parameters
+       * @param {module:model/ScheduleAutoTestsReportImportsApiModel} opts.scheduleAutoTestsReportImportsApiModel The request model with collection of reports to import.
+       * @return {Promise} a {@link https://www.promisejs.org/|Promise}
+       */
+      apiV2ProjectsProjectIdAutoTestsImportPost(projectId: string, opts: {
+          scheduleAutoTestsReportImportsApiModel: any;
+      }): Promise<any>;
+  }
+
+}
 declare module 'testit-api-client/api/BackgroundJobsApi' {
   /**
   * BackgroundJobs service.
   * @module api/BackgroundJobsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class BackgroundJobsApi {
       /**
@@ -697,7 +734,7 @@ declare module 'testit-api-client/api/ConfigurationParametersApi' {
   /**
   * ConfigurationParameters service.
   * @module api/ConfigurationParametersApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class ConfigurationParametersApi {
       /**
@@ -790,7 +827,7 @@ declare module 'testit-api-client/api/ConfigurationsApi' {
   /**
   * Configurations service.
   * @module api/ConfigurationsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class ConfigurationsApi {
       /**
@@ -1006,7 +1043,7 @@ declare module 'testit-api-client/api/CustomAttributesApi' {
   /**
   * CustomAttributes service.
   * @module api/CustomAttributesApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class CustomAttributesApi {
       /**
@@ -1131,7 +1168,7 @@ declare module 'testit-api-client/api/CustomAttributeTemplatesApi' {
   /**
   * CustomAttributeTemplates service.
   * @module api/CustomAttributeTemplatesApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class CustomAttributeTemplatesApi {
       /**
@@ -1313,7 +1350,7 @@ declare module 'testit-api-client/api/ExternalIssuesApi' {
   /**
   * ExternalIssues service.
   * @module api/ExternalIssuesApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class ExternalIssuesApi {
       /**
@@ -1348,7 +1385,7 @@ declare module 'testit-api-client/api/NotificationsApi' {
   /**
   * Notifications service.
   * @module api/NotificationsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class NotificationsApi {
       /**
@@ -1477,7 +1514,7 @@ declare module 'testit-api-client/api/OpenIdConnectionsApi' {
   /**
   * OpenIdConnections service.
   * @module api/OpenIdConnectionsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class OpenIdConnectionsApi {
       /**
@@ -1504,7 +1541,7 @@ declare module 'testit-api-client/api/ParametersApi' {
   /**
   * Parameters service.
   * @module api/ParametersApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class ParametersApi {
       /**
@@ -1552,7 +1589,7 @@ declare module 'testit-api-client/api/ParametersApi' {
        * Get parameters as group
        *  Use case  User runs method execution  System search parameters  System returns parameters models as groups (listed in the response example)
        * @param {Object} opts Optional parameters
-       * @param {Array.<String>} [parameterKeyIds]
+       * @param {Array.<String>} [workItemParameterIds]
        * @param {String} [name]
        * @param {Boolean} [isDeleted]
        * @param {Array.<String>} [projectIds]
@@ -1568,7 +1605,7 @@ declare module 'testit-api-client/api/ParametersApi' {
        * Get parameters as group
        *  Use case  User runs method execution  System search parameters  System returns parameters models as groups (listed in the response example)
        * @param {Object} opts Optional parameters
-       * @param {Array.<String>} opts.parameterKeyIds
+       * @param {Array.<String>} opts.workItemParameterIds
        * @param {String} opts.name
        * @param {Boolean} opts.isDeleted
        * @param {Array.<String>} opts.projectIds
@@ -1580,7 +1617,7 @@ declare module 'testit-api-client/api/ParametersApi' {
        * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link Array.<module:model/ParameterGroupApiResult>}
        */
       apiV2ParametersGroupsGet(opts: {
-          parameterKeyIds: Array<string>;
+          workItemParameterIds: Array<string>;
           name: string;
           isDeleted: boolean;
           projectIds: Array<string>;
@@ -1845,7 +1882,7 @@ declare module 'testit-api-client/api/ProjectAttributesApi' {
   /**
   * ProjectAttributes service.
   * @module api/ProjectAttributesApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class ProjectAttributesApi {
       /**
@@ -1987,7 +2024,7 @@ declare module 'testit-api-client/api/ProjectAttributeTemplatesApi' {
   /**
   * ProjectAttributeTemplates service.
   * @module api/ProjectAttributeTemplatesApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class ProjectAttributeTemplatesApi {
       /**
@@ -2071,7 +2108,7 @@ declare module 'testit-api-client/api/ProjectConfigurationsApi' {
   /**
   * ProjectConfigurations service.
   * @module api/ProjectConfigurationsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class ProjectConfigurationsApi {
       /**
@@ -2104,7 +2141,7 @@ declare module 'testit-api-client/api/ProjectsApi' {
   /**
   * Projects service.
   * @module api/ProjectsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class ProjectsApi {
       /**
@@ -2616,7 +2653,7 @@ declare module 'testit-api-client/api/ProjectSectionsApi' {
   /**
   * ProjectSections service.
   * @module api/ProjectSectionsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class ProjectSectionsApi {
       /**
@@ -2667,7 +2704,7 @@ declare module 'testit-api-client/api/ProjectSettingsApi' {
   /**
   * ProjectSettings service.
   * @module api/ProjectSettingsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class ProjectSettingsApi {
       /**
@@ -2716,7 +2753,7 @@ declare module 'testit-api-client/api/ProjectTestPlanAttributesApi' {
   /**
   * ProjectTestPlanAttributes service.
   * @module api/ProjectTestPlanAttributesApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class ProjectTestPlanAttributesApi {
       /**
@@ -2838,7 +2875,7 @@ declare module 'testit-api-client/api/ProjectTestPlansApi' {
   /**
   * ProjectTestPlans service.
   * @module api/ProjectTestPlansApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class ProjectTestPlansApi {
       /**
@@ -3003,7 +3040,7 @@ declare module 'testit-api-client/api/ProjectTestPlanTestPointsApi' {
   /**
   * ProjectTestPlanTestPoints service.
   * @module api/ProjectTestPlanTestPointsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class ProjectTestPlanTestPointsApi {
       /**
@@ -3062,7 +3099,7 @@ declare module 'testit-api-client/api/ProjectWorkItemsApi' {
   /**
   * ProjectWorkItems service.
   * @module api/ProjectWorkItemsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class ProjectWorkItemsApi {
       /**
@@ -3276,7 +3313,7 @@ declare module 'testit-api-client/api/SectionsApi' {
   /**
   * Sections service.
   * @module api/SectionsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class SectionsApi {
       /**
@@ -3458,7 +3495,7 @@ declare module 'testit-api-client/api/TagsApi' {
   /**
   * Tags service.
   * @module api/TagsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class TagsApi {
       /**
@@ -3608,7 +3645,7 @@ declare module 'testit-api-client/api/TestPlansApi' {
   /**
   * TestPlans service.
   * @module api/TestPlansApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class TestPlansApi {
       /**
@@ -3620,44 +3657,6 @@ declare module 'testit-api-client/api/TestPlansApi' {
       */
       constructor(apiClient?: any);
       apiClient: any;
-      /**
-       * Add test-points to TestPlan with sections
-       * @param {String} id Test plan internal (guid format) or global (int format) identifier
-       * @param {Object} opts Optional parameters
-       * @param {module:model/WorkItemSelectModel} [workItemSelectModel] Filter object to retrieve work items for test-suite's project
-       * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing HTTP response
-       */
-      addTestPointsWithSectionsWithHttpInfo(id: string, opts: any): Promise<any>;
-      /**
-       * Add test-points to TestPlan with sections
-       * @param {String} id Test plan internal (guid format) or global (int format) identifier
-       * @param {Object} opts Optional parameters
-       * @param {module:model/WorkItemSelectModel} opts.workItemSelectModel Filter object to retrieve work items for test-suite's project
-       * @return {Promise} a {@link https://www.promisejs.org/|Promise}
-       */
-      addTestPointsWithSections(id: string, opts: {
-          workItemSelectModel: any;
-      }): Promise<any>;
-      /**
-       * Add WorkItems to TestPlan with Sections as TestSuites
-       *  Use case  User sets TestPlan identifier  User sets WorkItem identifiers (listed in request example)  User runs method execution  System added WorkItems and Sections to TestPlan  System returns no content response
-       * @param {String} id Test plan internal (guid format) or global (int format) identifier
-       * @param {Object} opts Optional parameters
-       * @param {Array.<String>} [requestBody]
-       * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing HTTP response
-       */
-      addWorkItemsWithSectionsWithHttpInfo(id: string, opts: any): Promise<any>;
-      /**
-       * Add WorkItems to TestPlan with Sections as TestSuites
-       *  Use case  User sets TestPlan identifier  User sets WorkItem identifiers (listed in request example)  User runs method execution  System added WorkItems and Sections to TestPlan  System returns no content response
-       * @param {String} id Test plan internal (guid format) or global (int format) identifier
-       * @param {Object} opts Optional parameters
-       * @param {Array.<String>} opts.requestBody
-       * @return {Promise} a {@link https://www.promisejs.org/|Promise}
-       */
-      addWorkItemsWithSections(id: string, opts: {
-          requestBody: Array<string>;
-      }): Promise<any>;
       /**
        * Get analytics by TestPlan
        *  Use case  User sets test plan identifier  User runs method execution  System returns analytics by test plan
@@ -3847,41 +3846,6 @@ declare module 'testit-api-client/api/TestPlansApi' {
        */
       apiV2TestPlansIdSummariesGet(id: string): Promise<any>;
       /**
-       * Get TestPoints with last result from TestPlan
-       *  Use case  User sets test plan identifier  User sets filter (listed in request example)  User runs method execution  System return test points with last result from test plan
-       * @param {String} id Test plan internal (guid format) or global (int format) identifier
-       * @param {Object} opts Optional parameters
-       * @param {String} [testerId]
-       * @param {Number} [skip] Amount of items to be skipped (offset)
-       * @param {Number} [take] Amount of items to be taken (limit)
-       * @param {String} [orderBy] SQL-like  ORDER BY statement (column1 ASC|DESC , column2 ASC|DESC)
-       * @param {String} [searchField] Property name for searching
-       * @param {String} [searchValue] Value for searching
-       * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link Array.<module:model/TestPointWithLastResultResponseModel>} and HTTP response
-       */
-      apiV2TestPlansIdTestPointsLastResultsGetWithHttpInfo(id: string, opts: any): Promise<any>;
-      /**
-       * Get TestPoints with last result from TestPlan
-       *  Use case  User sets test plan identifier  User sets filter (listed in request example)  User runs method execution  System return test points with last result from test plan
-       * @param {String} id Test plan internal (guid format) or global (int format) identifier
-       * @param {Object} opts Optional parameters
-       * @param {String} opts.testerId
-       * @param {Number} opts.skip Amount of items to be skipped (offset)
-       * @param {Number} opts.take Amount of items to be taken (limit)
-       * @param {String} opts.orderBy SQL-like  ORDER BY statement (column1 ASC|DESC , column2 ASC|DESC)
-       * @param {String} opts.searchField Property name for searching
-       * @param {String} opts.searchValue Value for searching
-       * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link Array.<module:model/TestPointWithLastResultResponseModel>}
-       */
-      apiV2TestPlansIdTestPointsLastResultsGet(id: string, opts: {
-          testerId: string;
-          skip: number;
-          take: number;
-          orderBy: string;
-          searchField: string;
-          searchValue: string;
-      }): Promise<any>;
-      /**
        * Reset TestPoints status of TestPlan
        *  Use case  User sets test plan identifier  User sets test points identifiers  User runs method execution  System reset test points statuses of test plan
        * @param {String} id Test plan internal (guid format) or global (int format) identifier
@@ -4067,18 +4031,24 @@ declare module 'testit-api-client/api/TestPlansApi' {
       }): Promise<any>;
       /**
        * Clone TestPlan
-       *  Use case  User sets test plan identifier  User runs method execution  System clones test plan  System returns test plan (listed in response example)
+       *  Use case  User sets test plan identifier  User chooses whether to keep assigned testers  User runs method execution  System clones test plan  System returns test plan (listed in response example)
        * @param {String} id Test plan internal (guid format) or global (int format) identifier
+       * @param {Object} opts Optional parameters
+       * @param {module:model/CloneTestPlanApiModel} [cloneTestPlanApiModel] Clone options. An empty body keeps the previous behavior — testers of the copy are reset
        * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/TestPlanModel} and HTTP response
        */
-      cloneWithHttpInfo(id: string): Promise<any>;
+      cloneWithHttpInfo(id: string, opts: any): Promise<any>;
       /**
        * Clone TestPlan
-       *  Use case  User sets test plan identifier  User runs method execution  System clones test plan  System returns test plan (listed in response example)
+       *  Use case  User sets test plan identifier  User chooses whether to keep assigned testers  User runs method execution  System clones test plan  System returns test plan (listed in response example)
        * @param {String} id Test plan internal (guid format) or global (int format) identifier
+       * @param {Object} opts Optional parameters
+       * @param {module:model/CloneTestPlanApiModel} opts.cloneTestPlanApiModel Clone options. An empty body keeps the previous behavior — testers of the copy are reset
        * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/TestPlanModel}
        */
-      clone(id: string): Promise<any>;
+      clone(id: string, opts: {
+          cloneTestPlanApiModel: any;
+      }): Promise<any>;
       /**
        * Complete TestPlan
        *  Use case  User sets test plan identifier  User runs method execution  System completes the test plan and updates test plan status  System returns no content response
@@ -4232,7 +4202,7 @@ declare module 'testit-api-client/api/TestPointsApi' {
   /**
   * TestPoints service.
   * @module api/TestPointsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class TestPointsApi {
       /**
@@ -4337,7 +4307,7 @@ declare module 'testit-api-client/api/TestResultsApi' {
   /**
   * TestResults service.
   * @module api/TestResultsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class TestResultsApi {
       /**
@@ -4633,7 +4603,7 @@ declare module 'testit-api-client/api/TestRunsApi' {
   /**
   * TestRuns service.
   * @module api/TestRunsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class TestRunsApi {
       /**
@@ -5067,7 +5037,7 @@ declare module 'testit-api-client/api/TestStatusesApi' {
   /**
   * TestStatuses service.
   * @module api/TestStatusesApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class TestStatusesApi {
       /**
@@ -5170,7 +5140,7 @@ declare module 'testit-api-client/api/TestSuitesApi' {
   /**
   * TestSuites service.
   * @module api/TestSuitesApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class TestSuitesApi {
       /**
@@ -5412,7 +5382,7 @@ declare module 'testit-api-client/api/UsersApi' {
   /**
   * Users service.
   * @module api/UsersApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class UsersApi {
       /**
@@ -5445,7 +5415,7 @@ declare module 'testit-api-client/api/WebhooksApi' {
   /**
   * Webhooks service.
   * @module api/WebhooksApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class WebhooksApi {
       /**
@@ -5632,7 +5602,7 @@ declare module 'testit-api-client/api/WebhooksLogsApi' {
   /**
   * WebhooksLogs service.
   * @module api/WebhooksLogsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class WebhooksLogsApi {
       /**
@@ -5706,7 +5676,7 @@ declare module 'testit-api-client/api/WorkflowsApi' {
   /**
   * Workflows service.
   * @module api/WorkflowsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class WorkflowsApi {
       /**
@@ -5831,7 +5801,7 @@ declare module 'testit-api-client/api/WorkItemsApi' {
   /**
   * WorkItems service.
   * @module api/WorkItemsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class WorkItemsApi {
       /**
@@ -6411,7 +6381,7 @@ declare module 'testit-api-client/api/WorkItemsCommentsApi' {
   /**
   * WorkItemsComments service.
   * @module api/WorkItemsCommentsApi
-  * @version 7.2.7
+  * @version 7.2.8
   */
   export default class WorkItemsCommentsApi {
       /**
@@ -6720,8 +6690,8 @@ declare module 'testit-api-client/index' {
   import ActionUpdate from 'testit-api-client/model/ActionUpdate';
   import ApiExternalServiceCategory from 'testit-api-client/model/ApiExternalServiceCategory';
   import AssignAttachmentApiModel from 'testit-api-client/model/AssignAttachmentApiModel';
-  import AssignAutoTestCaseIdApiModel from 'testit-api-client/model/AssignAutoTestCaseIdApiModel';
   import AssignIterationApiModel from 'testit-api-client/model/AssignIterationApiModel';
+  import AssignRelatedTestCaseIdApiModel from 'testit-api-client/model/AssignRelatedTestCaseIdApiModel';
   import AttachmentApiResult from 'testit-api-client/model/AttachmentApiResult';
   import AttachmentChangeViewModel from 'testit-api-client/model/AttachmentChangeViewModel';
   import AttachmentChangeViewModelArrayChangedFieldViewModel from 'testit-api-client/model/AttachmentChangeViewModelArrayChangedFieldViewModel';
@@ -6735,8 +6705,8 @@ declare module 'testit-api-client/index' {
   import AutoTestAverageDurationApiResult from 'testit-api-client/model/AutoTestAverageDurationApiResult';
   import AutoTestBulkDeleteApiModel from 'testit-api-client/model/AutoTestBulkDeleteApiModel';
   import AutoTestBulkDeleteApiResult from 'testit-api-client/model/AutoTestBulkDeleteApiResult';
-  import AutoTestCaseApiModel from 'testit-api-client/model/AutoTestCaseApiModel';
-  import AutoTestCaseResult from 'testit-api-client/model/AutoTestCaseResult';
+  import AutoTestCase from 'testit-api-client/model/AutoTestCase';
+  import AutoTestCaseModel from 'testit-api-client/model/AutoTestCaseModel';
   import AutoTestChangeViewModel from 'testit-api-client/model/AutoTestChangeViewModel';
   import AutoTestChangeViewModelArrayChangedFieldViewModel from 'testit-api-client/model/AutoTestChangeViewModelArrayChangedFieldViewModel';
   import AutoTestClassCountApiModel from 'testit-api-client/model/AutoTestClassCountApiModel';
@@ -6746,6 +6716,7 @@ declare module 'testit-api-client/index' {
   import AutoTestFilterModel from 'testit-api-client/model/AutoTestFilterModel';
   import AutoTestFlakyBulkApiModel from 'testit-api-client/model/AutoTestFlakyBulkApiModel';
   import AutoTestIdModel from 'testit-api-client/model/AutoTestIdModel';
+  import AutoTestLayerModel from 'testit-api-client/model/AutoTestLayerModel';
   import AutoTestModel from 'testit-api-client/model/AutoTestModel';
   import AutoTestModelV2GetModel from 'testit-api-client/model/AutoTestModelV2GetModel';
   import AutoTestNamespaceApiResult from 'testit-api-client/model/AutoTestNamespaceApiResult';
@@ -6785,6 +6756,7 @@ declare module 'testit-api-client/index' {
   import BackgroundJobType from 'testit-api-client/model/BackgroundJobType';
   import BooleanChangedFieldViewModel from 'testit-api-client/model/BooleanChangedFieldViewModel';
   import BooleanNullableChangedFieldViewModel from 'testit-api-client/model/BooleanNullableChangedFieldViewModel';
+  import CloneTestPlanApiModel from 'testit-api-client/model/CloneTestPlanApiModel';
   import CollectionFilter from 'testit-api-client/model/CollectionFilter';
   import CollectionOperator from 'testit-api-client/model/CollectionOperator';
   import CompositeFilter from 'testit-api-client/model/CompositeFilter';
@@ -6831,7 +6803,6 @@ declare module 'testit-api-client/index' {
   import CreateTestStatusApiModel from 'testit-api-client/model/CreateTestStatusApiModel';
   import CreateWorkItemApiModel from 'testit-api-client/model/CreateWorkItemApiModel';
   import CreateWorkItemCommentApiModel from 'testit-api-client/model/CreateWorkItemCommentApiModel';
-  import CreateWorkItemPreviewsApiModel from 'testit-api-client/model/CreateWorkItemPreviewsApiModel';
   import CreateWorkflowApiModel from 'testit-api-client/model/CreateWorkflowApiModel';
   import CustomAttributeApiResult from 'testit-api-client/model/CustomAttributeApiResult';
   import CustomAttributeChangeModel from 'testit-api-client/model/CustomAttributeChangeModel';
@@ -6896,8 +6867,6 @@ declare module 'testit-api-client/index' {
   import Filter from 'testit-api-client/model/Filter';
   import FilterModel from 'testit-api-client/model/FilterModel';
   import FilterOperator from 'testit-api-client/model/FilterOperator';
-  import GenerateWorkItemPreviewsApiModel from 'testit-api-client/model/GenerateWorkItemPreviewsApiModel';
-  import GenerateWorkItemPreviewsApiResult from 'testit-api-client/model/GenerateWorkItemPreviewsApiResult';
   import GetAIServiceModelsApiModel from 'testit-api-client/model/GetAIServiceModelsApiModel';
   import GetExternalFormApiResult from 'testit-api-client/model/GetExternalFormApiResult';
   import GetExternalIssueSuggestionsApiModel from 'testit-api-client/model/GetExternalIssueSuggestionsApiModel';
@@ -6963,8 +6932,6 @@ declare module 'testit-api-client/index' {
   import ParametersFilterApiModel from 'testit-api-client/model/ParametersFilterApiModel';
   import PeriodViewModel from 'testit-api-client/model/PeriodViewModel';
   import PeriodViewModelChangedFieldViewModel from 'testit-api-client/model/PeriodViewModelChangedFieldViewModel';
-  import PreviewsIssueLinkApiModel from 'testit-api-client/model/PreviewsIssueLinkApiModel';
-  import PreviewsIssueLinkApiResult from 'testit-api-client/model/PreviewsIssueLinkApiResult';
   import ProblemDetails from 'testit-api-client/model/ProblemDetails';
   import ProjectApiResult from 'testit-api-client/model/ProjectApiResult';
   import ProjectAttributesFilterModel from 'testit-api-client/model/ProjectAttributesFilterModel';
@@ -6992,6 +6959,10 @@ declare module 'testit-api-client/index' {
   import ProjectType from 'testit-api-client/model/ProjectType';
   import ProjectTypeModel from 'testit-api-client/model/ProjectTypeModel';
   import ProjectsFilterModel from 'testit-api-client/model/ProjectsFilterModel';
+  import RelatedTestCaseApiModel from 'testit-api-client/model/RelatedTestCaseApiModel';
+  import RelatedTestCaseResult from 'testit-api-client/model/RelatedTestCaseResult';
+  import RelatedWorkItemChangeViewModel from 'testit-api-client/model/RelatedWorkItemChangeViewModel';
+  import RelatedWorkItemChangeViewModelArrayChangedFieldViewModel from 'testit-api-client/model/RelatedWorkItemChangeViewModelArrayChangedFieldViewModel';
   import ReplaceProjectExternalServiceApiModel from 'testit-api-client/model/ReplaceProjectExternalServiceApiModel';
   import RequestType from 'testit-api-client/model/RequestType';
   import RequestTypeApiModel from 'testit-api-client/model/RequestTypeApiModel';
@@ -7039,6 +7010,7 @@ declare module 'testit-api-client/index' {
   import TagShortApiResult from 'testit-api-client/model/TagShortApiResult';
   import TagsExtractionApiModel from 'testit-api-client/model/TagsExtractionApiModel';
   import TagsFilterApiModel from 'testit-api-client/model/TagsFilterApiModel';
+  import TestCaseCoverageMode from 'testit-api-client/model/TestCaseCoverageMode';
   import TestPlanApiResult from 'testit-api-client/model/TestPlanApiResult';
   import TestPlanChangeModel from 'testit-api-client/model/TestPlanChangeModel';
   import TestPlanChangedFieldsViewModel from 'testit-api-client/model/TestPlanChangedFieldsViewModel';
@@ -7097,7 +7069,6 @@ declare module 'testit-api-client/index' {
   import TestPointShortModel from 'testit-api-client/model/TestPointShortModel';
   import TestPointShortResponseModel from 'testit-api-client/model/TestPointShortResponseModel';
   import TestPointStatus from 'testit-api-client/model/TestPointStatus';
-  import TestPointWithLastResultResponseModel from 'testit-api-client/model/TestPointWithLastResultResponseModel';
   import TestPointsExtractionModel from 'testit-api-client/model/TestPointsExtractionModel';
   import TestResultApiResult from 'testit-api-client/model/TestResultApiResult';
   import TestResultChangeViewModel from 'testit-api-client/model/TestResultChangeViewModel';
@@ -7148,6 +7119,7 @@ declare module 'testit-api-client/index' {
   import TestStatusModel from 'testit-api-client/model/TestStatusModel';
   import TestStatusShortApiResult from 'testit-api-client/model/TestStatusShortApiResult';
   import TestStatusType from 'testit-api-client/model/TestStatusType';
+  import TestStrategy from 'testit-api-client/model/TestStrategy';
   import TestSuiteApiResult from 'testit-api-client/model/TestSuiteApiResult';
   import TestSuiteChangeViewModel from 'testit-api-client/model/TestSuiteChangeViewModel';
   import TestSuiteChangeViewModelChangedFieldViewModel from 'testit-api-client/model/TestSuiteChangeViewModelChangedFieldViewModel';
@@ -7233,8 +7205,6 @@ declare module 'testit-api-client/index' {
   import WorkItemParameterKeyApiModel from 'testit-api-client/model/WorkItemParameterKeyApiModel';
   import WorkItemParameterKeyApiResult from 'testit-api-client/model/WorkItemParameterKeyApiResult';
   import WorkItemParameterKeyModel from 'testit-api-client/model/WorkItemParameterKeyModel';
-  import WorkItemPreviewApiModel from 'testit-api-client/model/WorkItemPreviewApiModel';
-  import WorkItemPreviewStepApiModel from 'testit-api-client/model/WorkItemPreviewStepApiModel';
   import WorkItemPriority from 'testit-api-client/model/WorkItemPriority';
   import WorkItemPriorityApiModel from 'testit-api-client/model/WorkItemPriorityApiModel';
   import WorkItemPriorityModel from 'testit-api-client/model/WorkItemPriorityModel';
@@ -7273,6 +7243,7 @@ declare module 'testit-api-client/index' {
   import WorkflowStatusApiResult from 'testit-api-client/model/WorkflowStatusApiResult';
   import AttachmentsApi from 'testit-api-client/api/AttachmentsApi';
   import AutoTestsApi from 'testit-api-client/api/AutoTestsApi';
+  import AutoTestsProjectApi from 'testit-api-client/api/AutoTestsProjectApi';
   import BackgroundJobsApi from 'testit-api-client/api/BackgroundJobsApi';
   import ConfigurationParametersApi from 'testit-api-client/api/ConfigurationParametersApi';
   import ConfigurationsApi from 'testit-api-client/api/ConfigurationsApi';
@@ -7306,7 +7277,7 @@ declare module 'testit-api-client/index' {
   import WorkItemsApi from 'testit-api-client/api/WorkItemsApi';
   import WorkItemsCommentsApi from 'testit-api-client/api/WorkItemsCommentsApi';
   import WorkflowsApi from 'testit-api-client/api/WorkflowsApi';
-  export { ApiClient, AIServiceModelApiResult, AIServiceModelApiResultCountReply, AIServiceModelApiResultGroup, AIServiceModelApiResultGroupedReply, AIServiceModelApiResultIReply, AIServiceModelApiResultReply, ActionUpdate, ApiExternalServiceCategory, AssignAttachmentApiModel, AssignAutoTestCaseIdApiModel, AssignIterationApiModel, AttachmentApiResult, AttachmentChangeViewModel, AttachmentChangeViewModelArrayChangedFieldViewModel, AttachmentModel, AttachmentPutModel, AttachmentPutModelAutoTestStepResultsModel, AttachmentUpdateRequest, AuditApiResult, AutoTest, AutoTestApiResult, AutoTestAverageDurationApiResult, AutoTestBulkDeleteApiModel, AutoTestBulkDeleteApiResult, AutoTestCaseApiModel, AutoTestCaseResult, AutoTestChangeViewModel, AutoTestChangeViewModelArrayChangedFieldViewModel, AutoTestClassCountApiModel, AutoTestCreateApiModel, AutoTestExtractionApiModel, AutoTestFilterApiModel, AutoTestFilterModel, AutoTestFlakyBulkApiModel, AutoTestIdModel, AutoTestModel, AutoTestModelV2GetModel, AutoTestNamespaceApiResult, AutoTestNamespaceCountApiModel, AutoTestNamespacesCountResponse, AutoTestOutcome, AutoTestProjectSettingsApiModel, AutoTestProjectSettingsApiResult, AutoTestResultHistoryApiResult, AutoTestResultHistorySelectApiModel, AutoTestResultReasonShort, AutoTestResultsForTestRunModel, AutoTestSearchApiModel, AutoTestSearchIncludeApiModel, AutoTestSelectApiModel, AutoTestSelectModel, AutoTestShortApiResult, AutoTestStep, AutoTestStepApiModel, AutoTestStepApiResult, AutoTestStepModel, AutoTestStepResult, AutoTestStepResultUpdateRequest, AutoTestStepResultsApiResult, AutoTestUpdateApiModel, AutoTestWorkItemIdentifierApiResult, AutoTestsExtractionModel, AutotestResultOutcome, AutotestResultReasonFilterModel, AutotestResultReasonShortGetModel, AvailableFailureCategory, AvailableTestResultOutcome, BackgroundJobAttachmentModel, BackgroundJobFilterModel, BackgroundJobGetModel, BackgroundJobState, BackgroundJobType, BooleanChangedFieldViewModel, BooleanNullableChangedFieldViewModel, CollectionFilter, CollectionOperator, CompositeFilter, ConfigurationByParametersModel, ConfigurationExtractionApiModel, ConfigurationExtractionModel, ConfigurationFilterApiModel, ConfigurationFilterModel, ConfigurationModel, ConfigurationParameterApiModel, ConfigurationParameterApiResult, ConfigurationParameterPreviewApiResult, ConfigurationParameterPreviewApiResultCountReply, ConfigurationParameterPreviewApiResultGroup, ConfigurationParameterPreviewApiResultGroupedReply, ConfigurationParameterPreviewApiResultIReply, ConfigurationParameterPreviewApiResultReply, ConfigurationParameterProjectApiModel, ConfigurationParameterValueApiModel, ConfigurationParameterValueApiResult, ConfigurationParameterValueApiResultApiCollectionPreview, ConfigurationPostModel, ConfigurationPutModel, ConfigurationSelectApiModel, ConfigurationSelectModel, ConfigurationShort, ConfigurationShortApiResult, ConfigurationShortModel, CreateDefectApiModel, CreateEmptyTestRunApiModel, CreateFailureCategoryApiModel, CreateFailureClassRegexApiModel, CreateLinkApiModel, CreateParameterApiModel, CreateProjectApiModel, CreateProjectFailureCategoryApiModel, CreateStepApiModel, CreateTagApiModel, CreateTestPlanApiModel, CreateTestRunAndFillByAutoTestCasesApiModel, CreateTestRunAndFillByAutoTestsApiModel, CreateTestRunAndFillByConfigurationsApiModel, CreateTestRunAndFillByWorkItemsApiModel, CreateTestStatusApiModel, CreateWorkItemApiModel, CreateWorkItemCommentApiModel, CreateWorkItemPreviewsApiModel, CreateWorkflowApiModel, CustomAttributeApiResult, CustomAttributeChangeModel, CustomAttributeModel, CustomAttributeOptionApiResult, CustomAttributeOptionModel, CustomAttributeOptionPostModel, CustomAttributePostModel, CustomAttributePutModel, CustomAttributeSearchQueryModel, CustomAttributeSearchResponseModel, CustomAttributeTemplateModel, CustomAttributeTemplatePostModel, CustomAttributeTemplatePutModel, CustomAttributeTemplateSearchQueryModel, CustomAttributeTemplateValidationResult, CustomAttributeTestPlanProjectRelationPutModel, CustomAttributeType, CustomAttributeTypesEnum, CustomAttributeValidationResult, DateTimeRangeSelectorModel, DefectApiModel, DeletionState, DemoProjectApiResult, DetailedProjectApiResult, EnableProjectExternalServiceApiModel, ExternalFormAllowedValueModel, ExternalFormCreateModel, ExternalFormFieldModel, ExternalFormLinkModel, ExternalFormModel, ExternalIssueApiField, ExternalIssueApiFieldSuggestion, ExternalIssueApiFieldSuggestionCountReply, ExternalIssueApiFieldSuggestionGroup, ExternalIssueApiFieldSuggestionGroupedReply, ExternalIssueApiFieldSuggestionIReply, ExternalIssueApiFieldSuggestionReply, ExternalIssueApiMetadata, ExternalIssueApiPriority, ExternalIssueApiResult, ExternalIssueApiType, ExternalIssueExternalServiceApiResult, ExternalIssueMetadataModel, ExternalIssueModel, ExternalIssuePriorityModel, ExternalIssueTypeModel, ExternalLinkModel, ExternalServiceMetadataApiResult, ExternalServicesMetadataApiResult, FailureCategory, FailureCategoryApiResult, FailureCategoryGroupApiModel, FailureCategoryGroupApiResult, FailureCategoryGroupItemApiResult, FailureCategoryGroupItemApiResultReply, FailureCategoryGroupSearchApiModel, FailureCategoryItemApiResult, FailureCategoryModel, FailureClassRegexApiResult, FieldFilter, Filter, FilterModel, FilterOperator, GenerateWorkItemPreviewsApiModel, GenerateWorkItemPreviewsApiResult, GetAIServiceModelsApiModel, GetExternalFormApiResult, GetExternalIssueSuggestionsApiModel, GetShortProjectsApiModel, GetXlsxTestPointsByTestPlanApiModel, GlobalCustomAttributePostModel, GlobalCustomAttributeUpdateModel, Group, GroupKey, GuidChangedFieldViewModel, GuidExtractionModel, GuidNullableChangedFieldViewModel, IFilter, ImageResizeType, Inquiry, Int32ChangedFieldViewModel, Int32RangeSelectorModel, Int64ChangedFieldViewModel, Int64RangeSelectorModel, IterationApiResult, IterationModel, JsonElement, JsonValueKind, Label, LabelApiModel, LabelApiResult, LabelShortModel, LastTestResultApiResult, LastTestResultModel, LayerApiModel, LayerApiResult, LayerSource, LinkApiResult, LinkCreateApiModel, LinkModel, LinkPostModel, LinkPutModel, LinkShortApiResult, LinkShortModel, LinkType, LinkUpdateApiModel, ListSortDirection, LogicalOperator, ManualRerunApiResult, ManualRerunSelectTestResultsApiModel, ManualRerunTestResultApiModel, Mode, NamedEntityApiModel, NotificationModel, NotificationQueryFilterModel, NotificationTypeModel, OpenIdConnectionClientShortModel, OpenIdConnectionSettingsShortClientModel, Operation, Order, Page, ParameterApiResult, ParameterGroupApiResult, ParameterGroupsFilterApiModel, ParameterIterationModel, ParameterShortApiResult, ParameterShortModel, ParametersFilterApiModel, PeriodViewModel, PeriodViewModelChangedFieldViewModel, PreviewsIssueLinkApiModel, PreviewsIssueLinkApiResult, ProblemDetails, ProjectApiResult, ProjectAttributesFilterModel, ProjectCustomAttributeTemplateGetModel, ProjectCustomAttributesTemplatesFilterModel, ProjectDetailedFailureCategoryApiResult, ProjectExternalServiceApiResult, ProjectExternalServiceSettingsApiResult, ProjectExternalServicesApiResult, ProjectExtractionModel, ProjectFailureCategoryApiResult, ProjectFailureCategoryGroupItemApiResult, ProjectFailureCategoryGroupItemApiResultReply, ProjectNameApiResult, ProjectNameApiResultApiCollectionPreview, ProjectSelectModel, ProjectShortApiResult, ProjectShortApiResultCountReply, ProjectShortApiResultGroup, ProjectShortApiResultGroupedReply, ProjectShortApiResultIReply, ProjectShortApiResultReply, ProjectShortestModel, ProjectTestPlansFilterModel, ProjectType, ProjectTypeModel, ProjectsFilterModel, ReplaceProjectExternalServiceApiModel, RequestType, RequestTypeApiModel, RequestTypeModel, RerunTestResultApiResult, RerunsApiResult, ScheduleAutoTestsReportImportApiModel, ScheduleAutoTestsReportImportsApiModel, SearchConfigurationParametersApiModel, SearchCustomAttributeTemplateGetModel, SearchExternalIssuesApiModel, SearchTestRunsApiModel, SearchTestStatusesApiModel, SearchWebhooksQueryModel, SearchWorkItemLinkUrlsApiResult, SearchWorkflowProjectsApiModel, SearchWorkflowsApiModel, SectionModel, SectionMoveModel, SectionPostModel, SectionPutModel, SectionRenameModel, SectionWithStepsModel, SelectTagsApiModel, SharedStepChangeViewModel, SharedStepModel, SharedStepReferenceModel, SharedStepReferenceSectionModel, SharedStepReferenceSectionsQueryFilterModel, SharedStepReferencesQueryFilterModel, SharedStepResultApiModel, ShortConfiguration, StepCommentApiModel, StepModel, StepPostModel, StepPutModel, StepResultApiModel, StringArrayChangedFieldViewModel, StringChangedFieldViewModel, StringChangedFieldWithDiffsViewModel, StringExtractionModel, TagApiModel, TagApiResult, TagModel, TagShortApiResult, TagsExtractionApiModel, TagsFilterApiModel, TestPlanApiResult, TestPlanChangeModel, TestPlanChangedFieldsViewModel, TestPlanExtractionModel, TestPlanGroupByStatus, TestPlanGroupByStatusCode, TestPlanGroupByStatusType, TestPlanGroupByTester, TestPlanGroupByTesterAndStatus, TestPlanGroupByTesterAndStatusCode, TestPlanLink, TestPlanModel, TestPlanSelectModel, TestPlanShortModel, TestPlanStatus, TestPlanStatusModel, TestPlanSummaryModel, TestPlanTagApiResult, TestPlanTestPointsAnalyticsApiModel, TestPlanTestPointsAnalyticsApiResult, TestPlanTestPointsApiModel, TestPlanTestPointsAutoTestsRerunApiModel, TestPlanTestPointsAutoTestsRunApiModel, TestPlanTestPointsExtractionApiModel, TestPlanTestPointsGroupApiModel, TestPlanTestPointsGroupApiResult, TestPlanTestPointsGroupSearchApiResult, TestPlanTestPointsGroupSearchItemApiResult, TestPlanTestPointsInquiryApiModel, TestPlanTestPointsSearchApiModel, TestPlanTestPointsSearchApiResult, TestPlanTestPointsSearchStatusCountersApiResult, TestPlanTestPointsSectionSearchApiResult, TestPlanTestPointsSetTestersApiModel, TestPlanTestPointsStatusCodeGroupApiResult, TestPlanTestPointsStatusGroupApiResult, TestPlanTestPointsStatusTypeGroupApiResult, TestPlanTestPointsTestSuiteSearchApiResult, TestPlanTestPointsTesterAndStatusGroupApiResult, TestPlanTestPointsTesterAndStatusTypeGroupApiResult, TestPlanTestPointsTesterGroupApiResult, TestPlanTestPointsWorkItemSearchApiResult, TestPlanWithAnalyticModel, TestPlanWithTestSuiteTreeModel, TestPoint, TestPointAnalyticResult, TestPointByTestSuiteModel, TestPointChangeViewModel, TestPointChangeViewModelChangedFieldViewModel, TestPointFilterModel, TestPointFilterRequestModel, TestPointResultApiResult, TestPointSelectModel, TestPointSelector, TestPointShortApiResult, TestPointShortModel, TestPointShortResponseModel, TestPointStatus, TestPointWithLastResultResponseModel, TestPointsExtractionModel, TestResultApiResult, TestResultChangeViewModel, TestResultChangeViewModelChangedFieldViewModel, TestResultChronologyModel, TestResultFailureClassApiResult, TestResultHistoryReportApiResult, TestResultLinkApiResult, TestResultOutcome, TestResultResponse, TestResultShortApiResult, TestResultShortResponse, TestResultStepCommentUpdateRequest, TestResultUpdateV2Request, TestResultV2GetModel, TestResultV2ShortModel, TestResultsExtractionApiModel, TestResultsFilterApiModel, TestResultsLocalFilterModel, TestResultsSelectApiModel, TestResultsStatisticsApiResult, TestResultsStatisticsFailureCategoriesApiResult, TestResultsStatisticsStatusesApiResult, TestRunAnalyticApiResult, TestRunApiResult, TestRunByAutoTestApiResult, TestRunExtractionApiModel, TestRunFilterApiModel, TestRunGroupByFailureClassApiResult, TestRunGroupByStatusApiResult, TestRunGroupByStatusTypeApiResult, TestRunLaunchOptionApiModel, TestRunNameApiResult, TestRunSelectApiModel, TestRunShortApiResult, TestRunState, TestRunStatisticsFilterApiModel, TestRunTestResultsPartialBulkSetModel, TestRunTestResultsSelectModel, TestRunV2ApiResult, TestStatusApiResult, TestStatusApiResultCountReply, TestStatusApiResultGroup, TestStatusApiResultGroupedReply, TestStatusApiResultIReply, TestStatusApiResultReply, TestStatusApiType, TestStatusModel, TestStatusShortApiResult, TestStatusType, TestSuiteApiResult, TestSuiteChangeViewModel, TestSuiteChangeViewModelChangedFieldViewModel, TestSuiteHierarchyApiResult, TestSuiteTestPlanApiModel, TestSuiteType, TestSuiteTypeApiResult, TestSuiteV2GetModel, TestSuiteV2PostModel, TestSuiteV2PutModel, TestSuiteWithChildrenModel, TestSuiteWorkItemsSearchModel, UpdateEmptyTestRunApiModel, UpdateFailureCategoryApiModel, UpdateFailureCategoryProjectApiModel, UpdateFailureClassRegexApiModel, UpdateLinkApiModel, UpdateMultipleAttachmentsApiModel, UpdateMultipleLinksApiModel, UpdateMultipleTagsApiModel, UpdateMultipleTestRunsApiModel, UpdateParameterApiModel, UpdateProjectApiModel, UpdateStepApiModel, UpdateTagApiModel, UpdateTestPlanApiModel, UpdateTestStatusApiModel, UpdateWorkItemApiModel, UpdateWorkItemCommentApiModel, UpdateWorkflowApiModel, UserCustomNameValidationResponse, UserNameApiResult, ValidationProblemDetails, WebHookEventType, WebHookEventTypeModel, WebHookEventTypeRequest, WebHookModel, WebHookPostModel, WebHookTestModel, WebhookBulkUpdateApiModel, WebhookLogApiResult, WebhookResponse, WebhookVariablesType, WebhooksDeleteApiModel, WebhooksDeleteFilterApiModel, WebhooksExtractionApiModel, WebhooksFilterApiModel, WebhooksUpdateApiModel, WebhooksUpdateApiResult, WorkItemApiResult, WorkItemChangeModel, WorkItemChangedAttributeViewModel, WorkItemChangedFieldsViewModel, WorkItemCommentApiResult, WorkItemEntityTypeApiModel, WorkItemExternalMetadataFieldFilterApiModel, WorkItemExternalMetadataFieldFilterModel, WorkItemExternalMetadataFilterApiModel, WorkItemExternalMetadataFilterModel, WorkItemExtractionApiModel, WorkItemExtractionModel, WorkItemFilterApiModel, WorkItemFilterModel, WorkItemGroupGetModel, WorkItemGroupModel, WorkItemGroupType, WorkItemIdApiModel, WorkItemIndexApiResult, WorkItemLayerApiResult, WorkItemLikeModel, WorkItemLinkChangeViewModel, WorkItemLinkChangeViewModelArrayChangedFieldViewModel, WorkItemLinkExtractionApiModel, WorkItemLinkFilterApiModel, WorkItemLinkFilterModel, WorkItemLinkUrlApiModel, WorkItemLinkUrlApiResult, WorkItemLinkUrlFilterApiModel, WorkItemLocalFilterModel, WorkItemLocalSelectModel, WorkItemModel, WorkItemMovePostModel, WorkItemParameterKeyApiModel, WorkItemParameterKeyApiResult, WorkItemParameterKeyModel, WorkItemPreviewApiModel, WorkItemPreviewStepApiModel, WorkItemPriority, WorkItemPriorityApiModel, WorkItemPriorityModel, WorkItemSearchQueryModel, WorkItemSelectApiModel, WorkItemSelectModel, WorkItemShortApiResult, WorkItemShortModel, WorkItemSourceTypeApiModel, WorkItemSourceTypeModel, WorkItemState, WorkItemStateApiModel, WorkItemStates, WorkItemStepChangeViewModel, WorkItemStepChangeViewModelArrayChangedFieldWithDiffsViewModel, WorkItemTypeModel, WorkItemUpdatingFieldsApiModel, WorkItemUpdatingFieldsApiResult, WorkItemVersionModel, WorkflowApiResult, WorkflowExistsByNameApiResult, WorkflowProjectApiResult, WorkflowProjectApiResultApiCollectionPreview, WorkflowProjectApiResultCountReply, WorkflowProjectApiResultGroup, WorkflowProjectApiResultGroupedReply, WorkflowProjectApiResultIReply, WorkflowProjectApiResultReply, WorkflowShortApiResult, WorkflowShortApiResultCountReply, WorkflowShortApiResultGroup, WorkflowShortApiResultGroupedReply, WorkflowShortApiResultIReply, WorkflowShortApiResultReply, WorkflowStatusApiModel, WorkflowStatusApiResult, AttachmentsApi, AutoTestsApi, BackgroundJobsApi, ConfigurationParametersApi, ConfigurationsApi, CustomAttributeTemplatesApi, CustomAttributesApi, ExternalIssuesApi, NotificationsApi, OpenIdConnectionsApi, ParametersApi, ProjectAttributeTemplatesApi, ProjectAttributesApi, ProjectConfigurationsApi, ProjectSectionsApi, ProjectSettingsApi, ProjectTestPlanAttributesApi, ProjectTestPlanTestPointsApi, ProjectTestPlansApi, ProjectWorkItemsApi, ProjectsApi, SectionsApi, TagsApi, TestPlansApi, TestPointsApi, TestResultsApi, TestRunsApi, TestStatusesApi, TestSuitesApi, UsersApi, WebhooksApi, WebhooksLogsApi, WorkItemsApi, WorkItemsCommentsApi, WorkflowsApi };
+  export { ApiClient, AIServiceModelApiResult, AIServiceModelApiResultCountReply, AIServiceModelApiResultGroup, AIServiceModelApiResultGroupedReply, AIServiceModelApiResultIReply, AIServiceModelApiResultReply, ActionUpdate, ApiExternalServiceCategory, AssignAttachmentApiModel, AssignIterationApiModel, AssignRelatedTestCaseIdApiModel, AttachmentApiResult, AttachmentChangeViewModel, AttachmentChangeViewModelArrayChangedFieldViewModel, AttachmentModel, AttachmentPutModel, AttachmentPutModelAutoTestStepResultsModel, AttachmentUpdateRequest, AuditApiResult, AutoTest, AutoTestApiResult, AutoTestAverageDurationApiResult, AutoTestBulkDeleteApiModel, AutoTestBulkDeleteApiResult, AutoTestCase, AutoTestCaseModel, AutoTestChangeViewModel, AutoTestChangeViewModelArrayChangedFieldViewModel, AutoTestClassCountApiModel, AutoTestCreateApiModel, AutoTestExtractionApiModel, AutoTestFilterApiModel, AutoTestFilterModel, AutoTestFlakyBulkApiModel, AutoTestIdModel, AutoTestLayerModel, AutoTestModel, AutoTestModelV2GetModel, AutoTestNamespaceApiResult, AutoTestNamespaceCountApiModel, AutoTestNamespacesCountResponse, AutoTestOutcome, AutoTestProjectSettingsApiModel, AutoTestProjectSettingsApiResult, AutoTestResultHistoryApiResult, AutoTestResultHistorySelectApiModel, AutoTestResultReasonShort, AutoTestResultsForTestRunModel, AutoTestSearchApiModel, AutoTestSearchIncludeApiModel, AutoTestSelectApiModel, AutoTestSelectModel, AutoTestShortApiResult, AutoTestStep, AutoTestStepApiModel, AutoTestStepApiResult, AutoTestStepModel, AutoTestStepResult, AutoTestStepResultUpdateRequest, AutoTestStepResultsApiResult, AutoTestUpdateApiModel, AutoTestWorkItemIdentifierApiResult, AutoTestsExtractionModel, AutotestResultOutcome, AutotestResultReasonFilterModel, AutotestResultReasonShortGetModel, AvailableFailureCategory, AvailableTestResultOutcome, BackgroundJobAttachmentModel, BackgroundJobFilterModel, BackgroundJobGetModel, BackgroundJobState, BackgroundJobType, BooleanChangedFieldViewModel, BooleanNullableChangedFieldViewModel, CloneTestPlanApiModel, CollectionFilter, CollectionOperator, CompositeFilter, ConfigurationByParametersModel, ConfigurationExtractionApiModel, ConfigurationExtractionModel, ConfigurationFilterApiModel, ConfigurationFilterModel, ConfigurationModel, ConfigurationParameterApiModel, ConfigurationParameterApiResult, ConfigurationParameterPreviewApiResult, ConfigurationParameterPreviewApiResultCountReply, ConfigurationParameterPreviewApiResultGroup, ConfigurationParameterPreviewApiResultGroupedReply, ConfigurationParameterPreviewApiResultIReply, ConfigurationParameterPreviewApiResultReply, ConfigurationParameterProjectApiModel, ConfigurationParameterValueApiModel, ConfigurationParameterValueApiResult, ConfigurationParameterValueApiResultApiCollectionPreview, ConfigurationPostModel, ConfigurationPutModel, ConfigurationSelectApiModel, ConfigurationSelectModel, ConfigurationShort, ConfigurationShortApiResult, ConfigurationShortModel, CreateDefectApiModel, CreateEmptyTestRunApiModel, CreateFailureCategoryApiModel, CreateFailureClassRegexApiModel, CreateLinkApiModel, CreateParameterApiModel, CreateProjectApiModel, CreateProjectFailureCategoryApiModel, CreateStepApiModel, CreateTagApiModel, CreateTestPlanApiModel, CreateTestRunAndFillByAutoTestCasesApiModel, CreateTestRunAndFillByAutoTestsApiModel, CreateTestRunAndFillByConfigurationsApiModel, CreateTestRunAndFillByWorkItemsApiModel, CreateTestStatusApiModel, CreateWorkItemApiModel, CreateWorkItemCommentApiModel, CreateWorkflowApiModel, CustomAttributeApiResult, CustomAttributeChangeModel, CustomAttributeModel, CustomAttributeOptionApiResult, CustomAttributeOptionModel, CustomAttributeOptionPostModel, CustomAttributePostModel, CustomAttributePutModel, CustomAttributeSearchQueryModel, CustomAttributeSearchResponseModel, CustomAttributeTemplateModel, CustomAttributeTemplatePostModel, CustomAttributeTemplatePutModel, CustomAttributeTemplateSearchQueryModel, CustomAttributeTemplateValidationResult, CustomAttributeTestPlanProjectRelationPutModel, CustomAttributeType, CustomAttributeTypesEnum, CustomAttributeValidationResult, DateTimeRangeSelectorModel, DefectApiModel, DeletionState, DemoProjectApiResult, DetailedProjectApiResult, EnableProjectExternalServiceApiModel, ExternalFormAllowedValueModel, ExternalFormCreateModel, ExternalFormFieldModel, ExternalFormLinkModel, ExternalFormModel, ExternalIssueApiField, ExternalIssueApiFieldSuggestion, ExternalIssueApiFieldSuggestionCountReply, ExternalIssueApiFieldSuggestionGroup, ExternalIssueApiFieldSuggestionGroupedReply, ExternalIssueApiFieldSuggestionIReply, ExternalIssueApiFieldSuggestionReply, ExternalIssueApiMetadata, ExternalIssueApiPriority, ExternalIssueApiResult, ExternalIssueApiType, ExternalIssueExternalServiceApiResult, ExternalIssueMetadataModel, ExternalIssueModel, ExternalIssuePriorityModel, ExternalIssueTypeModel, ExternalLinkModel, ExternalServiceMetadataApiResult, ExternalServicesMetadataApiResult, FailureCategory, FailureCategoryApiResult, FailureCategoryGroupApiModel, FailureCategoryGroupApiResult, FailureCategoryGroupItemApiResult, FailureCategoryGroupItemApiResultReply, FailureCategoryGroupSearchApiModel, FailureCategoryItemApiResult, FailureCategoryModel, FailureClassRegexApiResult, FieldFilter, Filter, FilterModel, FilterOperator, GetAIServiceModelsApiModel, GetExternalFormApiResult, GetExternalIssueSuggestionsApiModel, GetShortProjectsApiModel, GetXlsxTestPointsByTestPlanApiModel, GlobalCustomAttributePostModel, GlobalCustomAttributeUpdateModel, Group, GroupKey, GuidChangedFieldViewModel, GuidExtractionModel, GuidNullableChangedFieldViewModel, IFilter, ImageResizeType, Inquiry, Int32ChangedFieldViewModel, Int32RangeSelectorModel, Int64ChangedFieldViewModel, Int64RangeSelectorModel, IterationApiResult, IterationModel, JsonElement, JsonValueKind, Label, LabelApiModel, LabelApiResult, LabelShortModel, LastTestResultApiResult, LastTestResultModel, LayerApiModel, LayerApiResult, LayerSource, LinkApiResult, LinkCreateApiModel, LinkModel, LinkPostModel, LinkPutModel, LinkShortApiResult, LinkShortModel, LinkType, LinkUpdateApiModel, ListSortDirection, LogicalOperator, ManualRerunApiResult, ManualRerunSelectTestResultsApiModel, ManualRerunTestResultApiModel, Mode, NamedEntityApiModel, NotificationModel, NotificationQueryFilterModel, NotificationTypeModel, OpenIdConnectionClientShortModel, OpenIdConnectionSettingsShortClientModel, Operation, Order, Page, ParameterApiResult, ParameterGroupApiResult, ParameterGroupsFilterApiModel, ParameterIterationModel, ParameterShortApiResult, ParameterShortModel, ParametersFilterApiModel, PeriodViewModel, PeriodViewModelChangedFieldViewModel, ProblemDetails, ProjectApiResult, ProjectAttributesFilterModel, ProjectCustomAttributeTemplateGetModel, ProjectCustomAttributesTemplatesFilterModel, ProjectDetailedFailureCategoryApiResult, ProjectExternalServiceApiResult, ProjectExternalServiceSettingsApiResult, ProjectExternalServicesApiResult, ProjectExtractionModel, ProjectFailureCategoryApiResult, ProjectFailureCategoryGroupItemApiResult, ProjectFailureCategoryGroupItemApiResultReply, ProjectNameApiResult, ProjectNameApiResultApiCollectionPreview, ProjectSelectModel, ProjectShortApiResult, ProjectShortApiResultCountReply, ProjectShortApiResultGroup, ProjectShortApiResultGroupedReply, ProjectShortApiResultIReply, ProjectShortApiResultReply, ProjectShortestModel, ProjectTestPlansFilterModel, ProjectType, ProjectTypeModel, ProjectsFilterModel, RelatedTestCaseApiModel, RelatedTestCaseResult, RelatedWorkItemChangeViewModel, RelatedWorkItemChangeViewModelArrayChangedFieldViewModel, ReplaceProjectExternalServiceApiModel, RequestType, RequestTypeApiModel, RequestTypeModel, RerunTestResultApiResult, RerunsApiResult, ScheduleAutoTestsReportImportApiModel, ScheduleAutoTestsReportImportsApiModel, SearchConfigurationParametersApiModel, SearchCustomAttributeTemplateGetModel, SearchExternalIssuesApiModel, SearchTestRunsApiModel, SearchTestStatusesApiModel, SearchWebhooksQueryModel, SearchWorkItemLinkUrlsApiResult, SearchWorkflowProjectsApiModel, SearchWorkflowsApiModel, SectionModel, SectionMoveModel, SectionPostModel, SectionPutModel, SectionRenameModel, SectionWithStepsModel, SelectTagsApiModel, SharedStepChangeViewModel, SharedStepModel, SharedStepReferenceModel, SharedStepReferenceSectionModel, SharedStepReferenceSectionsQueryFilterModel, SharedStepReferencesQueryFilterModel, SharedStepResultApiModel, ShortConfiguration, StepCommentApiModel, StepModel, StepPostModel, StepPutModel, StepResultApiModel, StringArrayChangedFieldViewModel, StringChangedFieldViewModel, StringChangedFieldWithDiffsViewModel, StringExtractionModel, TagApiModel, TagApiResult, TagModel, TagShortApiResult, TagsExtractionApiModel, TagsFilterApiModel, TestCaseCoverageMode, TestPlanApiResult, TestPlanChangeModel, TestPlanChangedFieldsViewModel, TestPlanExtractionModel, TestPlanGroupByStatus, TestPlanGroupByStatusCode, TestPlanGroupByStatusType, TestPlanGroupByTester, TestPlanGroupByTesterAndStatus, TestPlanGroupByTesterAndStatusCode, TestPlanLink, TestPlanModel, TestPlanSelectModel, TestPlanShortModel, TestPlanStatus, TestPlanStatusModel, TestPlanSummaryModel, TestPlanTagApiResult, TestPlanTestPointsAnalyticsApiModel, TestPlanTestPointsAnalyticsApiResult, TestPlanTestPointsApiModel, TestPlanTestPointsAutoTestsRerunApiModel, TestPlanTestPointsAutoTestsRunApiModel, TestPlanTestPointsExtractionApiModel, TestPlanTestPointsGroupApiModel, TestPlanTestPointsGroupApiResult, TestPlanTestPointsGroupSearchApiResult, TestPlanTestPointsGroupSearchItemApiResult, TestPlanTestPointsInquiryApiModel, TestPlanTestPointsSearchApiModel, TestPlanTestPointsSearchApiResult, TestPlanTestPointsSearchStatusCountersApiResult, TestPlanTestPointsSectionSearchApiResult, TestPlanTestPointsSetTestersApiModel, TestPlanTestPointsStatusCodeGroupApiResult, TestPlanTestPointsStatusGroupApiResult, TestPlanTestPointsStatusTypeGroupApiResult, TestPlanTestPointsTestSuiteSearchApiResult, TestPlanTestPointsTesterAndStatusGroupApiResult, TestPlanTestPointsTesterAndStatusTypeGroupApiResult, TestPlanTestPointsTesterGroupApiResult, TestPlanTestPointsWorkItemSearchApiResult, TestPlanWithAnalyticModel, TestPlanWithTestSuiteTreeModel, TestPoint, TestPointAnalyticResult, TestPointByTestSuiteModel, TestPointChangeViewModel, TestPointChangeViewModelChangedFieldViewModel, TestPointFilterModel, TestPointFilterRequestModel, TestPointResultApiResult, TestPointSelectModel, TestPointSelector, TestPointShortApiResult, TestPointShortModel, TestPointShortResponseModel, TestPointStatus, TestPointsExtractionModel, TestResultApiResult, TestResultChangeViewModel, TestResultChangeViewModelChangedFieldViewModel, TestResultChronologyModel, TestResultFailureClassApiResult, TestResultHistoryReportApiResult, TestResultLinkApiResult, TestResultOutcome, TestResultResponse, TestResultShortApiResult, TestResultShortResponse, TestResultStepCommentUpdateRequest, TestResultUpdateV2Request, TestResultV2GetModel, TestResultV2ShortModel, TestResultsExtractionApiModel, TestResultsFilterApiModel, TestResultsLocalFilterModel, TestResultsSelectApiModel, TestResultsStatisticsApiResult, TestResultsStatisticsFailureCategoriesApiResult, TestResultsStatisticsStatusesApiResult, TestRunAnalyticApiResult, TestRunApiResult, TestRunByAutoTestApiResult, TestRunExtractionApiModel, TestRunFilterApiModel, TestRunGroupByFailureClassApiResult, TestRunGroupByStatusApiResult, TestRunGroupByStatusTypeApiResult, TestRunLaunchOptionApiModel, TestRunNameApiResult, TestRunSelectApiModel, TestRunShortApiResult, TestRunState, TestRunStatisticsFilterApiModel, TestRunTestResultsPartialBulkSetModel, TestRunTestResultsSelectModel, TestRunV2ApiResult, TestStatusApiResult, TestStatusApiResultCountReply, TestStatusApiResultGroup, TestStatusApiResultGroupedReply, TestStatusApiResultIReply, TestStatusApiResultReply, TestStatusApiType, TestStatusModel, TestStatusShortApiResult, TestStatusType, TestStrategy, TestSuiteApiResult, TestSuiteChangeViewModel, TestSuiteChangeViewModelChangedFieldViewModel, TestSuiteHierarchyApiResult, TestSuiteTestPlanApiModel, TestSuiteType, TestSuiteTypeApiResult, TestSuiteV2GetModel, TestSuiteV2PostModel, TestSuiteV2PutModel, TestSuiteWithChildrenModel, TestSuiteWorkItemsSearchModel, UpdateEmptyTestRunApiModel, UpdateFailureCategoryApiModel, UpdateFailureCategoryProjectApiModel, UpdateFailureClassRegexApiModel, UpdateLinkApiModel, UpdateMultipleAttachmentsApiModel, UpdateMultipleLinksApiModel, UpdateMultipleTagsApiModel, UpdateMultipleTestRunsApiModel, UpdateParameterApiModel, UpdateProjectApiModel, UpdateStepApiModel, UpdateTagApiModel, UpdateTestPlanApiModel, UpdateTestStatusApiModel, UpdateWorkItemApiModel, UpdateWorkItemCommentApiModel, UpdateWorkflowApiModel, UserCustomNameValidationResponse, UserNameApiResult, ValidationProblemDetails, WebHookEventType, WebHookEventTypeModel, WebHookEventTypeRequest, WebHookModel, WebHookPostModel, WebHookTestModel, WebhookBulkUpdateApiModel, WebhookLogApiResult, WebhookResponse, WebhookVariablesType, WebhooksDeleteApiModel, WebhooksDeleteFilterApiModel, WebhooksExtractionApiModel, WebhooksFilterApiModel, WebhooksUpdateApiModel, WebhooksUpdateApiResult, WorkItemApiResult, WorkItemChangeModel, WorkItemChangedAttributeViewModel, WorkItemChangedFieldsViewModel, WorkItemCommentApiResult, WorkItemEntityTypeApiModel, WorkItemExternalMetadataFieldFilterApiModel, WorkItemExternalMetadataFieldFilterModel, WorkItemExternalMetadataFilterApiModel, WorkItemExternalMetadataFilterModel, WorkItemExtractionApiModel, WorkItemExtractionModel, WorkItemFilterApiModel, WorkItemFilterModel, WorkItemGroupGetModel, WorkItemGroupModel, WorkItemGroupType, WorkItemIdApiModel, WorkItemIndexApiResult, WorkItemLayerApiResult, WorkItemLikeModel, WorkItemLinkChangeViewModel, WorkItemLinkChangeViewModelArrayChangedFieldViewModel, WorkItemLinkExtractionApiModel, WorkItemLinkFilterApiModel, WorkItemLinkFilterModel, WorkItemLinkUrlApiModel, WorkItemLinkUrlApiResult, WorkItemLinkUrlFilterApiModel, WorkItemLocalFilterModel, WorkItemLocalSelectModel, WorkItemModel, WorkItemMovePostModel, WorkItemParameterKeyApiModel, WorkItemParameterKeyApiResult, WorkItemParameterKeyModel, WorkItemPriority, WorkItemPriorityApiModel, WorkItemPriorityModel, WorkItemSearchQueryModel, WorkItemSelectApiModel, WorkItemSelectModel, WorkItemShortApiResult, WorkItemShortModel, WorkItemSourceTypeApiModel, WorkItemSourceTypeModel, WorkItemState, WorkItemStateApiModel, WorkItemStates, WorkItemStepChangeViewModel, WorkItemStepChangeViewModelArrayChangedFieldWithDiffsViewModel, WorkItemTypeModel, WorkItemUpdatingFieldsApiModel, WorkItemUpdatingFieldsApiResult, WorkItemVersionModel, WorkflowApiResult, WorkflowExistsByNameApiResult, WorkflowProjectApiResult, WorkflowProjectApiResultApiCollectionPreview, WorkflowProjectApiResultCountReply, WorkflowProjectApiResultGroup, WorkflowProjectApiResultGroupedReply, WorkflowProjectApiResultIReply, WorkflowProjectApiResultReply, WorkflowShortApiResult, WorkflowShortApiResultCountReply, WorkflowShortApiResultGroup, WorkflowShortApiResultGroupedReply, WorkflowShortApiResultIReply, WorkflowShortApiResultReply, WorkflowStatusApiModel, WorkflowStatusApiResult, AttachmentsApi, AutoTestsApi, AutoTestsProjectApi, BackgroundJobsApi, ConfigurationParametersApi, ConfigurationsApi, CustomAttributeTemplatesApi, CustomAttributesApi, ExternalIssuesApi, NotificationsApi, OpenIdConnectionsApi, ParametersApi, ProjectAttributeTemplatesApi, ProjectAttributesApi, ProjectConfigurationsApi, ProjectSectionsApi, ProjectSettingsApi, ProjectTestPlanAttributesApi, ProjectTestPlanTestPointsApi, ProjectTestPlansApi, ProjectWorkItemsApi, ProjectsApi, SectionsApi, TagsApi, TestPlansApi, TestPointsApi, TestResultsApi, TestRunsApi, TestStatusesApi, TestSuitesApi, UsersApi, WebhooksApi, WebhooksLogsApi, WorkItemsApi, WorkItemsCommentsApi, WorkflowsApi };
 
 }
 declare module 'testit-api-client/model/ActionUpdate' {
@@ -7353,7 +7324,7 @@ declare module 'testit-api-client/model/AIServiceModelApiResult' {
   /**
    * The AIServiceModelApiResult model module.
    * @module model/AIServiceModelApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AIServiceModelApiResult {
       /**
@@ -7396,7 +7367,7 @@ declare module 'testit-api-client/model/AIServiceModelApiResultCountReply' {
   /**
    * The AIServiceModelApiResultCountReply model module.
    * @module model/AIServiceModelApiResultCountReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AIServiceModelApiResultCountReply {
       /**
@@ -7437,7 +7408,7 @@ declare module 'testit-api-client/model/AIServiceModelApiResultGroup' {
   /**
    * The AIServiceModelApiResultGroup model module.
    * @module model/AIServiceModelApiResultGroup
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AIServiceModelApiResultGroup {
       /**
@@ -7482,7 +7453,7 @@ declare module 'testit-api-client/model/AIServiceModelApiResultGroupedReply' {
   /**
    * The AIServiceModelApiResultGroupedReply model module.
    * @module model/AIServiceModelApiResultGroupedReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AIServiceModelApiResultGroupedReply {
       /**
@@ -7525,7 +7496,7 @@ declare module 'testit-api-client/model/AIServiceModelApiResultIReply' {
   /**
    * The AIServiceModelApiResultIReply model module.
    * @module model/AIServiceModelApiResultIReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AIServiceModelApiResultIReply {
       /**
@@ -7578,7 +7549,7 @@ declare module 'testit-api-client/model/AIServiceModelApiResultReply' {
   /**
    * The AIServiceModelApiResultReply model module.
    * @module model/AIServiceModelApiResultReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AIServiceModelApiResultReply {
       /**
@@ -7650,7 +7621,7 @@ declare module 'testit-api-client/model/AssignAttachmentApiModel' {
   /**
    * The AssignAttachmentApiModel model module.
    * @module model/AssignAttachmentApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AssignAttachmentApiModel {
       /**
@@ -7686,53 +7657,12 @@ declare module 'testit-api-client/model/AssignAttachmentApiModel' {
   }
 
 }
-declare module 'testit-api-client/model/AssignAutoTestCaseIdApiModel' {
-  export default AssignAutoTestCaseIdApiModel;
-  /**
-   * The AssignAutoTestCaseIdApiModel model module.
-   * @module model/AssignAutoTestCaseIdApiModel
-   * @version 7.2.7
-   */
-  class AssignAutoTestCaseIdApiModel {
-      /**
-       * Initializes the fields of this object.
-       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
-       * Only for internal use.
-       */
-      static initialize(obj: any, id: any): void;
-      /**
-       * Constructs a <code>AssignAutoTestCaseIdApiModel</code> from a plain JavaScript object, optionally creating a new instance.
-       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @param {module:model/AssignAutoTestCaseIdApiModel} obj Optional instance to populate.
-       * @return {module:model/AssignAutoTestCaseIdApiModel} The populated <code>AssignAutoTestCaseIdApiModel</code> instance.
-       */
-      static constructFromObject(data: any, obj: any): any;
-      /**
-       * Validates the JSON data with respect to <code>AssignAutoTestCaseIdApiModel</code>.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>AssignAutoTestCaseIdApiModel</code>.
-       */
-      static validateJSON(data: any): boolean;
-      /**
-       * Constructs a new <code>AssignAutoTestCaseIdApiModel</code>.
-       * @alias module:model/AssignAutoTestCaseIdApiModel
-       * @param id {String} Unique ID of the automated test case
-       */
-      constructor(id: string);
-      id: any;
-  }
-  namespace AssignAutoTestCaseIdApiModel {
-      let RequiredProperties: string[];
-  }
-
-}
 declare module 'testit-api-client/model/AssignIterationApiModel' {
   export default AssignIterationApiModel;
   /**
    * The AssignIterationApiModel model module.
    * @module model/AssignIterationApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AssignIterationApiModel {
       /**
@@ -7770,12 +7700,53 @@ declare module 'testit-api-client/model/AssignIterationApiModel' {
   }
 
 }
+declare module 'testit-api-client/model/AssignRelatedTestCaseIdApiModel' {
+  export default AssignRelatedTestCaseIdApiModel;
+  /**
+   * The AssignRelatedTestCaseIdApiModel model module.
+   * @module model/AssignRelatedTestCaseIdApiModel
+   * @version 7.2.8
+   */
+  class AssignRelatedTestCaseIdApiModel {
+      /**
+       * Initializes the fields of this object.
+       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
+       * Only for internal use.
+       */
+      static initialize(obj: any, id: any): void;
+      /**
+       * Constructs a <code>AssignRelatedTestCaseIdApiModel</code> from a plain JavaScript object, optionally creating a new instance.
+       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
+       * @param {Object} data The plain JavaScript object bearing properties of interest.
+       * @param {module:model/AssignRelatedTestCaseIdApiModel} obj Optional instance to populate.
+       * @return {module:model/AssignRelatedTestCaseIdApiModel} The populated <code>AssignRelatedTestCaseIdApiModel</code> instance.
+       */
+      static constructFromObject(data: any, obj: any): any;
+      /**
+       * Validates the JSON data with respect to <code>AssignRelatedTestCaseIdApiModel</code>.
+       * @param {Object} data The plain JavaScript object bearing properties of interest.
+       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>AssignRelatedTestCaseIdApiModel</code>.
+       */
+      static validateJSON(data: any): boolean;
+      /**
+       * Constructs a new <code>AssignRelatedTestCaseIdApiModel</code>.
+       * @alias module:model/AssignRelatedTestCaseIdApiModel
+       * @param id {String} Unique ID of the related test case
+       */
+      constructor(id: string);
+      id: any;
+  }
+  namespace AssignRelatedTestCaseIdApiModel {
+      let RequiredProperties: string[];
+  }
+
+}
 declare module 'testit-api-client/model/AttachmentApiResult' {
   export default AttachmentApiResult;
   /**
    * The AttachmentApiResult model module.
    * @module model/AttachmentApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AttachmentApiResult {
       /**
@@ -7830,7 +7801,7 @@ declare module 'testit-api-client/model/AttachmentChangeViewModel' {
   /**
    * The AttachmentChangeViewModel model module.
    * @module model/AttachmentChangeViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AttachmentChangeViewModel {
       /**
@@ -7875,7 +7846,7 @@ declare module 'testit-api-client/model/AttachmentChangeViewModelArrayChangedFie
   /**
    * The AttachmentChangeViewModelArrayChangedFieldViewModel model module.
    * @module model/AttachmentChangeViewModelArrayChangedFieldViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AttachmentChangeViewModelArrayChangedFieldViewModel {
       /**
@@ -7908,7 +7879,7 @@ declare module 'testit-api-client/model/AttachmentModel' {
   /**
    * The AttachmentModel model module.
    * @module model/AttachmentModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AttachmentModel {
       /**
@@ -7963,7 +7934,7 @@ declare module 'testit-api-client/model/AttachmentPutModel' {
   /**
    * The AttachmentPutModel model module.
    * @module model/AttachmentPutModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AttachmentPutModel {
       /**
@@ -8004,7 +7975,7 @@ declare module 'testit-api-client/model/AttachmentPutModelAutoTestStepResultsMod
   /**
    * The AttachmentPutModelAutoTestStepResultsModel model module.
    * @module model/AttachmentPutModelAutoTestStepResultsModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AttachmentPutModelAutoTestStepResultsModel {
       /**
@@ -8045,7 +8016,7 @@ declare module 'testit-api-client/model/AttachmentUpdateRequest' {
   /**
    * The AttachmentUpdateRequest model module.
    * @module model/AttachmentUpdateRequest
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AttachmentUpdateRequest {
       /**
@@ -8086,7 +8057,7 @@ declare module 'testit-api-client/model/AuditApiResult' {
   /**
    * The AuditApiResult model module.
    * @module model/AuditApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AuditApiResult {
       /**
@@ -8112,8 +8083,8 @@ declare module 'testit-api-client/model/AuditApiResult' {
       /**
        * Constructs a new <code>AuditApiResult</code>.
        * @alias module:model/AuditApiResult
-       * @param userId {String}
-       * @param dateTime {Date}
+       * @param userId {String} Identifier of the user.
+       * @param dateTime {Date} Date and time of the audit entry.
        */
       constructor(userId: string, dateTime: Date);
       userId: any;
@@ -8130,7 +8101,7 @@ declare module 'testit-api-client/model/AutoTest' {
   /**
    * The AutoTest model module.
    * @module model/AutoTest
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTest {
       /**
@@ -8195,6 +8166,8 @@ declare module 'testit-api-client/model/AutoTest' {
       lastTestResultConfiguration: any;
       lastTestResultOutcome: any;
       stabilityPercentage: any;
+      autoTestCase: any;
+      layer: any;
   }
   namespace AutoTest {
       let RequiredProperties: string[];
@@ -8206,7 +8179,7 @@ declare module 'testit-api-client/model/AutoTestApiResult' {
   /**
    * The AutoTestApiResult model module.
    * @module model/AutoTestApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestApiResult {
       /**
@@ -8257,6 +8230,7 @@ declare module 'testit-api-client/model/AutoTestApiResult' {
       isFlaky: any;
       externalKey: any;
       globalId: any;
+      autoTestCaseGlobalId: any;
       isDeleted: any;
       mustBeApproved: any;
       createdDate: any;
@@ -8285,7 +8259,7 @@ declare module 'testit-api-client/model/AutoTestAverageDurationApiResult' {
   /**
    * The AutoTestAverageDurationApiResult model module.
    * @module model/AutoTestAverageDurationApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestAverageDurationApiResult {
       /**
@@ -8328,7 +8302,7 @@ declare module 'testit-api-client/model/AutoTestBulkDeleteApiModel' {
   /**
    * The AutoTestBulkDeleteApiModel model module.
    * @module model/AutoTestBulkDeleteApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestBulkDeleteApiModel {
       /**
@@ -8369,7 +8343,7 @@ declare module 'testit-api-client/model/AutoTestBulkDeleteApiResult' {
   /**
    * The AutoTestBulkDeleteApiResult model module.
    * @module model/AutoTestBulkDeleteApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestBulkDeleteApiResult {
       /**
@@ -8407,84 +8381,84 @@ declare module 'testit-api-client/model/AutoTestBulkDeleteApiResult' {
   }
 
 }
-declare module 'testit-api-client/model/AutoTestCaseApiModel' {
-  export default AutoTestCaseApiModel;
+declare module 'testit-api-client/model/AutoTestCase' {
+  export default AutoTestCase;
   /**
-   * The AutoTestCaseApiModel model module.
-   * @module model/AutoTestCaseApiModel
-   * @version 7.2.7
+   * The AutoTestCase model module.
+   * @module model/AutoTestCase
+   * @version 7.2.8
    */
-  class AutoTestCaseApiModel {
+  class AutoTestCase {
       /**
        * Initializes the fields of this object.
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, id: any): void;
+      static initialize(obj: any, globalId: any): void;
       /**
-       * Constructs a <code>AutoTestCaseApiModel</code> from a plain JavaScript object, optionally creating a new instance.
+       * Constructs a <code>AutoTestCase</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
        * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @param {module:model/AutoTestCaseApiModel} obj Optional instance to populate.
-       * @return {module:model/AutoTestCaseApiModel} The populated <code>AutoTestCaseApiModel</code> instance.
+       * @param {module:model/AutoTestCase} obj Optional instance to populate.
+       * @return {module:model/AutoTestCase} The populated <code>AutoTestCase</code> instance.
        */
       static constructFromObject(data: any, obj: any): any;
       /**
-       * Validates the JSON data with respect to <code>AutoTestCaseApiModel</code>.
+       * Validates the JSON data with respect to <code>AutoTestCase</code>.
        * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>AutoTestCaseApiModel</code>.
+       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>AutoTestCase</code>.
        */
       static validateJSON(data: any): boolean;
       /**
-       * Constructs a new <code>AutoTestCaseApiModel</code>.
-       * @alias module:model/AutoTestCaseApiModel
-       * @param id {String} Unique identifier of the automated test case
+       * Constructs a new <code>AutoTestCase</code>.
+       * @alias module:model/AutoTestCase
+       * @param globalId {Number} Global ID of the auto test case
        */
-      constructor(id: string);
-      id: any;
+      constructor(globalId: number);
+      globalId: any;
   }
-  namespace AutoTestCaseApiModel {
+  namespace AutoTestCase {
       let RequiredProperties: string[];
   }
 
 }
-declare module 'testit-api-client/model/AutoTestCaseResult' {
-  export default AutoTestCaseResult;
+declare module 'testit-api-client/model/AutoTestCaseModel' {
+  export default AutoTestCaseModel;
   /**
-   * The AutoTestCaseResult model module.
-   * @module model/AutoTestCaseResult
-   * @version 7.2.7
+   * The AutoTestCaseModel model module.
+   * @module model/AutoTestCaseModel
+   * @version 7.2.8
    */
-  class AutoTestCaseResult {
+  class AutoTestCaseModel {
       /**
        * Initializes the fields of this object.
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, id: any): void;
+      static initialize(obj: any, globalId: any): void;
       /**
-       * Constructs a <code>AutoTestCaseResult</code> from a plain JavaScript object, optionally creating a new instance.
+       * Constructs a <code>AutoTestCaseModel</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
        * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @param {module:model/AutoTestCaseResult} obj Optional instance to populate.
-       * @return {module:model/AutoTestCaseResult} The populated <code>AutoTestCaseResult</code> instance.
+       * @param {module:model/AutoTestCaseModel} obj Optional instance to populate.
+       * @return {module:model/AutoTestCaseModel} The populated <code>AutoTestCaseModel</code> instance.
        */
       static constructFromObject(data: any, obj: any): any;
       /**
-       * Validates the JSON data with respect to <code>AutoTestCaseResult</code>.
+       * Validates the JSON data with respect to <code>AutoTestCaseModel</code>.
        * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>AutoTestCaseResult</code>.
+       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>AutoTestCaseModel</code>.
        */
       static validateJSON(data: any): boolean;
       /**
-       * Constructs a new <code>AutoTestCaseResult</code>.
-       * @alias module:model/AutoTestCaseResult
-       * @param id {String}
+       * Constructs a new <code>AutoTestCaseModel</code>.
+       * @alias module:model/AutoTestCaseModel
+       * @param globalId {Number} Global ID of the auto test case
        */
-      constructor(id: string);
-      id: any;
+      constructor(globalId: number);
+      globalId: any;
   }
-  namespace AutoTestCaseResult {
+  namespace AutoTestCaseModel {
       let RequiredProperties: string[];
   }
 
@@ -8494,7 +8468,7 @@ declare module 'testit-api-client/model/AutoTestChangeViewModel' {
   /**
    * The AutoTestChangeViewModel model module.
    * @module model/AutoTestChangeViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestChangeViewModel {
       /**
@@ -8541,7 +8515,7 @@ declare module 'testit-api-client/model/AutoTestChangeViewModelArrayChangedField
   /**
    * The AutoTestChangeViewModelArrayChangedFieldViewModel model module.
    * @module model/AutoTestChangeViewModelArrayChangedFieldViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestChangeViewModelArrayChangedFieldViewModel {
       /**
@@ -8574,7 +8548,7 @@ declare module 'testit-api-client/model/AutoTestClassCountApiModel' {
   /**
    * The AutoTestClassCountApiModel model module.
    * @module model/AutoTestClassCountApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestClassCountApiModel {
       /**
@@ -8616,7 +8590,7 @@ declare module 'testit-api-client/model/AutoTestCreateApiModel' {
   /**
    * The AutoTestCreateApiModel model module.
    * @module model/AutoTestCreateApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestCreateApiModel {
       /**
@@ -8656,6 +8630,7 @@ declare module 'testit-api-client/model/AutoTestCreateApiModel' {
       title: any;
       description: any;
       isFlaky: any;
+      layer: any;
       steps: any;
       setup: any;
       teardown: any;
@@ -8677,7 +8652,7 @@ declare module 'testit-api-client/model/AutoTestExtractionApiModel' {
   /**
    * The AutoTestExtractionApiModel model module.
    * @module model/AutoTestExtractionApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestExtractionApiModel {
       /**
@@ -8709,7 +8684,7 @@ declare module 'testit-api-client/model/AutoTestFilterApiModel' {
   /**
    * The AutoTestFilterApiModel model module.
    * @module model/AutoTestFilterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestFilterApiModel {
       /**
@@ -8754,6 +8729,9 @@ declare module 'testit-api-client/model/AutoTestFilterApiModel' {
       lastTestResultConfigurationIds: any;
       tags: any;
       excludeTags: any;
+      layers: any;
+      layerSources: any;
+      autoTestCaseIds: any;
   }
 
 }
@@ -8762,7 +8740,7 @@ declare module 'testit-api-client/model/AutoTestFilterModel' {
   /**
    * The AutoTestFilterModel model module.
    * @module model/AutoTestFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestFilterModel {
       /**
@@ -8807,6 +8785,9 @@ declare module 'testit-api-client/model/AutoTestFilterModel' {
       lastTestResultConfigurationIds: any;
       tags: any;
       excludeTags: any;
+      layers: any;
+      layerSources: any;
+      autoTestCaseIds: any;
   }
 
 }
@@ -8815,7 +8796,7 @@ declare module 'testit-api-client/model/AutoTestFlakyBulkApiModel' {
   /**
    * The AutoTestFlakyBulkApiModel model module.
    * @module model/AutoTestFlakyBulkApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestFlakyBulkApiModel {
       /**
@@ -8858,7 +8839,7 @@ declare module 'testit-api-client/model/AutoTestIdModel' {
   /**
    * The AutoTestIdModel model module.
    * @module model/AutoTestIdModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestIdModel {
       /**
@@ -8894,12 +8875,56 @@ declare module 'testit-api-client/model/AutoTestIdModel' {
   }
 
 }
+declare module 'testit-api-client/model/AutoTestLayerModel' {
+  export default AutoTestLayerModel;
+  /**
+   * The AutoTestLayerModel model module.
+   * @module model/AutoTestLayerModel
+   * @version 7.2.8
+   */
+  class AutoTestLayerModel {
+      /**
+       * Initializes the fields of this object.
+       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
+       * Only for internal use.
+       */
+      static initialize(obj: any, name: any, source: any): void;
+      /**
+       * Constructs a <code>AutoTestLayerModel</code> from a plain JavaScript object, optionally creating a new instance.
+       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
+       * @param {Object} data The plain JavaScript object bearing properties of interest.
+       * @param {module:model/AutoTestLayerModel} obj Optional instance to populate.
+       * @return {module:model/AutoTestLayerModel} The populated <code>AutoTestLayerModel</code> instance.
+       */
+      static constructFromObject(data: any, obj: any): any;
+      /**
+       * Validates the JSON data with respect to <code>AutoTestLayerModel</code>.
+       * @param {Object} data The plain JavaScript object bearing properties of interest.
+       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>AutoTestLayerModel</code>.
+       */
+      static validateJSON(data: any): boolean;
+      /**
+       * Constructs a new <code>AutoTestLayerModel</code>.
+       * Model of auto test layer for use in responses.
+       * @alias module:model/AutoTestLayerModel
+       * @param name {String} Name of the test pyramid layer.
+       * @param source {module:model/LayerSource} Source of the test pyramid layer.
+       */
+      constructor(name: string, source: any);
+      name: any;
+      source: any;
+  }
+  namespace AutoTestLayerModel {
+      let RequiredProperties: string[];
+  }
+
+}
 declare module 'testit-api-client/model/AutoTestModel' {
   export default AutoTestModel;
   /**
    * The AutoTestModel model module.
    * @module model/AutoTestModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestModel {
       /**
@@ -8951,6 +8976,8 @@ declare module 'testit-api-client/model/AutoTestModel' {
       lastTestResultOutcome: any;
       lastTestResultStatus: any;
       stabilityPercentage: any;
+      autoTestCase: any;
+      layer: any;
       externalId: any;
       links: any;
       projectId: any;
@@ -8976,7 +9003,7 @@ declare module 'testit-api-client/model/AutoTestModelV2GetModel' {
   /**
    * The AutoTestModelV2GetModel model module.
    * @module model/AutoTestModelV2GetModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestModelV2GetModel {
       /**
@@ -9040,7 +9067,7 @@ declare module 'testit-api-client/model/AutoTestNamespaceApiResult' {
   /**
    * The AutoTestNamespaceApiResult model module.
    * @module model/AutoTestNamespaceApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestNamespaceApiResult {
       /**
@@ -9082,7 +9109,7 @@ declare module 'testit-api-client/model/AutoTestNamespaceCountApiModel' {
   /**
    * The AutoTestNamespaceCountApiModel model module.
    * @module model/AutoTestNamespaceCountApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestNamespaceCountApiModel {
       /**
@@ -9126,7 +9153,7 @@ declare module 'testit-api-client/model/AutoTestNamespacesCountResponse' {
   /**
    * The AutoTestNamespacesCountResponse model module.
    * @module model/AutoTestNamespacesCountResponse
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestNamespacesCountResponse {
       /**
@@ -9206,7 +9233,7 @@ declare module 'testit-api-client/model/AutoTestProjectSettingsApiModel' {
   /**
    * The AutoTestProjectSettingsApiModel model module.
    * @module model/AutoTestProjectSettingsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestProjectSettingsApiModel {
       /**
@@ -9261,7 +9288,7 @@ declare module 'testit-api-client/model/AutoTestProjectSettingsApiResult' {
   /**
    * The AutoTestProjectSettingsApiResult model module.
    * @module model/AutoTestProjectSettingsApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestProjectSettingsApiResult {
       /**
@@ -9324,7 +9351,7 @@ declare module 'testit-api-client/model/AutoTestResultHistoryApiResult' {
   /**
    * The AutoTestResultHistoryApiResult model module.
    * @module model/AutoTestResultHistoryApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestResultHistoryApiResult {
       /**
@@ -9392,7 +9419,7 @@ declare module 'testit-api-client/model/AutoTestResultHistorySelectApiModel' {
   /**
    * The AutoTestResultHistorySelectApiModel model module.
    * @module model/AutoTestResultHistorySelectApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestResultHistorySelectApiModel {
       /**
@@ -9475,7 +9502,7 @@ declare module 'testit-api-client/model/AutotestResultReasonFilterModel' {
   /**
    * The AutotestResultReasonFilterModel model module.
    * @module model/AutotestResultReasonFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutotestResultReasonFilterModel {
       /**
@@ -9510,7 +9537,7 @@ declare module 'testit-api-client/model/AutoTestResultReasonShort' {
   /**
    * The AutoTestResultReasonShort model module.
    * @module model/AutoTestResultReasonShort
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestResultReasonShort {
       /**
@@ -9553,7 +9580,7 @@ declare module 'testit-api-client/model/AutotestResultReasonShortGetModel' {
   /**
    * The AutotestResultReasonShortGetModel model module.
    * @module model/AutotestResultReasonShortGetModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutotestResultReasonShortGetModel {
       /**
@@ -9609,7 +9636,7 @@ declare module 'testit-api-client/model/AutoTestResultsForTestRunModel' {
   /**
    * The AutoTestResultsForTestRunModel model module.
    * @module model/AutoTestResultsForTestRunModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestResultsForTestRunModel {
       /**
@@ -9668,7 +9695,7 @@ declare module 'testit-api-client/model/AutoTestSearchApiModel' {
   /**
    * The AutoTestSearchApiModel model module.
    * @module model/AutoTestSearchApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestSearchApiModel {
       /**
@@ -9701,7 +9728,7 @@ declare module 'testit-api-client/model/AutoTestSearchIncludeApiModel' {
   /**
    * The AutoTestSearchIncludeApiModel model module.
    * @module model/AutoTestSearchIncludeApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestSearchIncludeApiModel {
       /**
@@ -9735,7 +9762,7 @@ declare module 'testit-api-client/model/AutoTestSelectApiModel' {
   /**
    * The AutoTestSelectApiModel model module.
    * @module model/AutoTestSelectApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestSelectApiModel {
       /**
@@ -9768,7 +9795,7 @@ declare module 'testit-api-client/model/AutoTestSelectModel' {
   /**
    * The AutoTestSelectModel model module.
    * @module model/AutoTestSelectModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestSelectModel {
       /**
@@ -9810,7 +9837,7 @@ declare module 'testit-api-client/model/AutoTestsExtractionModel' {
   /**
    * The AutoTestsExtractionModel model module.
    * @module model/AutoTestsExtractionModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestsExtractionModel {
       /**
@@ -9842,7 +9869,7 @@ declare module 'testit-api-client/model/AutoTestShortApiResult' {
   /**
    * The AutoTestShortApiResult model module.
    * @module model/AutoTestShortApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestShortApiResult {
       /**
@@ -9850,7 +9877,7 @@ declare module 'testit-api-client/model/AutoTestShortApiResult' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, id: any, projectId: any, name: any, externalId: any, globalId: any): void;
+      static initialize(obj: any, globalId: any, id: any, projectId: any, externalId: any, name: any): void;
       /**
        * Constructs a <code>AutoTestShortApiResult</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -9868,18 +9895,19 @@ declare module 'testit-api-client/model/AutoTestShortApiResult' {
       /**
        * Constructs a new <code>AutoTestShortApiResult</code>.
        * @alias module:model/AutoTestShortApiResult
+       * @param globalId {Number}
        * @param id {String}
        * @param projectId {String}
-       * @param name {String}
        * @param externalId {String}
-       * @param globalId {Number}
+       * @param name {String}
        */
-      constructor(id: string, projectId: string, name: string, externalId: string, globalId: number);
+      constructor(globalId: number, id: string, projectId: string, externalId: string, name: string);
+      globalId: any;
       id: any;
       projectId: any;
-      name: any;
       externalId: any;
-      globalId: any;
+      name: any;
+      autoTestCaseGlobalId: any;
   }
   namespace AutoTestShortApiResult {
       let RequiredProperties: string[];
@@ -9891,7 +9919,7 @@ declare module 'testit-api-client/model/AutoTestStep' {
   /**
    * The AutoTestStep model module.
    * @module model/AutoTestStep
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestStep {
       /**
@@ -9934,7 +9962,7 @@ declare module 'testit-api-client/model/AutoTestStepApiModel' {
   /**
    * The AutoTestStepApiModel model module.
    * @module model/AutoTestStepApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestStepApiModel {
       /**
@@ -9977,7 +10005,7 @@ declare module 'testit-api-client/model/AutoTestStepApiResult' {
   /**
    * The AutoTestStepApiResult model module.
    * @module model/AutoTestStepApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestStepApiResult {
       /**
@@ -10020,7 +10048,7 @@ declare module 'testit-api-client/model/AutoTestStepModel' {
   /**
    * The AutoTestStepModel model module.
    * @module model/AutoTestStepModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestStepModel {
       /**
@@ -10063,7 +10091,7 @@ declare module 'testit-api-client/model/AutoTestStepResult' {
   /**
    * The AutoTestStepResult model module.
    * @module model/AutoTestStepResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestStepResult {
       /**
@@ -10104,7 +10132,7 @@ declare module 'testit-api-client/model/AutoTestStepResultsApiResult' {
   /**
    * The AutoTestStepResultsApiResult model module.
    * @module model/AutoTestStepResultsApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestStepResultsApiResult {
       /**
@@ -10145,7 +10173,7 @@ declare module 'testit-api-client/model/AutoTestStepResultUpdateRequest' {
   /**
    * The AutoTestStepResultUpdateRequest model module.
    * @module model/AutoTestStepResultUpdateRequest
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestStepResultUpdateRequest {
       /**
@@ -10186,7 +10214,7 @@ declare module 'testit-api-client/model/AutoTestUpdateApiModel' {
   /**
    * The AutoTestUpdateApiModel model module.
    * @module model/AutoTestUpdateApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestUpdateApiModel {
       /**
@@ -10227,6 +10255,7 @@ declare module 'testit-api-client/model/AutoTestUpdateApiModel' {
       title: any;
       description: any;
       isFlaky: any;
+      layer: any;
       resetLayer: any;
       steps: any;
       setup: any;
@@ -10247,7 +10276,7 @@ declare module 'testit-api-client/model/AutoTestWorkItemIdentifierApiResult' {
   /**
    * The AutoTestWorkItemIdentifierApiResult model module.
    * @module model/AutoTestWorkItemIdentifierApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class AutoTestWorkItemIdentifierApiResult {
       /**
@@ -10368,7 +10397,7 @@ declare module 'testit-api-client/model/BackgroundJobAttachmentModel' {
   /**
    * The BackgroundJobAttachmentModel model module.
    * @module model/BackgroundJobAttachmentModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class BackgroundJobAttachmentModel {
       /**
@@ -10415,7 +10444,7 @@ declare module 'testit-api-client/model/BackgroundJobFilterModel' {
   /**
    * The BackgroundJobFilterModel model module.
    * @module model/BackgroundJobFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class BackgroundJobFilterModel {
       /**
@@ -10451,7 +10480,7 @@ declare module 'testit-api-client/model/BackgroundJobGetModel' {
   /**
    * The BackgroundJobGetModel model module.
    * @module model/BackgroundJobGetModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class BackgroundJobGetModel {
       /**
@@ -10661,6 +10690,21 @@ declare module 'testit-api-client/model/BackgroundJobType' {
        * @const
        */
       ImportAutoTestsReport: string;
+      /**
+       * value: "AnalyzeAutoTestLayers"
+       * @const
+       */
+      AnalyzeAutoTestLayers: string;
+      /**
+       * value: "ActualizeWorkItemIterations"
+       * @const
+       */
+      ActualizeWorkItemIterations: string;
+      /**
+       * value: "ActualizeWorkItemParameters"
+       * @const
+       */
+      ActualizeWorkItemParameters: string;
   }
   /**
    * *
@@ -10672,7 +10716,7 @@ declare module 'testit-api-client/model/BooleanChangedFieldViewModel' {
   /**
    * The BooleanChangedFieldViewModel model module.
    * @module model/BooleanChangedFieldViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class BooleanChangedFieldViewModel {
       /**
@@ -10715,7 +10759,7 @@ declare module 'testit-api-client/model/BooleanNullableChangedFieldViewModel' {
   /**
    * The BooleanNullableChangedFieldViewModel model module.
    * @module model/BooleanNullableChangedFieldViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class BooleanNullableChangedFieldViewModel {
       /**
@@ -10743,12 +10787,53 @@ declare module 'testit-api-client/model/BooleanNullableChangedFieldViewModel' {
   }
 
 }
+declare module 'testit-api-client/model/CloneTestPlanApiModel' {
+  export default CloneTestPlanApiModel;
+  /**
+   * The CloneTestPlanApiModel model module.
+   * @module model/CloneTestPlanApiModel
+   * @version 7.2.8
+   */
+  class CloneTestPlanApiModel {
+      /**
+       * Initializes the fields of this object.
+       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
+       * Only for internal use.
+       */
+      static initialize(obj: any, keepTesters: any): void;
+      /**
+       * Constructs a <code>CloneTestPlanApiModel</code> from a plain JavaScript object, optionally creating a new instance.
+       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
+       * @param {Object} data The plain JavaScript object bearing properties of interest.
+       * @param {module:model/CloneTestPlanApiModel} obj Optional instance to populate.
+       * @return {module:model/CloneTestPlanApiModel} The populated <code>CloneTestPlanApiModel</code> instance.
+       */
+      static constructFromObject(data: any, obj: any): any;
+      /**
+       * Validates the JSON data with respect to <code>CloneTestPlanApiModel</code>.
+       * @param {Object} data The plain JavaScript object bearing properties of interest.
+       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>CloneTestPlanApiModel</code>.
+       */
+      static validateJSON(data: any): boolean;
+      /**
+       * Constructs a new <code>CloneTestPlanApiModel</code>.
+       * @alias module:model/CloneTestPlanApiModel
+       * @param keepTesters {Boolean} Transfer testers of the source test plan test points to the copy. Inactive users (deleted or blocked) are not transferred. Defaults to false — testers are reset
+       */
+      constructor(keepTesters: boolean);
+      keepTesters: any;
+  }
+  namespace CloneTestPlanApiModel {
+      let RequiredProperties: string[];
+  }
+
+}
 declare module 'testit-api-client/model/CollectionFilter' {
   export default CollectionFilter;
   /**
    * The CollectionFilter model module.
    * @module model/CollectionFilter
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CollectionFilter {
       /**
@@ -10822,7 +10907,7 @@ declare module 'testit-api-client/model/CompositeFilter' {
   /**
    * The CompositeFilter model module.
    * @module model/CompositeFilter
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CompositeFilter {
       /**
@@ -10865,7 +10950,7 @@ declare module 'testit-api-client/model/ConfigurationByParametersModel' {
   /**
    * The ConfigurationByParametersModel model module.
    * @module model/ConfigurationByParametersModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationByParametersModel {
       /**
@@ -10908,7 +10993,7 @@ declare module 'testit-api-client/model/ConfigurationExtractionApiModel' {
   /**
    * The ConfigurationExtractionApiModel model module.
    * @module model/ConfigurationExtractionApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationExtractionApiModel {
       /**
@@ -10941,7 +11026,7 @@ declare module 'testit-api-client/model/ConfigurationExtractionModel' {
   /**
    * The ConfigurationExtractionModel model module.
    * @module model/ConfigurationExtractionModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationExtractionModel {
       /**
@@ -10974,7 +11059,7 @@ declare module 'testit-api-client/model/ConfigurationFilterApiModel' {
   /**
    * The ConfigurationFilterApiModel model module.
    * @module model/ConfigurationFilterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationFilterApiModel {
       /**
@@ -11009,7 +11094,7 @@ declare module 'testit-api-client/model/ConfigurationFilterModel' {
   /**
    * The ConfigurationFilterModel model module.
    * @module model/ConfigurationFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationFilterModel {
       /**
@@ -11044,7 +11129,7 @@ declare module 'testit-api-client/model/ConfigurationModel' {
   /**
    * The ConfigurationModel model module.
    * @module model/ConfigurationModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationModel {
       /**
@@ -11102,7 +11187,7 @@ declare module 'testit-api-client/model/ConfigurationParameterApiModel' {
   /**
    * The ConfigurationParameterApiModel model module.
    * @module model/ConfigurationParameterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationParameterApiModel {
       /**
@@ -11146,7 +11231,7 @@ declare module 'testit-api-client/model/ConfigurationParameterApiResult' {
   /**
    * The ConfigurationParameterApiResult model module.
    * @module model/ConfigurationParameterApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationParameterApiResult {
       /**
@@ -11203,7 +11288,7 @@ declare module 'testit-api-client/model/ConfigurationParameterPreviewApiResult' 
   /**
    * The ConfigurationParameterPreviewApiResult model module.
    * @module model/ConfigurationParameterPreviewApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationParameterPreviewApiResult {
       /**
@@ -11260,7 +11345,7 @@ declare module 'testit-api-client/model/ConfigurationParameterPreviewApiResultCo
   /**
    * The ConfigurationParameterPreviewApiResultCountReply model module.
    * @module model/ConfigurationParameterPreviewApiResultCountReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationParameterPreviewApiResultCountReply {
       /**
@@ -11301,7 +11386,7 @@ declare module 'testit-api-client/model/ConfigurationParameterPreviewApiResultGr
   /**
    * The ConfigurationParameterPreviewApiResultGroup model module.
    * @module model/ConfigurationParameterPreviewApiResultGroup
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationParameterPreviewApiResultGroup {
       /**
@@ -11346,7 +11431,7 @@ declare module 'testit-api-client/model/ConfigurationParameterPreviewApiResultGr
   /**
    * The ConfigurationParameterPreviewApiResultGroupedReply model module.
    * @module model/ConfigurationParameterPreviewApiResultGroupedReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationParameterPreviewApiResultGroupedReply {
       /**
@@ -11389,7 +11474,7 @@ declare module 'testit-api-client/model/ConfigurationParameterPreviewApiResultIR
   /**
    * The ConfigurationParameterPreviewApiResultIReply model module.
    * @module model/ConfigurationParameterPreviewApiResultIReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationParameterPreviewApiResultIReply {
       /**
@@ -11442,7 +11527,7 @@ declare module 'testit-api-client/model/ConfigurationParameterPreviewApiResultRe
   /**
    * The ConfigurationParameterPreviewApiResultReply model module.
    * @module model/ConfigurationParameterPreviewApiResultReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationParameterPreviewApiResultReply {
       /**
@@ -11485,7 +11570,7 @@ declare module 'testit-api-client/model/ConfigurationParameterProjectApiModel' {
   /**
    * The ConfigurationParameterProjectApiModel model module.
    * @module model/ConfigurationParameterProjectApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationParameterProjectApiModel {
       /**
@@ -11526,7 +11611,7 @@ declare module 'testit-api-client/model/ConfigurationParameterValueApiModel' {
   /**
    * The ConfigurationParameterValueApiModel model module.
    * @module model/ConfigurationParameterValueApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationParameterValueApiModel {
       /**
@@ -11567,7 +11652,7 @@ declare module 'testit-api-client/model/ConfigurationParameterValueApiResult' {
   /**
    * The ConfigurationParameterValueApiResult model module.
    * @module model/ConfigurationParameterValueApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationParameterValueApiResult {
       /**
@@ -11610,7 +11695,7 @@ declare module 'testit-api-client/model/ConfigurationParameterValueApiResultApiC
   /**
    * The ConfigurationParameterValueApiResultApiCollectionPreview model module.
    * @module model/ConfigurationParameterValueApiResultApiCollectionPreview
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationParameterValueApiResultApiCollectionPreview {
       /**
@@ -11653,7 +11738,7 @@ declare module 'testit-api-client/model/ConfigurationPostModel' {
   /**
    * The ConfigurationPostModel model module.
    * @module model/ConfigurationPostModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationPostModel {
       /**
@@ -11701,7 +11786,7 @@ declare module 'testit-api-client/model/ConfigurationPutModel' {
   /**
    * The ConfigurationPutModel model module.
    * @module model/ConfigurationPutModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationPutModel {
       /**
@@ -11751,7 +11836,7 @@ declare module 'testit-api-client/model/ConfigurationSelectApiModel' {
   /**
    * The ConfigurationSelectApiModel model module.
    * @module model/ConfigurationSelectApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationSelectApiModel {
       /**
@@ -11784,7 +11869,7 @@ declare module 'testit-api-client/model/ConfigurationSelectModel' {
   /**
    * The ConfigurationSelectModel model module.
    * @module model/ConfigurationSelectModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationSelectModel {
       /**
@@ -11817,7 +11902,7 @@ declare module 'testit-api-client/model/ConfigurationShort' {
   /**
    * The ConfigurationShort model module.
    * @module model/ConfigurationShort
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationShort {
       /**
@@ -11860,7 +11945,7 @@ declare module 'testit-api-client/model/ConfigurationShortApiResult' {
   /**
    * The ConfigurationShortApiResult model module.
    * @module model/ConfigurationShortApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationShortApiResult {
       /**
@@ -11903,7 +11988,7 @@ declare module 'testit-api-client/model/ConfigurationShortModel' {
   /**
    * The ConfigurationShortModel model module.
    * @module model/ConfigurationShortModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ConfigurationShortModel {
       /**
@@ -11946,7 +12031,7 @@ declare module 'testit-api-client/model/CreateDefectApiModel' {
   /**
    * The CreateDefectApiModel model module.
    * @module model/CreateDefectApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateDefectApiModel {
       /**
@@ -11989,7 +12074,7 @@ declare module 'testit-api-client/model/CreateEmptyTestRunApiModel' {
   /**
    * The CreateEmptyTestRunApiModel model module.
    * @module model/CreateEmptyTestRunApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateEmptyTestRunApiModel {
       /**
@@ -12036,7 +12121,7 @@ declare module 'testit-api-client/model/CreateFailureCategoryApiModel' {
   /**
    * The CreateFailureCategoryApiModel model module.
    * @module model/CreateFailureCategoryApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateFailureCategoryApiModel {
       /**
@@ -12081,7 +12166,7 @@ declare module 'testit-api-client/model/CreateFailureClassRegexApiModel' {
   /**
    * The CreateFailureClassRegexApiModel model module.
    * @module model/CreateFailureClassRegexApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateFailureClassRegexApiModel {
       /**
@@ -12122,7 +12207,7 @@ declare module 'testit-api-client/model/CreateLinkApiModel' {
   /**
    * The CreateLinkApiModel model module.
    * @module model/CreateLinkApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateLinkApiModel {
       /**
@@ -12169,7 +12254,7 @@ declare module 'testit-api-client/model/CreateParameterApiModel' {
   /**
    * The CreateParameterApiModel model module.
    * @module model/CreateParameterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateParameterApiModel {
       /**
@@ -12213,7 +12298,7 @@ declare module 'testit-api-client/model/CreateProjectApiModel' {
   /**
    * The CreateProjectApiModel model module.
    * @module model/CreateProjectApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateProjectApiModel {
       /**
@@ -12221,7 +12306,7 @@ declare module 'testit-api-client/model/CreateProjectApiModel' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, name: any): void;
+      static initialize(obj: any, name: any, testStrategy: any, testCaseCoverageMode: any): void;
       /**
        * Constructs a <code>CreateProjectApiModel</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -12240,12 +12325,16 @@ declare module 'testit-api-client/model/CreateProjectApiModel' {
        * Constructs a new <code>CreateProjectApiModel</code>.
        * @alias module:model/CreateProjectApiModel
        * @param name {String} Name of the project
+       * @param testStrategy {module:model/TestStrategy}
+       * @param testCaseCoverageMode {module:model/TestCaseCoverageMode}
        */
-      constructor(name: string);
+      constructor(name: string, testStrategy: any, testCaseCoverageMode: any);
       name: any;
       description: any;
       isFavorite: any;
       workflowId: any;
+      testStrategy: any;
+      testCaseCoverageMode: any;
   }
   namespace CreateProjectApiModel {
       let RequiredProperties: string[];
@@ -12257,7 +12346,7 @@ declare module 'testit-api-client/model/CreateProjectFailureCategoryApiModel' {
   /**
    * The CreateProjectFailureCategoryApiModel model module.
    * @module model/CreateProjectFailureCategoryApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateProjectFailureCategoryApiModel {
       /**
@@ -12301,7 +12390,7 @@ declare module 'testit-api-client/model/CreateStepApiModel' {
   /**
    * The CreateStepApiModel model module.
    * @module model/CreateStepApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateStepApiModel {
       /**
@@ -12337,7 +12426,7 @@ declare module 'testit-api-client/model/CreateTagApiModel' {
   /**
    * The CreateTagApiModel model module.
    * @module model/CreateTagApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateTagApiModel {
       /**
@@ -12378,7 +12467,7 @@ declare module 'testit-api-client/model/CreateTestPlanApiModel' {
   /**
    * The CreateTestPlanApiModel model module.
    * @module model/CreateTestPlanApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateTestPlanApiModel {
       /**
@@ -12419,6 +12508,8 @@ declare module 'testit-api-client/model/CreateTestPlanApiModel' {
       productName: any;
       hasAutomaticDurationTimer: any;
       attributes: any;
+      url: any;
+      bindDefectsToExternalIssueEnabled: any;
       testSuite: any;
   }
   namespace CreateTestPlanApiModel {
@@ -12431,7 +12522,7 @@ declare module 'testit-api-client/model/CreateTestRunAndFillByAutoTestCasesApiMo
   /**
    * The CreateTestRunAndFillByAutoTestCasesApiModel model module.
    * @module model/CreateTestRunAndFillByAutoTestCasesApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateTestRunAndFillByAutoTestCasesApiModel {
       /**
@@ -12481,7 +12572,7 @@ declare module 'testit-api-client/model/CreateTestRunAndFillByAutoTestsApiModel'
   /**
    * The CreateTestRunAndFillByAutoTestsApiModel model module.
    * @module model/CreateTestRunAndFillByAutoTestsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateTestRunAndFillByAutoTestsApiModel {
       /**
@@ -12533,7 +12624,7 @@ declare module 'testit-api-client/model/CreateTestRunAndFillByConfigurationsApiM
   /**
    * The CreateTestRunAndFillByConfigurationsApiModel model module.
    * @module model/CreateTestRunAndFillByConfigurationsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateTestRunAndFillByConfigurationsApiModel {
       /**
@@ -12585,7 +12676,7 @@ declare module 'testit-api-client/model/CreateTestRunAndFillByWorkItemsApiModel'
   /**
    * The CreateTestRunAndFillByWorkItemsApiModel model module.
    * @module model/CreateTestRunAndFillByWorkItemsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateTestRunAndFillByWorkItemsApiModel {
       /**
@@ -12639,7 +12730,7 @@ declare module 'testit-api-client/model/CreateTestStatusApiModel' {
   /**
    * The CreateTestStatusApiModel model module.
    * @module model/CreateTestStatusApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateTestStatusApiModel {
       /**
@@ -12685,7 +12776,7 @@ declare module 'testit-api-client/model/CreateWorkflowApiModel' {
   /**
    * The CreateWorkflowApiModel model module.
    * @module model/CreateWorkflowApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateWorkflowApiModel {
       /**
@@ -12730,7 +12821,7 @@ declare module 'testit-api-client/model/CreateWorkItemApiModel' {
   /**
    * The CreateWorkItemApiModel model module.
    * @module model/CreateWorkItemApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateWorkItemApiModel {
       /**
@@ -12779,6 +12870,7 @@ declare module 'testit-api-client/model/CreateWorkItemApiModel' {
       postconditionSteps: any;
       iterations: any;
       autoTests: any;
+      relatedWorkItems: any;
       attachments: any;
       links: any;
       parameters: any;
@@ -12793,7 +12885,7 @@ declare module 'testit-api-client/model/CreateWorkItemCommentApiModel' {
   /**
    * The CreateWorkItemCommentApiModel model module.
    * @module model/CreateWorkItemCommentApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CreateWorkItemCommentApiModel {
       /**
@@ -12831,57 +12923,12 @@ declare module 'testit-api-client/model/CreateWorkItemCommentApiModel' {
   }
 
 }
-declare module 'testit-api-client/model/CreateWorkItemPreviewsApiModel' {
-  export default CreateWorkItemPreviewsApiModel;
-  /**
-   * The CreateWorkItemPreviewsApiModel model module.
-   * @module model/CreateWorkItemPreviewsApiModel
-   * @version 7.2.7
-   */
-  class CreateWorkItemPreviewsApiModel {
-      /**
-       * Initializes the fields of this object.
-       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
-       * Only for internal use.
-       */
-      static initialize(obj: any, sectionId: any, previews: any): void;
-      /**
-       * Constructs a <code>CreateWorkItemPreviewsApiModel</code> from a plain JavaScript object, optionally creating a new instance.
-       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @param {module:model/CreateWorkItemPreviewsApiModel} obj Optional instance to populate.
-       * @return {module:model/CreateWorkItemPreviewsApiModel} The populated <code>CreateWorkItemPreviewsApiModel</code> instance.
-       */
-      static constructFromObject(data: any, obj: any): any;
-      /**
-       * Validates the JSON data with respect to <code>CreateWorkItemPreviewsApiModel</code>.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>CreateWorkItemPreviewsApiModel</code>.
-       */
-      static validateJSON(data: any): boolean;
-      /**
-       * Constructs a new <code>CreateWorkItemPreviewsApiModel</code>.
-       * @alias module:model/CreateWorkItemPreviewsApiModel
-       * @param sectionId {String}
-       * @param previews {Array.<module:model/WorkItemPreviewApiModel>}
-       */
-      constructor(sectionId: string, previews: Array<any>);
-      sectionId: any;
-      previews: any;
-      attributes: any;
-      link: any;
-  }
-  namespace CreateWorkItemPreviewsApiModel {
-      let RequiredProperties: string[];
-  }
-
-}
 declare module 'testit-api-client/model/CustomAttributeApiResult' {
   export default CustomAttributeApiResult;
   /**
    * The CustomAttributeApiResult model module.
    * @module model/CustomAttributeApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributeApiResult {
       /**
@@ -12942,7 +12989,7 @@ declare module 'testit-api-client/model/CustomAttributeChangeModel' {
   /**
    * The CustomAttributeChangeModel model module.
    * @module model/CustomAttributeChangeModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributeChangeModel {
       /**
@@ -12950,7 +12997,7 @@ declare module 'testit-api-client/model/CustomAttributeChangeModel' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any): void;
+      static initialize(obj: any, oldValue: any, newValue: any): void;
       /**
        * Constructs a <code>CustomAttributeChangeModel</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -12965,11 +13012,21 @@ declare module 'testit-api-client/model/CustomAttributeChangeModel' {
        * @return {boolean} to indicate whether the JSON data is valid with respect to <code>CustomAttributeChangeModel</code>.
        */
       static validateJSON(data: any): boolean;
+      /**
+       * Constructs a new <code>CustomAttributeChangeModel</code>.
+       * @alias module:model/CustomAttributeChangeModel
+       * @param oldValue {Object}
+       * @param newValue {Object}
+       */
+      constructor(oldValue: any, newValue: any);
       type: any;
       oldAttributeName: any;
       newAttributeName: any;
       oldValue: any;
       newValue: any;
+  }
+  namespace CustomAttributeChangeModel {
+      let RequiredProperties: string[];
   }
 
 }
@@ -12978,7 +13035,7 @@ declare module 'testit-api-client/model/CustomAttributeModel' {
   /**
    * The CustomAttributeModel model module.
    * @module model/CustomAttributeModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributeModel {
       /**
@@ -13040,7 +13097,7 @@ declare module 'testit-api-client/model/CustomAttributeOptionApiResult' {
   /**
    * The CustomAttributeOptionApiResult model module.
    * @module model/CustomAttributeOptionApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributeOptionApiResult {
       /**
@@ -13086,7 +13143,7 @@ declare module 'testit-api-client/model/CustomAttributeOptionModel' {
   /**
    * The CustomAttributeOptionModel model module.
    * @module model/CustomAttributeOptionModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributeOptionModel {
       /**
@@ -13132,7 +13189,7 @@ declare module 'testit-api-client/model/CustomAttributeOptionPostModel' {
   /**
    * The CustomAttributeOptionPostModel model module.
    * @module model/CustomAttributeOptionPostModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributeOptionPostModel {
       /**
@@ -13174,7 +13231,7 @@ declare module 'testit-api-client/model/CustomAttributePostModel' {
   /**
    * The CustomAttributePostModel model module.
    * @module model/CustomAttributePostModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributePostModel {
       /**
@@ -13224,7 +13281,7 @@ declare module 'testit-api-client/model/CustomAttributePutModel' {
   /**
    * The CustomAttributePutModel model module.
    * @module model/CustomAttributePutModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributePutModel {
       /**
@@ -13278,7 +13335,7 @@ declare module 'testit-api-client/model/CustomAttributeSearchQueryModel' {
   /**
    * The CustomAttributeSearchQueryModel model module.
    * @module model/CustomAttributeSearchQueryModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributeSearchQueryModel {
       /**
@@ -13315,7 +13372,7 @@ declare module 'testit-api-client/model/CustomAttributeSearchResponseModel' {
   /**
    * The CustomAttributeSearchResponseModel model module.
    * @module model/CustomAttributeSearchResponseModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributeSearchResponseModel {
       /**
@@ -13381,7 +13438,7 @@ declare module 'testit-api-client/model/CustomAttributeTemplateModel' {
   /**
    * The CustomAttributeTemplateModel model module.
    * @module model/CustomAttributeTemplateModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributeTemplateModel {
       /**
@@ -13426,7 +13483,7 @@ declare module 'testit-api-client/model/CustomAttributeTemplatePostModel' {
   /**
    * The CustomAttributeTemplatePostModel model module.
    * @module model/CustomAttributeTemplatePostModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributeTemplatePostModel {
       /**
@@ -13468,7 +13525,7 @@ declare module 'testit-api-client/model/CustomAttributeTemplatePutModel' {
   /**
    * The CustomAttributeTemplatePutModel model module.
    * @module model/CustomAttributeTemplatePutModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributeTemplatePutModel {
       /**
@@ -13512,7 +13569,7 @@ declare module 'testit-api-client/model/CustomAttributeTemplateSearchQueryModel'
   /**
    * The CustomAttributeTemplateSearchQueryModel model module.
    * @module model/CustomAttributeTemplateSearchQueryModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributeTemplateSearchQueryModel {
       /**
@@ -13547,7 +13604,7 @@ declare module 'testit-api-client/model/CustomAttributeTemplateValidationResult'
   /**
    * The CustomAttributeTemplateValidationResult model module.
    * @module model/CustomAttributeTemplateValidationResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributeTemplateValidationResult {
       /**
@@ -13588,7 +13645,7 @@ declare module 'testit-api-client/model/CustomAttributeTestPlanProjectRelationPu
   /**
    * The CustomAttributeTestPlanProjectRelationPutModel model module.
    * @module model/CustomAttributeTestPlanProjectRelationPutModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributeTestPlanProjectRelationPutModel {
       /**
@@ -13671,6 +13728,11 @@ declare module 'testit-api-client/model/CustomAttributeType' {
        * @const
        */
       checkbox: string;
+      /**
+       * value: "numeric"
+       * @const
+       */
+      numeric: string;
   }
   /**
    * *
@@ -13720,6 +13782,11 @@ declare module 'testit-api-client/model/CustomAttributeTypesEnum' {
        * @const
        */
       checkbox: string;
+      /**
+       * value: "numeric"
+       * @const
+       */
+      numeric: string;
   }
   /**
    * *
@@ -13731,7 +13798,7 @@ declare module 'testit-api-client/model/CustomAttributeValidationResult' {
   /**
    * The CustomAttributeValidationResult model module.
    * @module model/CustomAttributeValidationResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class CustomAttributeValidationResult {
       /**
@@ -13772,7 +13839,7 @@ declare module 'testit-api-client/model/DateTimeRangeSelectorModel' {
   /**
    * The DateTimeRangeSelectorModel model module.
    * @module model/DateTimeRangeSelectorModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class DateTimeRangeSelectorModel {
       /**
@@ -13805,7 +13872,7 @@ declare module 'testit-api-client/model/DefectApiModel' {
   /**
    * The DefectApiModel model module.
    * @module model/DefectApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class DefectApiModel {
       /**
@@ -13880,7 +13947,7 @@ declare module 'testit-api-client/model/DemoProjectApiResult' {
   /**
    * The DemoProjectApiResult model module.
    * @module model/DemoProjectApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class DemoProjectApiResult {
       /**
@@ -13921,7 +13988,7 @@ declare module 'testit-api-client/model/DetailedProjectApiResult' {
   /**
    * The DetailedProjectApiResult model module.
    * @module model/DetailedProjectApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class DetailedProjectApiResult {
       /**
@@ -13929,7 +13996,7 @@ declare module 'testit-api-client/model/DetailedProjectApiResult' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, id: any, name: any, isFavorite: any, workItemsCount: any, isDeleted: any, createdDate: any, createdById: any, globalId: any, type: any, workflowId: any): void;
+      static initialize(obj: any, id: any, name: any, isFavorite: any, workItemsCount: any, isDeleted: any, createdDate: any, createdById: any, globalId: any, type: any, workflowId: any, testStrategy: any, testCaseCoverageMode: any): void;
       /**
        * Constructs a <code>DetailedProjectApiResult</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -13957,8 +14024,10 @@ declare module 'testit-api-client/model/DetailedProjectApiResult' {
        * @param globalId {Number} Global ID of the project
        * @param type {module:model/ProjectType} Type of the project
        * @param workflowId {String} ID of the workflow used in project
+       * @param testStrategy {module:model/TestStrategy} Test strategy of the project
+       * @param testCaseCoverageMode {module:model/TestCaseCoverageMode} Coverage mode of test cases of the project
        */
-      constructor(id: string, name: string, isFavorite: boolean, workItemsCount: number, isDeleted: boolean, createdDate: Date, createdById: string, globalId: number, type: any, workflowId: string);
+      constructor(id: string, name: string, isFavorite: boolean, workItemsCount: number, isDeleted: boolean, createdDate: Date, createdById: string, globalId: number, type: any, workflowId: string, testStrategy: any, testCaseCoverageMode: any);
       attributesScheme: any;
       testPlansAttributesScheme: any;
       id: any;
@@ -13978,6 +14047,8 @@ declare module 'testit-api-client/model/DetailedProjectApiResult' {
       globalId: any;
       type: any;
       workflowId: any;
+      testStrategy: any;
+      testCaseCoverageMode: any;
   }
   namespace DetailedProjectApiResult {
       let RequiredProperties: string[];
@@ -13989,7 +14060,7 @@ declare module 'testit-api-client/model/EnableProjectExternalServiceApiModel' {
   /**
    * The EnableProjectExternalServiceApiModel model module.
    * @module model/EnableProjectExternalServiceApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class EnableProjectExternalServiceApiModel {
       /**
@@ -14030,7 +14101,7 @@ declare module 'testit-api-client/model/ExternalFormAllowedValueModel' {
   /**
    * The ExternalFormAllowedValueModel model module.
    * @module model/ExternalFormAllowedValueModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalFormAllowedValueModel {
       /**
@@ -14074,7 +14145,7 @@ declare module 'testit-api-client/model/ExternalFormCreateModel' {
   /**
    * The ExternalFormCreateModel model module.
    * @module model/ExternalFormCreateModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalFormCreateModel {
       /**
@@ -14121,7 +14192,7 @@ declare module 'testit-api-client/model/ExternalFormFieldModel' {
   /**
    * The ExternalFormFieldModel model module.
    * @module model/ExternalFormFieldModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalFormFieldModel {
       /**
@@ -14129,7 +14200,7 @@ declare module 'testit-api-client/model/ExternalFormFieldModel' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, isCustomValueAllowed: any): void;
+      static initialize(obj: any, defaultValue: any, isCustomValueAllowed: any, min: any, max: any): void;
       /**
        * Constructs a <code>ExternalFormFieldModel</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -14147,9 +14218,12 @@ declare module 'testit-api-client/model/ExternalFormFieldModel' {
       /**
        * Constructs a new <code>ExternalFormFieldModel</code>.
        * @alias module:model/ExternalFormFieldModel
+       * @param defaultValue {Object}
        * @param isCustomValueAllowed {Boolean}
+       * @param min {Object}
+       * @param max {Object}
        */
-      constructor(isCustomValueAllowed: boolean);
+      constructor(defaultValue: any, isCustomValueAllowed: boolean, min: any, max: any);
       fieldId: any;
       fieldName: any;
       helpText: any;
@@ -14175,7 +14249,7 @@ declare module 'testit-api-client/model/ExternalFormLinkModel' {
   /**
    * The ExternalFormLinkModel model module.
    * @module model/ExternalFormLinkModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalFormLinkModel {
       /**
@@ -14218,7 +14292,7 @@ declare module 'testit-api-client/model/ExternalFormModel' {
   /**
    * The ExternalFormModel model module.
    * @module model/ExternalFormModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalFormModel {
       /**
@@ -14305,7 +14379,7 @@ declare module 'testit-api-client/model/ExternalIssueApiFieldSuggestion' {
   /**
    * The ExternalIssueApiFieldSuggestion model module.
    * @module model/ExternalIssueApiFieldSuggestion
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalIssueApiFieldSuggestion {
       /**
@@ -14348,7 +14422,7 @@ declare module 'testit-api-client/model/ExternalIssueApiFieldSuggestionCountRepl
   /**
    * The ExternalIssueApiFieldSuggestionCountReply model module.
    * @module model/ExternalIssueApiFieldSuggestionCountReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalIssueApiFieldSuggestionCountReply {
       /**
@@ -14389,7 +14463,7 @@ declare module 'testit-api-client/model/ExternalIssueApiFieldSuggestionGroup' {
   /**
    * The ExternalIssueApiFieldSuggestionGroup model module.
    * @module model/ExternalIssueApiFieldSuggestionGroup
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalIssueApiFieldSuggestionGroup {
       /**
@@ -14434,7 +14508,7 @@ declare module 'testit-api-client/model/ExternalIssueApiFieldSuggestionGroupedRe
   /**
    * The ExternalIssueApiFieldSuggestionGroupedReply model module.
    * @module model/ExternalIssueApiFieldSuggestionGroupedReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalIssueApiFieldSuggestionGroupedReply {
       /**
@@ -14477,7 +14551,7 @@ declare module 'testit-api-client/model/ExternalIssueApiFieldSuggestionIReply' {
   /**
    * The ExternalIssueApiFieldSuggestionIReply model module.
    * @module model/ExternalIssueApiFieldSuggestionIReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalIssueApiFieldSuggestionIReply {
       /**
@@ -14530,7 +14604,7 @@ declare module 'testit-api-client/model/ExternalIssueApiFieldSuggestionReply' {
   /**
    * The ExternalIssueApiFieldSuggestionReply model module.
    * @module model/ExternalIssueApiFieldSuggestionReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalIssueApiFieldSuggestionReply {
       /**
@@ -14573,7 +14647,7 @@ declare module 'testit-api-client/model/ExternalIssueApiMetadata' {
   /**
    * The ExternalIssueApiMetadata model module.
    * @module model/ExternalIssueApiMetadata
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalIssueApiMetadata {
       /**
@@ -14622,7 +14696,7 @@ declare module 'testit-api-client/model/ExternalIssueApiPriority' {
   /**
    * The ExternalIssueApiPriority model module.
    * @module model/ExternalIssueApiPriority
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalIssueApiPriority {
       /**
@@ -14664,7 +14738,7 @@ declare module 'testit-api-client/model/ExternalIssueApiResult' {
   /**
    * The ExternalIssueApiResult model module.
    * @module model/ExternalIssueApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalIssueApiResult {
       /**
@@ -14711,7 +14785,7 @@ declare module 'testit-api-client/model/ExternalIssueApiType' {
   /**
    * The ExternalIssueApiType model module.
    * @module model/ExternalIssueApiType
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalIssueApiType {
       /**
@@ -14753,7 +14827,7 @@ declare module 'testit-api-client/model/ExternalIssueExternalServiceApiResult' {
   /**
    * The ExternalIssueExternalServiceApiResult model module.
    * @module model/ExternalIssueExternalServiceApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalIssueExternalServiceApiResult {
       /**
@@ -14796,7 +14870,7 @@ declare module 'testit-api-client/model/ExternalIssueMetadataModel' {
   /**
    * The ExternalIssueMetadataModel model module.
    * @module model/ExternalIssueMetadataModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalIssueMetadataModel {
       /**
@@ -14845,7 +14919,7 @@ declare module 'testit-api-client/model/ExternalIssueModel' {
   /**
    * The ExternalIssueModel model module.
    * @module model/ExternalIssueModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalIssueModel {
       /**
@@ -14892,7 +14966,7 @@ declare module 'testit-api-client/model/ExternalIssuePriorityModel' {
   /**
    * The ExternalIssuePriorityModel model module.
    * @module model/ExternalIssuePriorityModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalIssuePriorityModel {
       /**
@@ -14934,7 +15008,7 @@ declare module 'testit-api-client/model/ExternalIssueTypeModel' {
   /**
    * The ExternalIssueTypeModel model module.
    * @module model/ExternalIssueTypeModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalIssueTypeModel {
       /**
@@ -14976,7 +15050,7 @@ declare module 'testit-api-client/model/ExternalLinkModel' {
   /**
    * The ExternalLinkModel model module.
    * @module model/ExternalLinkModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalLinkModel {
       /**
@@ -15015,7 +15089,7 @@ declare module 'testit-api-client/model/ExternalServiceMetadataApiResult' {
   /**
    * The ExternalServiceMetadataApiResult model module.
    * @module model/ExternalServiceMetadataApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalServiceMetadataApiResult {
       /**
@@ -15062,7 +15136,7 @@ declare module 'testit-api-client/model/ExternalServicesMetadataApiResult' {
   /**
    * The ExternalServicesMetadataApiResult model module.
    * @module model/ExternalServicesMetadataApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ExternalServicesMetadataApiResult {
       /**
@@ -15147,7 +15221,7 @@ declare module 'testit-api-client/model/FailureCategoryApiResult' {
   /**
    * The FailureCategoryApiResult model module.
    * @module model/FailureCategoryApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class FailureCategoryApiResult {
       /**
@@ -15203,7 +15277,7 @@ declare module 'testit-api-client/model/FailureCategoryGroupApiModel' {
   /**
    * The FailureCategoryGroupApiModel model module.
    * @module model/FailureCategoryGroupApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class FailureCategoryGroupApiModel {
       /**
@@ -15245,7 +15319,7 @@ declare module 'testit-api-client/model/FailureCategoryGroupApiResult' {
   /**
    * The FailureCategoryGroupApiResult model module.
    * @module model/FailureCategoryGroupApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class FailureCategoryGroupApiResult {
       /**
@@ -15253,7 +15327,7 @@ declare module 'testit-api-client/model/FailureCategoryGroupApiResult' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, count: any): void;
+      static initialize(obj: any, fieldValue: any, displayFieldValue: any, count: any): void;
       /**
        * Constructs a <code>FailureCategoryGroupApiResult</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -15271,9 +15345,11 @@ declare module 'testit-api-client/model/FailureCategoryGroupApiResult' {
       /**
        * Constructs a new <code>FailureCategoryGroupApiResult</code>.
        * @alias module:model/FailureCategoryGroupApiResult
+       * @param fieldValue {Object} Group field value
+       * @param displayFieldValue {Object} Group display field value
        * @param count {Number} Group entries count
        */
-      constructor(count: number);
+      constructor(fieldValue: any, displayFieldValue: any, count: number);
       fieldValue: any;
       displayFieldValue: any;
       count: any;
@@ -15288,7 +15364,7 @@ declare module 'testit-api-client/model/FailureCategoryGroupItemApiResult' {
   /**
    * The FailureCategoryGroupItemApiResult model module.
    * @module model/FailureCategoryGroupItemApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class FailureCategoryGroupItemApiResult {
       /**
@@ -15330,7 +15406,7 @@ declare module 'testit-api-client/model/FailureCategoryGroupItemApiResultReply' 
   /**
    * The FailureCategoryGroupItemApiResultReply model module.
    * @module model/FailureCategoryGroupItemApiResultReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class FailureCategoryGroupItemApiResultReply {
       /**
@@ -15373,7 +15449,7 @@ declare module 'testit-api-client/model/FailureCategoryGroupSearchApiModel' {
   /**
    * The FailureCategoryGroupSearchApiModel model module.
    * @module model/FailureCategoryGroupSearchApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class FailureCategoryGroupSearchApiModel {
       /**
@@ -15415,7 +15491,7 @@ declare module 'testit-api-client/model/FailureCategoryItemApiResult' {
   /**
    * The FailureCategoryItemApiResult model module.
    * @module model/FailureCategoryItemApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class FailureCategoryItemApiResult {
       /**
@@ -15517,7 +15593,7 @@ declare module 'testit-api-client/model/FailureClassRegexApiResult' {
   /**
    * The FailureClassRegexApiResult model module.
    * @module model/FailureClassRegexApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class FailureClassRegexApiResult {
       /**
@@ -15564,7 +15640,7 @@ declare module 'testit-api-client/model/FieldFilter' {
   /**
    * The FieldFilter model module.
    * @module model/FieldFilter
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class FieldFilter {
       /**
@@ -15607,7 +15683,7 @@ declare module 'testit-api-client/model/Filter' {
   /**
    * The Filter model module.
    * @module model/Filter
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class Filter {
       /**
@@ -15652,7 +15728,7 @@ declare module 'testit-api-client/model/FilterModel' {
   /**
    * The FilterModel model module.
    * @module model/FilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class FilterModel {
       /**
@@ -15660,7 +15736,7 @@ declare module 'testit-api-client/model/FilterModel' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, createdDate: any, createdById: any, projectId: any, name: any, id: any, isDeleted: any): void;
+      static initialize(obj: any, createdDate: any, createdById: any, projectId: any, fieldsToShow: any, name: any, id: any, isDeleted: any): void;
       /**
        * Constructs a <code>FilterModel</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -15681,11 +15757,12 @@ declare module 'testit-api-client/model/FilterModel' {
        * @param createdDate {Date}
        * @param createdById {String}
        * @param projectId {String}
+       * @param fieldsToShow {Object}
        * @param name {String}
        * @param id {String} Unique ID of the entity
        * @param isDeleted {Boolean} Indicates if the entity is deleted
        */
-      constructor(createdDate: Date, createdById: string, projectId: string, name: string, id: string, isDeleted: boolean);
+      constructor(createdDate: Date, createdById: string, projectId: string, fieldsToShow: any, name: string, id: string, isDeleted: boolean);
       createdDate: any;
       modifiedDate: any;
       createdById: any;
@@ -15781,101 +15858,12 @@ declare module 'testit-api-client/model/FilterOperator' {
    */
 
 }
-declare module 'testit-api-client/model/GenerateWorkItemPreviewsApiModel' {
-  export default GenerateWorkItemPreviewsApiModel;
-  /**
-   * The GenerateWorkItemPreviewsApiModel model module.
-   * @module model/GenerateWorkItemPreviewsApiModel
-   * @version 7.2.7
-   */
-  class GenerateWorkItemPreviewsApiModel {
-      /**
-       * Initializes the fields of this object.
-       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
-       * Only for internal use.
-       */
-      static initialize(obj: any, externalServiceId: any, temperature: any, previewLimit: any): void;
-      /**
-       * Constructs a <code>GenerateWorkItemPreviewsApiModel</code> from a plain JavaScript object, optionally creating a new instance.
-       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @param {module:model/GenerateWorkItemPreviewsApiModel} obj Optional instance to populate.
-       * @return {module:model/GenerateWorkItemPreviewsApiModel} The populated <code>GenerateWorkItemPreviewsApiModel</code> instance.
-       */
-      static constructFromObject(data: any, obj: any): any;
-      /**
-       * Validates the JSON data with respect to <code>GenerateWorkItemPreviewsApiModel</code>.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>GenerateWorkItemPreviewsApiModel</code>.
-       */
-      static validateJSON(data: any): boolean;
-      /**
-       * Constructs a new <code>GenerateWorkItemPreviewsApiModel</code>.
-       * @alias module:model/GenerateWorkItemPreviewsApiModel
-       * @param externalServiceId {String} The ID of the external AI service to be used for generation.
-       * @param temperature {Number} Controls randomness of the AI model output.
-       * @param previewLimit {Number} Number of work item previews to generate.
-       */
-      constructor(externalServiceId: string, temperature: number, previewLimit: number);
-      externalServiceId: any;
-      issueKey: any;
-      userContext: any;
-      temperature: any;
-      previewLimit: any;
-  }
-  namespace GenerateWorkItemPreviewsApiModel {
-      let RequiredProperties: string[];
-  }
-
-}
-declare module 'testit-api-client/model/GenerateWorkItemPreviewsApiResult' {
-  export default GenerateWorkItemPreviewsApiResult;
-  /**
-   * The GenerateWorkItemPreviewsApiResult model module.
-   * @module model/GenerateWorkItemPreviewsApiResult
-   * @version 7.2.7
-   */
-  class GenerateWorkItemPreviewsApiResult {
-      /**
-       * Initializes the fields of this object.
-       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
-       * Only for internal use.
-       */
-      static initialize(obj: any, previews: any): void;
-      /**
-       * Constructs a <code>GenerateWorkItemPreviewsApiResult</code> from a plain JavaScript object, optionally creating a new instance.
-       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @param {module:model/GenerateWorkItemPreviewsApiResult} obj Optional instance to populate.
-       * @return {module:model/GenerateWorkItemPreviewsApiResult} The populated <code>GenerateWorkItemPreviewsApiResult</code> instance.
-       */
-      static constructFromObject(data: any, obj: any): any;
-      /**
-       * Validates the JSON data with respect to <code>GenerateWorkItemPreviewsApiResult</code>.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>GenerateWorkItemPreviewsApiResult</code>.
-       */
-      static validateJSON(data: any): boolean;
-      /**
-       * Constructs a new <code>GenerateWorkItemPreviewsApiResult</code>.
-       * @alias module:model/GenerateWorkItemPreviewsApiResult
-       * @param previews {Array.<module:model/WorkItemPreviewApiModel>}
-       */
-      constructor(previews: Array<any>);
-      previews: any;
-      link: any;
-  }
-  namespace GenerateWorkItemPreviewsApiResult {
-      let RequiredProperties: string[];
-  }
-
-}
 declare module 'testit-api-client/model/GetAIServiceModelsApiModel' {
   export default GetAIServiceModelsApiModel;
   /**
    * The GetAIServiceModelsApiModel model module.
    * @module model/GetAIServiceModelsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class GetAIServiceModelsApiModel {
       /**
@@ -15907,7 +15895,7 @@ declare module 'testit-api-client/model/GetExternalFormApiResult' {
   /**
    * The GetExternalFormApiResult model module.
    * @module model/GetExternalFormApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class GetExternalFormApiResult {
       /**
@@ -15950,7 +15938,7 @@ declare module 'testit-api-client/model/GetExternalIssueSuggestionsApiModel' {
   /**
    * The GetExternalIssueSuggestionsApiModel model module.
    * @module model/GetExternalIssueSuggestionsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class GetExternalIssueSuggestionsApiModel {
       /**
@@ -15993,7 +15981,7 @@ declare module 'testit-api-client/model/GetShortProjectsApiModel' {
   /**
    * The GetShortProjectsApiModel model module.
    * @module model/GetShortProjectsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class GetShortProjectsApiModel {
       /**
@@ -16027,7 +16015,7 @@ declare module 'testit-api-client/model/GetXlsxTestPointsByTestPlanApiModel' {
   /**
    * The GetXlsxTestPointsByTestPlanApiModel model module.
    * @module model/GetXlsxTestPointsByTestPlanApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class GetXlsxTestPointsByTestPlanApiModel {
       /**
@@ -16097,7 +16085,7 @@ declare module 'testit-api-client/model/GlobalCustomAttributePostModel' {
   /**
    * The GlobalCustomAttributePostModel model module.
    * @module model/GlobalCustomAttributePostModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class GlobalCustomAttributePostModel {
       /**
@@ -16143,7 +16131,7 @@ declare module 'testit-api-client/model/GlobalCustomAttributeUpdateModel' {
   /**
    * The GlobalCustomAttributeUpdateModel model module.
    * @module model/GlobalCustomAttributeUpdateModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class GlobalCustomAttributeUpdateModel {
       /**
@@ -16187,7 +16175,7 @@ declare module 'testit-api-client/model/Group' {
   /**
    * The Group model module.
    * @module model/Group
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class Group {
       /**
@@ -16229,7 +16217,7 @@ declare module 'testit-api-client/model/GroupKey' {
   /**
    * The GroupKey model module.
    * @module model/GroupKey
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class GroupKey {
       /**
@@ -16271,7 +16259,7 @@ declare module 'testit-api-client/model/GuidChangedFieldViewModel' {
   /**
    * The GuidChangedFieldViewModel model module.
    * @module model/GuidChangedFieldViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class GuidChangedFieldViewModel {
       /**
@@ -16314,7 +16302,7 @@ declare module 'testit-api-client/model/GuidExtractionModel' {
   /**
    * The GuidExtractionModel model module.
    * @module model/GuidExtractionModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class GuidExtractionModel {
       /**
@@ -16347,7 +16335,7 @@ declare module 'testit-api-client/model/GuidNullableChangedFieldViewModel' {
   /**
    * The GuidNullableChangedFieldViewModel model module.
    * @module model/GuidNullableChangedFieldViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class GuidNullableChangedFieldViewModel {
       /**
@@ -16380,7 +16368,7 @@ declare module 'testit-api-client/model/IFilter' {
   /**
    * The IFilter model module.
    * @module model/IFilter
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class IFilter {
       /**
@@ -16464,7 +16452,7 @@ declare module 'testit-api-client/model/Inquiry' {
   /**
    * The Inquiry model module.
    * @module model/Inquiry
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class Inquiry {
       /**
@@ -16510,7 +16498,7 @@ declare module 'testit-api-client/model/Int32ChangedFieldViewModel' {
   /**
    * The Int32ChangedFieldViewModel model module.
    * @module model/Int32ChangedFieldViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class Int32ChangedFieldViewModel {
       /**
@@ -16553,7 +16541,7 @@ declare module 'testit-api-client/model/Int32RangeSelectorModel' {
   /**
    * The Int32RangeSelectorModel model module.
    * @module model/Int32RangeSelectorModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class Int32RangeSelectorModel {
       /**
@@ -16586,7 +16574,7 @@ declare module 'testit-api-client/model/Int64ChangedFieldViewModel' {
   /**
    * The Int64ChangedFieldViewModel model module.
    * @module model/Int64ChangedFieldViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class Int64ChangedFieldViewModel {
       /**
@@ -16629,7 +16617,7 @@ declare module 'testit-api-client/model/Int64RangeSelectorModel' {
   /**
    * The Int64RangeSelectorModel model module.
    * @module model/Int64RangeSelectorModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class Int64RangeSelectorModel {
       /**
@@ -16662,7 +16650,7 @@ declare module 'testit-api-client/model/IterationApiResult' {
   /**
    * The IterationApiResult model module.
    * @module model/IterationApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class IterationApiResult {
       /**
@@ -16704,7 +16692,7 @@ declare module 'testit-api-client/model/IterationModel' {
   /**
    * The IterationModel model module.
    * @module model/IterationModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class IterationModel {
       /**
@@ -16746,7 +16734,7 @@ declare module 'testit-api-client/model/JsonElement' {
   /**
    * The JsonElement model module.
    * @module model/JsonElement
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class JsonElement {
       /**
@@ -16846,7 +16834,7 @@ declare module 'testit-api-client/model/Label' {
   /**
    * The Label model module.
    * @module model/Label
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class Label {
       /**
@@ -16889,7 +16877,7 @@ declare module 'testit-api-client/model/LabelApiModel' {
   /**
    * The LabelApiModel model module.
    * @module model/LabelApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class LabelApiModel {
       /**
@@ -16930,7 +16918,7 @@ declare module 'testit-api-client/model/LabelApiResult' {
   /**
    * The LabelApiResult model module.
    * @module model/LabelApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class LabelApiResult {
       /**
@@ -16973,7 +16961,7 @@ declare module 'testit-api-client/model/LabelShortModel' {
   /**
    * The LabelShortModel model module.
    * @module model/LabelShortModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class LabelShortModel {
       /**
@@ -17016,7 +17004,7 @@ declare module 'testit-api-client/model/LastTestResultApiResult' {
   /**
    * The LastTestResultApiResult model module.
    * @module model/LastTestResultApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class LastTestResultApiResult {
       /**
@@ -17066,7 +17054,7 @@ declare module 'testit-api-client/model/LastTestResultModel' {
   /**
    * The LastTestResultModel model module.
    * @module model/LastTestResultModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class LastTestResultModel {
       /**
@@ -17115,7 +17103,7 @@ declare module 'testit-api-client/model/LayerApiModel' {
   /**
    * The LayerApiModel model module.
    * @module model/LayerApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class LayerApiModel {
       /**
@@ -17159,7 +17147,7 @@ declare module 'testit-api-client/model/LayerApiResult' {
   /**
    * The LayerApiResult model module.
    * @module model/LayerApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class LayerApiResult {
       /**
@@ -17242,7 +17230,7 @@ declare module 'testit-api-client/model/LinkApiResult' {
   /**
    * The LinkApiResult model module.
    * @module model/LinkApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class LinkApiResult {
       /**
@@ -17290,7 +17278,7 @@ declare module 'testit-api-client/model/LinkCreateApiModel' {
   /**
    * The LinkCreateApiModel model module.
    * @module model/LinkCreateApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class LinkCreateApiModel {
       /**
@@ -17337,7 +17325,7 @@ declare module 'testit-api-client/model/LinkModel' {
   /**
    * The LinkModel model module.
    * @module model/LinkModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class LinkModel {
       /**
@@ -17385,7 +17373,7 @@ declare module 'testit-api-client/model/LinkPostModel' {
   /**
    * The LinkPostModel model module.
    * @module model/LinkPostModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class LinkPostModel {
       /**
@@ -17432,7 +17420,7 @@ declare module 'testit-api-client/model/LinkPutModel' {
   /**
    * The LinkPutModel model module.
    * @module model/LinkPutModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class LinkPutModel {
       /**
@@ -17480,7 +17468,7 @@ declare module 'testit-api-client/model/LinkShortApiResult' {
   /**
    * The LinkShortApiResult model module.
    * @module model/LinkShortApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class LinkShortApiResult {
       /**
@@ -17525,7 +17513,7 @@ declare module 'testit-api-client/model/LinkShortModel' {
   /**
    * The LinkShortModel model module.
    * @module model/LinkShortModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class LinkShortModel {
       /**
@@ -17620,7 +17608,7 @@ declare module 'testit-api-client/model/LinkUpdateApiModel' {
   /**
    * The LinkUpdateApiModel model module.
    * @module model/LinkUpdateApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class LinkUpdateApiModel {
       /**
@@ -17726,7 +17714,7 @@ declare module 'testit-api-client/model/ManualRerunApiResult' {
   /**
    * The ManualRerunApiResult model module.
    * @module model/ManualRerunApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ManualRerunApiResult {
       /**
@@ -17767,7 +17755,7 @@ declare module 'testit-api-client/model/ManualRerunSelectTestResultsApiModel' {
   /**
    * The ManualRerunSelectTestResultsApiModel model module.
    * @module model/ManualRerunSelectTestResultsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ManualRerunSelectTestResultsApiModel {
       /**
@@ -17801,7 +17789,7 @@ declare module 'testit-api-client/model/ManualRerunTestResultApiModel' {
   /**
    * The ManualRerunTestResultApiModel model module.
    * @module model/ManualRerunTestResultApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ManualRerunTestResultApiModel {
       /**
@@ -17862,7 +17850,7 @@ declare module 'testit-api-client/model/NamedEntityApiModel' {
   /**
    * The NamedEntityApiModel model module.
    * @module model/NamedEntityApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class NamedEntityApiModel {
       /**
@@ -17905,7 +17893,7 @@ declare module 'testit-api-client/model/NotificationModel' {
   /**
    * The NotificationModel model module.
    * @module model/NotificationModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class NotificationModel {
       /**
@@ -17967,7 +17955,7 @@ declare module 'testit-api-client/model/NotificationQueryFilterModel' {
   /**
    * The NotificationQueryFilterModel model module.
    * @module model/NotificationQueryFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class NotificationQueryFilterModel {
       /**
@@ -18040,7 +18028,7 @@ declare module 'testit-api-client/model/OpenIdConnectionClientShortModel' {
   /**
    * The OpenIdConnectionClientShortModel model module.
    * @module model/OpenIdConnectionClientShortModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class OpenIdConnectionClientShortModel {
       /**
@@ -18085,7 +18073,7 @@ declare module 'testit-api-client/model/OpenIdConnectionSettingsShortClientModel
   /**
    * The OpenIdConnectionSettingsShortClientModel model module.
    * @module model/OpenIdConnectionSettingsShortClientModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class OpenIdConnectionSettingsShortClientModel {
       /**
@@ -18118,7 +18106,7 @@ declare module 'testit-api-client/model/Operation' {
   /**
    * The Operation model module.
    * @module model/Operation
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class Operation {
       /**
@@ -18126,7 +18114,7 @@ declare module 'testit-api-client/model/Operation' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any): void;
+      static initialize(obj: any, value: any): void;
       /**
        * Constructs a <code>Operation</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -18141,10 +18129,19 @@ declare module 'testit-api-client/model/Operation' {
        * @return {boolean} to indicate whether the JSON data is valid with respect to <code>Operation</code>.
        */
       static validateJSON(data: any): boolean;
+      /**
+       * Constructs a new <code>Operation</code>.
+       * @alias module:model/Operation
+       * @param value {Object}
+       */
+      constructor(value: any);
       value: any;
       path: any;
       op: any;
       from: any;
+  }
+  namespace Operation {
+      let RequiredProperties: string[];
   }
 
 }
@@ -18153,7 +18150,7 @@ declare module 'testit-api-client/model/Order' {
   /**
    * The Order model module.
    * @module model/Order
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class Order {
       /**
@@ -18196,7 +18193,7 @@ declare module 'testit-api-client/model/Page' {
   /**
    * The Page model module.
    * @module model/Page
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class Page {
       /**
@@ -18239,7 +18236,7 @@ declare module 'testit-api-client/model/ParameterApiResult' {
   /**
    * The ParameterApiResult model module.
    * @module model/ParameterApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ParameterApiResult {
       /**
@@ -18296,7 +18293,7 @@ declare module 'testit-api-client/model/ParameterGroupApiResult' {
   /**
    * The ParameterGroupApiResult model module.
    * @module model/ParameterGroupApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ParameterGroupApiResult {
       /**
@@ -18343,7 +18340,7 @@ declare module 'testit-api-client/model/ParameterGroupsFilterApiModel' {
   /**
    * The ParameterGroupsFilterApiModel model module.
    * @module model/ParameterGroupsFilterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ParameterGroupsFilterApiModel {
       /**
@@ -18378,7 +18375,7 @@ declare module 'testit-api-client/model/ParameterIterationModel' {
   /**
    * The ParameterIterationModel model module.
    * @module model/ParameterIterationModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ParameterIterationModel {
       /**
@@ -18420,7 +18417,7 @@ declare module 'testit-api-client/model/ParametersFilterApiModel' {
   /**
    * The ParametersFilterApiModel model module.
    * @module model/ParametersFilterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ParametersFilterApiModel {
       /**
@@ -18454,7 +18451,7 @@ declare module 'testit-api-client/model/ParameterShortApiResult' {
   /**
    * The ParameterShortApiResult model module.
    * @module model/ParameterShortApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ParameterShortApiResult {
       /**
@@ -18501,7 +18498,7 @@ declare module 'testit-api-client/model/ParameterShortModel' {
   /**
    * The ParameterShortModel model module.
    * @module model/ParameterShortModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ParameterShortModel {
       /**
@@ -18509,7 +18506,7 @@ declare module 'testit-api-client/model/ParameterShortModel' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, id: any, parameterKeyId: any, value: any, name: any, projectIds: any): void;
+      static initialize(obj: any, id: any, parameterKeyId: any, isDeleted: any, value: any, name: any, projectIds: any): void;
       /**
        * Constructs a <code>ParameterShortModel</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -18529,14 +18526,16 @@ declare module 'testit-api-client/model/ParameterShortModel' {
        * @alias module:model/ParameterShortModel
        * @param id {String}
        * @param parameterKeyId {String}
+       * @param isDeleted {Boolean} Indicates that the parameter option is deleted
        * @param value {String} Value of the parameter
        * @param name {String} Key of the parameter
        * @param projectIds {Array.<String>}
        */
-      constructor(id: string, parameterKeyId: string, value: string, name: string, projectIds: Array<string>);
+      constructor(id: string, parameterKeyId: string, isDeleted: boolean, value: string, name: string, projectIds: Array<string>);
       id: any;
       sharedStepId: any;
       parameterKeyId: any;
+      isDeleted: any;
       value: any;
       name: any;
       projectIds: any;
@@ -18551,7 +18550,7 @@ declare module 'testit-api-client/model/PeriodViewModel' {
   /**
    * The PeriodViewModel model module.
    * @module model/PeriodViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class PeriodViewModel {
       /**
@@ -18584,7 +18583,7 @@ declare module 'testit-api-client/model/PeriodViewModelChangedFieldViewModel' {
   /**
    * The PeriodViewModelChangedFieldViewModel model module.
    * @module model/PeriodViewModelChangedFieldViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class PeriodViewModelChangedFieldViewModel {
       /**
@@ -18612,98 +18611,12 @@ declare module 'testit-api-client/model/PeriodViewModelChangedFieldViewModel' {
   }
 
 }
-declare module 'testit-api-client/model/PreviewsIssueLinkApiModel' {
-  export default PreviewsIssueLinkApiModel;
-  /**
-   * The PreviewsIssueLinkApiModel model module.
-   * @module model/PreviewsIssueLinkApiModel
-   * @version 7.2.7
-   */
-  class PreviewsIssueLinkApiModel {
-      /**
-       * Initializes the fields of this object.
-       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
-       * Only for internal use.
-       */
-      static initialize(obj: any, title: any, url: any): void;
-      /**
-       * Constructs a <code>PreviewsIssueLinkApiModel</code> from a plain JavaScript object, optionally creating a new instance.
-       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @param {module:model/PreviewsIssueLinkApiModel} obj Optional instance to populate.
-       * @return {module:model/PreviewsIssueLinkApiModel} The populated <code>PreviewsIssueLinkApiModel</code> instance.
-       */
-      static constructFromObject(data: any, obj: any): any;
-      /**
-       * Validates the JSON data with respect to <code>PreviewsIssueLinkApiModel</code>.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>PreviewsIssueLinkApiModel</code>.
-       */
-      static validateJSON(data: any): boolean;
-      /**
-       * Constructs a new <code>PreviewsIssueLinkApiModel</code>.
-       * @alias module:model/PreviewsIssueLinkApiModel
-       * @param title {String}
-       * @param url {String}
-       */
-      constructor(title: string, url: string);
-      title: any;
-      url: any;
-  }
-  namespace PreviewsIssueLinkApiModel {
-      let RequiredProperties: string[];
-  }
-
-}
-declare module 'testit-api-client/model/PreviewsIssueLinkApiResult' {
-  export default PreviewsIssueLinkApiResult;
-  /**
-   * The PreviewsIssueLinkApiResult model module.
-   * @module model/PreviewsIssueLinkApiResult
-   * @version 7.2.7
-   */
-  class PreviewsIssueLinkApiResult {
-      /**
-       * Initializes the fields of this object.
-       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
-       * Only for internal use.
-       */
-      static initialize(obj: any, title: any, url: any): void;
-      /**
-       * Constructs a <code>PreviewsIssueLinkApiResult</code> from a plain JavaScript object, optionally creating a new instance.
-       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @param {module:model/PreviewsIssueLinkApiResult} obj Optional instance to populate.
-       * @return {module:model/PreviewsIssueLinkApiResult} The populated <code>PreviewsIssueLinkApiResult</code> instance.
-       */
-      static constructFromObject(data: any, obj: any): any;
-      /**
-       * Validates the JSON data with respect to <code>PreviewsIssueLinkApiResult</code>.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>PreviewsIssueLinkApiResult</code>.
-       */
-      static validateJSON(data: any): boolean;
-      /**
-       * Constructs a new <code>PreviewsIssueLinkApiResult</code>.
-       * @alias module:model/PreviewsIssueLinkApiResult
-       * @param title {String}
-       * @param url {String}
-       */
-      constructor(title: string, url: string);
-      title: any;
-      url: any;
-  }
-  namespace PreviewsIssueLinkApiResult {
-      let RequiredProperties: string[];
-  }
-
-}
 declare module 'testit-api-client/model/ProblemDetails' {
   export default ProblemDetails;
   /**
    * The ProblemDetails model module.
    * @module model/ProblemDetails
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProblemDetails {
       /**
@@ -18739,7 +18652,7 @@ declare module 'testit-api-client/model/ProjectApiResult' {
   /**
    * The ProjectApiResult model module.
    * @module model/ProjectApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectApiResult {
       /**
@@ -18747,7 +18660,7 @@ declare module 'testit-api-client/model/ProjectApiResult' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, id: any, name: any, isFavorite: any, workItemsCount: any, isDeleted: any, createdDate: any, createdById: any, globalId: any, type: any, workflowId: any): void;
+      static initialize(obj: any, id: any, name: any, isFavorite: any, workItemsCount: any, isDeleted: any, createdDate: any, createdById: any, globalId: any, type: any, workflowId: any, testStrategy: any, testCaseCoverageMode: any): void;
       /**
        * Constructs a <code>ProjectApiResult</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -18775,8 +18688,10 @@ declare module 'testit-api-client/model/ProjectApiResult' {
        * @param globalId {Number} Global ID of the project
        * @param type {module:model/ProjectType} Type of the project
        * @param workflowId {String} ID of the workflow used in project
+       * @param testStrategy {module:model/TestStrategy} Test strategy of the project
+       * @param testCaseCoverageMode {module:model/TestCaseCoverageMode} Coverage mode of test cases of the project
        */
-      constructor(id: string, name: string, isFavorite: boolean, workItemsCount: number, isDeleted: boolean, createdDate: Date, createdById: string, globalId: number, type: any, workflowId: string);
+      constructor(id: string, name: string, isFavorite: boolean, workItemsCount: number, isDeleted: boolean, createdDate: Date, createdById: string, globalId: number, type: any, workflowId: string, testStrategy: any, testCaseCoverageMode: any);
       id: any;
       description: any;
       name: any;
@@ -18794,6 +18709,8 @@ declare module 'testit-api-client/model/ProjectApiResult' {
       globalId: any;
       type: any;
       workflowId: any;
+      testStrategy: any;
+      testCaseCoverageMode: any;
   }
   namespace ProjectApiResult {
       let RequiredProperties: string[];
@@ -18805,7 +18722,7 @@ declare module 'testit-api-client/model/ProjectAttributesFilterModel' {
   /**
    * The ProjectAttributesFilterModel model module.
    * @module model/ProjectAttributesFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectAttributesFilterModel {
       /**
@@ -18851,7 +18768,7 @@ declare module 'testit-api-client/model/ProjectCustomAttributesTemplatesFilterMo
   /**
    * The ProjectCustomAttributesTemplatesFilterModel model module.
    * @module model/ProjectCustomAttributesTemplatesFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectCustomAttributesTemplatesFilterModel {
       /**
@@ -18884,7 +18801,7 @@ declare module 'testit-api-client/model/ProjectCustomAttributeTemplateGetModel' 
   /**
    * The ProjectCustomAttributeTemplateGetModel model module.
    * @module model/ProjectCustomAttributeTemplateGetModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectCustomAttributeTemplateGetModel {
       /**
@@ -18931,7 +18848,7 @@ declare module 'testit-api-client/model/ProjectDetailedFailureCategoryApiResult'
   /**
    * The ProjectDetailedFailureCategoryApiResult model module.
    * @module model/ProjectDetailedFailureCategoryApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectDetailedFailureCategoryApiResult {
       /**
@@ -18987,7 +18904,7 @@ declare module 'testit-api-client/model/ProjectExternalServiceApiResult' {
   /**
    * The ProjectExternalServiceApiResult model module.
    * @module model/ProjectExternalServiceApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectExternalServiceApiResult {
       /**
@@ -19034,7 +18951,7 @@ declare module 'testit-api-client/model/ProjectExternalServicesApiResult' {
   /**
    * The ProjectExternalServicesApiResult model module.
    * @module model/ProjectExternalServicesApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectExternalServicesApiResult {
       /**
@@ -19075,7 +18992,7 @@ declare module 'testit-api-client/model/ProjectExternalServiceSettingsApiResult'
   /**
    * The ProjectExternalServiceSettingsApiResult model module.
    * @module model/ProjectExternalServiceSettingsApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectExternalServiceSettingsApiResult {
       /**
@@ -19083,7 +19000,7 @@ declare module 'testit-api-client/model/ProjectExternalServiceSettingsApiResult'
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any): void;
+      static initialize(obj: any, settings: any): void;
       /**
        * Constructs a <code>ProjectExternalServiceSettingsApiResult</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -19098,7 +19015,16 @@ declare module 'testit-api-client/model/ProjectExternalServiceSettingsApiResult'
        * @return {boolean} to indicate whether the JSON data is valid with respect to <code>ProjectExternalServiceSettingsApiResult</code>.
        */
       static validateJSON(data: any): boolean;
+      /**
+       * Constructs a new <code>ProjectExternalServiceSettingsApiResult</code>.
+       * @alias module:model/ProjectExternalServiceSettingsApiResult
+       * @param settings {Object} External service settings
+       */
+      constructor(settings: any);
       settings: any;
+  }
+  namespace ProjectExternalServiceSettingsApiResult {
+      let RequiredProperties: string[];
   }
 
 }
@@ -19107,7 +19033,7 @@ declare module 'testit-api-client/model/ProjectExtractionModel' {
   /**
    * The ProjectExtractionModel model module.
    * @module model/ProjectExtractionModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectExtractionModel {
       /**
@@ -19139,7 +19065,7 @@ declare module 'testit-api-client/model/ProjectFailureCategoryApiResult' {
   /**
    * The ProjectFailureCategoryApiResult model module.
    * @module model/ProjectFailureCategoryApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectFailureCategoryApiResult {
       /**
@@ -19195,7 +19121,7 @@ declare module 'testit-api-client/model/ProjectFailureCategoryGroupItemApiResult
   /**
    * The ProjectFailureCategoryGroupItemApiResult model module.
    * @module model/ProjectFailureCategoryGroupItemApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectFailureCategoryGroupItemApiResult {
       /**
@@ -19237,7 +19163,7 @@ declare module 'testit-api-client/model/ProjectFailureCategoryGroupItemApiResult
   /**
    * The ProjectFailureCategoryGroupItemApiResultReply model module.
    * @module model/ProjectFailureCategoryGroupItemApiResultReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectFailureCategoryGroupItemApiResultReply {
       /**
@@ -19280,7 +19206,7 @@ declare module 'testit-api-client/model/ProjectNameApiResult' {
   /**
    * The ProjectNameApiResult model module.
    * @module model/ProjectNameApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectNameApiResult {
       /**
@@ -19323,7 +19249,7 @@ declare module 'testit-api-client/model/ProjectNameApiResultApiCollectionPreview
   /**
    * The ProjectNameApiResultApiCollectionPreview model module.
    * @module model/ProjectNameApiResultApiCollectionPreview
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectNameApiResultApiCollectionPreview {
       /**
@@ -19366,7 +19292,7 @@ declare module 'testit-api-client/model/ProjectSelectModel' {
   /**
    * The ProjectSelectModel model module.
    * @module model/ProjectSelectModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectSelectModel {
       /**
@@ -19399,7 +19325,7 @@ declare module 'testit-api-client/model/ProjectsFilterModel' {
   /**
    * The ProjectsFilterModel model module.
    * @module model/ProjectsFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectsFilterModel {
       /**
@@ -19441,7 +19367,7 @@ declare module 'testit-api-client/model/ProjectShortApiResult' {
   /**
    * The ProjectShortApiResult model module.
    * @module model/ProjectShortApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectShortApiResult {
       /**
@@ -19492,7 +19418,7 @@ declare module 'testit-api-client/model/ProjectShortApiResultCountReply' {
   /**
    * The ProjectShortApiResultCountReply model module.
    * @module model/ProjectShortApiResultCountReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectShortApiResultCountReply {
       /**
@@ -19533,7 +19459,7 @@ declare module 'testit-api-client/model/ProjectShortApiResultGroup' {
   /**
    * The ProjectShortApiResultGroup model module.
    * @module model/ProjectShortApiResultGroup
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectShortApiResultGroup {
       /**
@@ -19578,7 +19504,7 @@ declare module 'testit-api-client/model/ProjectShortApiResultGroupedReply' {
   /**
    * The ProjectShortApiResultGroupedReply model module.
    * @module model/ProjectShortApiResultGroupedReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectShortApiResultGroupedReply {
       /**
@@ -19621,7 +19547,7 @@ declare module 'testit-api-client/model/ProjectShortApiResultIReply' {
   /**
    * The ProjectShortApiResultIReply model module.
    * @module model/ProjectShortApiResultIReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectShortApiResultIReply {
       /**
@@ -19674,7 +19600,7 @@ declare module 'testit-api-client/model/ProjectShortApiResultReply' {
   /**
    * The ProjectShortApiResultReply model module.
    * @module model/ProjectShortApiResultReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectShortApiResultReply {
       /**
@@ -19717,7 +19643,7 @@ declare module 'testit-api-client/model/ProjectShortestModel' {
   /**
    * The ProjectShortestModel model module.
    * @module model/ProjectShortestModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectShortestModel {
       /**
@@ -19766,7 +19692,7 @@ declare module 'testit-api-client/model/ProjectTestPlansFilterModel' {
   /**
    * The ProjectTestPlansFilterModel model module.
    * @module model/ProjectTestPlansFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ProjectTestPlansFilterModel {
       /**
@@ -19867,12 +19793,171 @@ declare module 'testit-api-client/model/ProjectTypeModel' {
    */
 
 }
+declare module 'testit-api-client/model/RelatedTestCaseApiModel' {
+  export default RelatedTestCaseApiModel;
+  /**
+   * The RelatedTestCaseApiModel model module.
+   * @module model/RelatedTestCaseApiModel
+   * @version 7.2.8
+   */
+  class RelatedTestCaseApiModel {
+      /**
+       * Initializes the fields of this object.
+       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
+       * Only for internal use.
+       */
+      static initialize(obj: any, id: any): void;
+      /**
+       * Constructs a <code>RelatedTestCaseApiModel</code> from a plain JavaScript object, optionally creating a new instance.
+       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
+       * @param {Object} data The plain JavaScript object bearing properties of interest.
+       * @param {module:model/RelatedTestCaseApiModel} obj Optional instance to populate.
+       * @return {module:model/RelatedTestCaseApiModel} The populated <code>RelatedTestCaseApiModel</code> instance.
+       */
+      static constructFromObject(data: any, obj: any): any;
+      /**
+       * Validates the JSON data with respect to <code>RelatedTestCaseApiModel</code>.
+       * @param {Object} data The plain JavaScript object bearing properties of interest.
+       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>RelatedTestCaseApiModel</code>.
+       */
+      static validateJSON(data: any): boolean;
+      /**
+       * Constructs a new <code>RelatedTestCaseApiModel</code>.
+       * @alias module:model/RelatedTestCaseApiModel
+       * @param id {String} Unique identifier of the related test case
+       */
+      constructor(id: string);
+      id: any;
+  }
+  namespace RelatedTestCaseApiModel {
+      let RequiredProperties: string[];
+  }
+
+}
+declare module 'testit-api-client/model/RelatedTestCaseResult' {
+  export default RelatedTestCaseResult;
+  /**
+   * The RelatedTestCaseResult model module.
+   * @module model/RelatedTestCaseResult
+   * @version 7.2.8
+   */
+  class RelatedTestCaseResult {
+      /**
+       * Initializes the fields of this object.
+       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
+       * Only for internal use.
+       */
+      static initialize(obj: any, id: any): void;
+      /**
+       * Constructs a <code>RelatedTestCaseResult</code> from a plain JavaScript object, optionally creating a new instance.
+       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
+       * @param {Object} data The plain JavaScript object bearing properties of interest.
+       * @param {module:model/RelatedTestCaseResult} obj Optional instance to populate.
+       * @return {module:model/RelatedTestCaseResult} The populated <code>RelatedTestCaseResult</code> instance.
+       */
+      static constructFromObject(data: any, obj: any): any;
+      /**
+       * Validates the JSON data with respect to <code>RelatedTestCaseResult</code>.
+       * @param {Object} data The plain JavaScript object bearing properties of interest.
+       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>RelatedTestCaseResult</code>.
+       */
+      static validateJSON(data: any): boolean;
+      /**
+       * Constructs a new <code>RelatedTestCaseResult</code>.
+       * @alias module:model/RelatedTestCaseResult
+       * @param id {String}
+       */
+      constructor(id: string);
+      id: any;
+  }
+  namespace RelatedTestCaseResult {
+      let RequiredProperties: string[];
+  }
+
+}
+declare module 'testit-api-client/model/RelatedWorkItemChangeViewModel' {
+  export default RelatedWorkItemChangeViewModel;
+  /**
+   * The RelatedWorkItemChangeViewModel model module.
+   * @module model/RelatedWorkItemChangeViewModel
+   * @version 7.2.8
+   */
+  class RelatedWorkItemChangeViewModel {
+      /**
+       * Initializes the fields of this object.
+       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
+       * Only for internal use.
+       */
+      static initialize(obj: any, globalId: any, name: any): void;
+      /**
+       * Constructs a <code>RelatedWorkItemChangeViewModel</code> from a plain JavaScript object, optionally creating a new instance.
+       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
+       * @param {Object} data The plain JavaScript object bearing properties of interest.
+       * @param {module:model/RelatedWorkItemChangeViewModel} obj Optional instance to populate.
+       * @return {module:model/RelatedWorkItemChangeViewModel} The populated <code>RelatedWorkItemChangeViewModel</code> instance.
+       */
+      static constructFromObject(data: any, obj: any): any;
+      /**
+       * Validates the JSON data with respect to <code>RelatedWorkItemChangeViewModel</code>.
+       * @param {Object} data The plain JavaScript object bearing properties of interest.
+       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>RelatedWorkItemChangeViewModel</code>.
+       */
+      static validateJSON(data: any): boolean;
+      /**
+       * Constructs a new <code>RelatedWorkItemChangeViewModel</code>.
+       * @alias module:model/RelatedWorkItemChangeViewModel
+       * @param globalId {Number}
+       * @param name {String}
+       */
+      constructor(globalId: number, name: string);
+      globalId: any;
+      name: any;
+      externalId: any;
+  }
+  namespace RelatedWorkItemChangeViewModel {
+      let RequiredProperties: string[];
+  }
+
+}
+declare module 'testit-api-client/model/RelatedWorkItemChangeViewModelArrayChangedFieldViewModel' {
+  export default RelatedWorkItemChangeViewModelArrayChangedFieldViewModel;
+  /**
+   * The RelatedWorkItemChangeViewModelArrayChangedFieldViewModel model module.
+   * @module model/RelatedWorkItemChangeViewModelArrayChangedFieldViewModel
+   * @version 7.2.8
+   */
+  class RelatedWorkItemChangeViewModelArrayChangedFieldViewModel {
+      /**
+       * Initializes the fields of this object.
+       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
+       * Only for internal use.
+       */
+      static initialize(obj: any): void;
+      /**
+       * Constructs a <code>RelatedWorkItemChangeViewModelArrayChangedFieldViewModel</code> from a plain JavaScript object, optionally creating a new instance.
+       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
+       * @param {Object} data The plain JavaScript object bearing properties of interest.
+       * @param {module:model/RelatedWorkItemChangeViewModelArrayChangedFieldViewModel} obj Optional instance to populate.
+       * @return {module:model/RelatedWorkItemChangeViewModelArrayChangedFieldViewModel} The populated <code>RelatedWorkItemChangeViewModelArrayChangedFieldViewModel</code> instance.
+       */
+      static constructFromObject(data: any, obj: any): any;
+      /**
+       * Validates the JSON data with respect to <code>RelatedWorkItemChangeViewModelArrayChangedFieldViewModel</code>.
+       * @param {Object} data The plain JavaScript object bearing properties of interest.
+       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>RelatedWorkItemChangeViewModelArrayChangedFieldViewModel</code>.
+       */
+      static validateJSON(data: any): boolean;
+      oldValue: any;
+      newValue: any;
+  }
+
+}
 declare module 'testit-api-client/model/ReplaceProjectExternalServiceApiModel' {
   export default ReplaceProjectExternalServiceApiModel;
   /**
    * The ReplaceProjectExternalServiceApiModel model module.
    * @module model/ReplaceProjectExternalServiceApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ReplaceProjectExternalServiceApiModel {
       /**
@@ -20017,7 +20102,7 @@ declare module 'testit-api-client/model/RerunsApiResult' {
   /**
    * The RerunsApiResult model module.
    * @module model/RerunsApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class RerunsApiResult {
       /**
@@ -20060,7 +20145,7 @@ declare module 'testit-api-client/model/RerunTestResultApiResult' {
   /**
    * The RerunTestResultApiResult model module.
    * @module model/RerunTestResultApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class RerunTestResultApiResult {
       /**
@@ -20107,7 +20192,7 @@ declare module 'testit-api-client/model/ScheduleAutoTestsReportImportApiModel' {
   /**
    * The ScheduleAutoTestsReportImportApiModel model module.
    * @module model/ScheduleAutoTestsReportImportApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ScheduleAutoTestsReportImportApiModel {
       /**
@@ -20150,7 +20235,7 @@ declare module 'testit-api-client/model/ScheduleAutoTestsReportImportsApiModel' 
   /**
    * The ScheduleAutoTestsReportImportsApiModel model module.
    * @module model/ScheduleAutoTestsReportImportsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ScheduleAutoTestsReportImportsApiModel {
       /**
@@ -20191,7 +20276,7 @@ declare module 'testit-api-client/model/SearchConfigurationParametersApiModel' {
   /**
    * The SearchConfigurationParametersApiModel model module.
    * @module model/SearchConfigurationParametersApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SearchConfigurationParametersApiModel {
       /**
@@ -20226,7 +20311,7 @@ declare module 'testit-api-client/model/SearchCustomAttributeTemplateGetModel' {
   /**
    * The SearchCustomAttributeTemplateGetModel model module.
    * @module model/SearchCustomAttributeTemplateGetModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SearchCustomAttributeTemplateGetModel {
       /**
@@ -20275,7 +20360,7 @@ declare module 'testit-api-client/model/SearchExternalIssuesApiModel' {
   /**
    * The SearchExternalIssuesApiModel model module.
    * @module model/SearchExternalIssuesApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SearchExternalIssuesApiModel {
       /**
@@ -20316,7 +20401,7 @@ declare module 'testit-api-client/model/SearchTestRunsApiModel' {
   /**
    * The SearchTestRunsApiModel model module.
    * @module model/SearchTestRunsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SearchTestRunsApiModel {
       /**
@@ -20356,7 +20441,7 @@ declare module 'testit-api-client/model/SearchTestStatusesApiModel' {
   /**
    * The SearchTestStatusesApiModel model module.
    * @module model/SearchTestStatusesApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SearchTestStatusesApiModel {
       /**
@@ -20388,7 +20473,7 @@ declare module 'testit-api-client/model/SearchWebhooksQueryModel' {
   /**
    * The SearchWebhooksQueryModel model module.
    * @module model/SearchWebhooksQueryModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SearchWebhooksQueryModel {
       /**
@@ -20424,7 +20509,7 @@ declare module 'testit-api-client/model/SearchWorkflowProjectsApiModel' {
   /**
    * The SearchWorkflowProjectsApiModel model module.
    * @module model/SearchWorkflowProjectsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SearchWorkflowProjectsApiModel {
       /**
@@ -20456,7 +20541,7 @@ declare module 'testit-api-client/model/SearchWorkflowsApiModel' {
   /**
    * The SearchWorkflowsApiModel model module.
    * @module model/SearchWorkflowsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SearchWorkflowsApiModel {
       /**
@@ -20488,7 +20573,7 @@ declare module 'testit-api-client/model/SearchWorkItemLinkUrlsApiResult' {
   /**
    * The SearchWorkItemLinkUrlsApiResult model module.
    * @module model/SearchWorkItemLinkUrlsApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SearchWorkItemLinkUrlsApiResult {
       /**
@@ -20529,7 +20614,7 @@ declare module 'testit-api-client/model/SectionModel' {
   /**
    * The SectionModel model module.
    * @module model/SectionModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SectionModel {
       /**
@@ -20582,7 +20667,7 @@ declare module 'testit-api-client/model/SectionMoveModel' {
   /**
    * The SectionMoveModel model module.
    * @module model/SectionMoveModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SectionMoveModel {
       /**
@@ -20628,7 +20713,7 @@ declare module 'testit-api-client/model/SectionPostModel' {
   /**
    * The SectionPostModel model module.
    * @module model/SectionPostModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SectionPostModel {
       /**
@@ -20676,7 +20761,7 @@ declare module 'testit-api-client/model/SectionPutModel' {
   /**
    * The SectionPutModel model module.
    * @module model/SectionPutModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SectionPutModel {
       /**
@@ -20724,7 +20809,7 @@ declare module 'testit-api-client/model/SectionRenameModel' {
   /**
    * The SectionRenameModel model module.
    * @module model/SectionRenameModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SectionRenameModel {
       /**
@@ -20767,7 +20852,7 @@ declare module 'testit-api-client/model/SectionWithStepsModel' {
   /**
    * The SectionWithStepsModel model module.
    * @module model/SectionWithStepsModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SectionWithStepsModel {
       /**
@@ -20823,7 +20908,7 @@ declare module 'testit-api-client/model/SelectTagsApiModel' {
   /**
    * The SelectTagsApiModel model module.
    * @module model/SelectTagsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SelectTagsApiModel {
       /**
@@ -20856,7 +20941,7 @@ declare module 'testit-api-client/model/SharedStepChangeViewModel' {
   /**
    * The SharedStepChangeViewModel model module.
    * @module model/SharedStepChangeViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SharedStepChangeViewModel {
       /**
@@ -20903,7 +20988,7 @@ declare module 'testit-api-client/model/SharedStepModel' {
   /**
    * The SharedStepModel model module.
    * @module model/SharedStepModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SharedStepModel {
       /**
@@ -20952,7 +21037,7 @@ declare module 'testit-api-client/model/SharedStepReferenceModel' {
   /**
    * The SharedStepReferenceModel model module.
    * @module model/SharedStepReferenceModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SharedStepReferenceModel {
       /**
@@ -21025,7 +21110,7 @@ declare module 'testit-api-client/model/SharedStepReferenceSectionModel' {
   /**
    * The SharedStepReferenceSectionModel model module.
    * @module model/SharedStepReferenceSectionModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SharedStepReferenceSectionModel {
       /**
@@ -21079,7 +21164,7 @@ declare module 'testit-api-client/model/SharedStepReferenceSectionsQueryFilterMo
   /**
    * The SharedStepReferenceSectionsQueryFilterModel model module.
    * @module model/SharedStepReferenceSectionsQueryFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SharedStepReferenceSectionsQueryFilterModel {
       /**
@@ -21115,7 +21200,7 @@ declare module 'testit-api-client/model/SharedStepReferencesQueryFilterModel' {
   /**
    * The SharedStepReferencesQueryFilterModel model module.
    * @module model/SharedStepReferencesQueryFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SharedStepReferencesQueryFilterModel {
       /**
@@ -21158,7 +21243,7 @@ declare module 'testit-api-client/model/SharedStepResultApiModel' {
   /**
    * The SharedStepResultApiModel model module.
    * @module model/SharedStepResultApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class SharedStepResultApiModel {
       /**
@@ -21201,7 +21286,7 @@ declare module 'testit-api-client/model/ShortConfiguration' {
   /**
    * The ShortConfiguration model module.
    * @module model/ShortConfiguration
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ShortConfiguration {
       /**
@@ -21244,7 +21329,7 @@ declare module 'testit-api-client/model/StepCommentApiModel' {
   /**
    * The StepCommentApiModel model module.
    * @module model/StepCommentApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class StepCommentApiModel {
       /**
@@ -21299,7 +21384,7 @@ declare module 'testit-api-client/model/StepModel' {
   /**
    * The StepModel model module.
    * @module model/StepModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class StepModel {
       /**
@@ -21329,6 +21414,7 @@ declare module 'testit-api-client/model/StepModel' {
        */
       constructor(id: string);
       workItem: any;
+      steps: any;
       id: any;
       action: any;
       expected: any;
@@ -21346,7 +21432,7 @@ declare module 'testit-api-client/model/StepPostModel' {
   /**
    * The StepPostModel model module.
    * @module model/StepPostModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class StepPostModel {
       /**
@@ -21382,7 +21468,7 @@ declare module 'testit-api-client/model/StepPutModel' {
   /**
    * The StepPutModel model module.
    * @module model/StepPutModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class StepPutModel {
       /**
@@ -21428,7 +21514,7 @@ declare module 'testit-api-client/model/StepResultApiModel' {
   /**
    * The StepResultApiModel model module.
    * @module model/StepResultApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class StepResultApiModel {
       /**
@@ -21474,7 +21560,7 @@ declare module 'testit-api-client/model/StringArrayChangedFieldViewModel' {
   /**
    * The StringArrayChangedFieldViewModel model module.
    * @module model/StringArrayChangedFieldViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class StringArrayChangedFieldViewModel {
       /**
@@ -21507,7 +21593,7 @@ declare module 'testit-api-client/model/StringChangedFieldViewModel' {
   /**
    * The StringChangedFieldViewModel model module.
    * @module model/StringChangedFieldViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class StringChangedFieldViewModel {
       /**
@@ -21540,7 +21626,7 @@ declare module 'testit-api-client/model/StringChangedFieldWithDiffsViewModel' {
   /**
    * The StringChangedFieldWithDiffsViewModel model module.
    * @module model/StringChangedFieldWithDiffsViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class StringChangedFieldWithDiffsViewModel {
       /**
@@ -21574,7 +21660,7 @@ declare module 'testit-api-client/model/StringExtractionModel' {
   /**
    * The StringExtractionModel model module.
    * @module model/StringExtractionModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class StringExtractionModel {
       /**
@@ -21607,7 +21693,7 @@ declare module 'testit-api-client/model/TagApiModel' {
   /**
    * The TagApiModel model module.
    * @module model/TagApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TagApiModel {
       /**
@@ -21648,7 +21734,7 @@ declare module 'testit-api-client/model/TagApiResult' {
   /**
    * The TagApiResult model module.
    * @module model/TagApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TagApiResult {
       /**
@@ -21697,7 +21783,7 @@ declare module 'testit-api-client/model/TagModel' {
   /**
    * The TagModel model module.
    * @module model/TagModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TagModel {
       /**
@@ -21738,7 +21824,7 @@ declare module 'testit-api-client/model/TagsExtractionApiModel' {
   /**
    * The TagsExtractionApiModel model module.
    * @module model/TagsExtractionApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TagsExtractionApiModel {
       /**
@@ -21770,7 +21856,7 @@ declare module 'testit-api-client/model/TagsFilterApiModel' {
   /**
    * The TagsFilterApiModel model module.
    * @module model/TagsFilterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TagsFilterApiModel {
       /**
@@ -21804,7 +21890,7 @@ declare module 'testit-api-client/model/TagShortApiResult' {
   /**
    * The TagShortApiResult model module.
    * @module model/TagShortApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TagShortApiResult {
       /**
@@ -21840,12 +21926,41 @@ declare module 'testit-api-client/model/TagShortApiResult' {
   }
 
 }
+declare module 'testit-api-client/model/TestCaseCoverageMode' {
+  /**
+  * Enum class TestCaseCoverageMode.
+  * @enum {}
+  * @readonly
+  */
+  export default class TestCaseCoverageMode {
+      /**
+      * Returns a <code>TestCaseCoverageMode</code> enum value from a Javascript object name.
+      * @param {Object} data The plain JavaScript object containing the name of the enum value.
+      * @return {module:model/TestCaseCoverageMode} The enum <code>TestCaseCoverageMode</code> value.
+      */
+      static constructFromObject(object: any): any;
+      /**
+       * value: "SingleAutoTestCase"
+       * @const
+       */
+      SingleAutoTestCase: string;
+      /**
+       * value: "MultipleAutoTestCases"
+       * @const
+       */
+      MultipleAutoTestCases: string;
+  }
+  /**
+   * *
+   */
+
+}
 declare module 'testit-api-client/model/TestPlanApiResult' {
   export default TestPlanApiResult;
   /**
    * The TestPlanApiResult model module.
    * @module model/TestPlanApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanApiResult {
       /**
@@ -21914,7 +22029,7 @@ declare module 'testit-api-client/model/TestPlanChangedFieldsViewModel' {
   /**
    * The TestPlanChangedFieldsViewModel model module.
    * @module model/TestPlanChangedFieldsViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanChangedFieldsViewModel {
       /**
@@ -21949,6 +22064,8 @@ declare module 'testit-api-client/model/TestPlanChangedFieldsViewModel' {
       testResults: any;
       locking: any;
       hasAutomaticDurationTimer: any;
+      url: any;
+      bindDefectsToExternalIssueEnabled: any;
       attributes: any;
   }
 
@@ -21958,7 +22075,7 @@ declare module 'testit-api-client/model/TestPlanChangeModel' {
   /**
    * The TestPlanChangeModel model module.
    * @module model/TestPlanChangeModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanChangeModel {
       /**
@@ -22006,7 +22123,7 @@ declare module 'testit-api-client/model/TestPlanExtractionModel' {
   /**
    * The TestPlanExtractionModel model module.
    * @module model/TestPlanExtractionModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanExtractionModel {
       /**
@@ -22038,7 +22155,7 @@ declare module 'testit-api-client/model/TestPlanGroupByStatus' {
   /**
    * The TestPlanGroupByStatus model module.
    * @module model/TestPlanGroupByStatus
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanGroupByStatus {
       /**
@@ -22081,7 +22198,7 @@ declare module 'testit-api-client/model/TestPlanGroupByStatusCode' {
   /**
    * The TestPlanGroupByStatusCode model module.
    * @module model/TestPlanGroupByStatusCode
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanGroupByStatusCode {
       /**
@@ -22124,7 +22241,7 @@ declare module 'testit-api-client/model/TestPlanGroupByStatusType' {
   /**
    * The TestPlanGroupByStatusType model module.
    * @module model/TestPlanGroupByStatusType
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanGroupByStatusType {
       /**
@@ -22167,7 +22284,7 @@ declare module 'testit-api-client/model/TestPlanGroupByTester' {
   /**
    * The TestPlanGroupByTester model module.
    * @module model/TestPlanGroupByTester
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanGroupByTester {
       /**
@@ -22209,7 +22326,7 @@ declare module 'testit-api-client/model/TestPlanGroupByTesterAndStatus' {
   /**
    * The TestPlanGroupByTesterAndStatus model module.
    * @module model/TestPlanGroupByTesterAndStatus
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanGroupByTesterAndStatus {
       /**
@@ -22253,7 +22370,7 @@ declare module 'testit-api-client/model/TestPlanGroupByTesterAndStatusCode' {
   /**
    * The TestPlanGroupByTesterAndStatusCode model module.
    * @module model/TestPlanGroupByTesterAndStatusCode
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanGroupByTesterAndStatusCode {
       /**
@@ -22297,7 +22414,7 @@ declare module 'testit-api-client/model/TestPlanLink' {
   /**
    * The TestPlanLink model module.
    * @module model/TestPlanLink
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanLink {
       /**
@@ -22335,7 +22452,7 @@ declare module 'testit-api-client/model/TestPlanModel' {
   /**
    * The TestPlanModel model module.
    * @module model/TestPlanModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanModel {
       /**
@@ -22384,6 +22501,8 @@ declare module 'testit-api-client/model/TestPlanModel' {
       id: any;
       lockedById: any;
       tags: any;
+      url: any;
+      bindDefectsToExternalIssueEnabled: any;
       name: any;
       startDate: any;
       endDate: any;
@@ -22404,7 +22523,7 @@ declare module 'testit-api-client/model/TestPlanSelectModel' {
   /**
    * The TestPlanSelectModel model module.
    * @module model/TestPlanSelectModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanSelectModel {
       /**
@@ -22446,7 +22565,7 @@ declare module 'testit-api-client/model/TestPlanShortModel' {
   /**
    * The TestPlanShortModel model module.
    * @module model/TestPlanShortModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanShortModel {
       /**
@@ -22569,7 +22688,7 @@ declare module 'testit-api-client/model/TestPlanSummaryModel' {
   /**
    * The TestPlanSummaryModel model module.
    * @module model/TestPlanSummaryModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanSummaryModel {
       /**
@@ -22621,7 +22740,7 @@ declare module 'testit-api-client/model/TestPlanTagApiResult' {
   /**
    * The TestPlanTagApiResult model module.
    * @module model/TestPlanTagApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTagApiResult {
       /**
@@ -22662,7 +22781,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsAnalyticsApiModel' {
   /**
    * The TestPlanTestPointsAnalyticsApiModel model module.
    * @module model/TestPlanTestPointsAnalyticsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsAnalyticsApiModel {
       /**
@@ -22695,7 +22814,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsAnalyticsApiResult' {
   /**
    * The TestPlanTestPointsAnalyticsApiResult model module.
    * @module model/TestPlanTestPointsAnalyticsApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsAnalyticsApiResult {
       /**
@@ -22746,7 +22865,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsApiModel' {
   /**
    * The TestPlanTestPointsApiModel model module.
    * @module model/TestPlanTestPointsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsApiModel {
       /**
@@ -22780,7 +22899,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsAutoTestsRerunApiModel
   /**
    * The TestPlanTestPointsAutoTestsRerunApiModel model module.
    * @module model/TestPlanTestPointsAutoTestsRerunApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsAutoTestsRerunApiModel {
       /**
@@ -22814,7 +22933,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsAutoTestsRunApiModel' 
   /**
    * The TestPlanTestPointsAutoTestsRunApiModel model module.
    * @module model/TestPlanTestPointsAutoTestsRunApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsAutoTestsRunApiModel {
       /**
@@ -22861,7 +22980,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsExtractionApiModel' {
   /**
    * The TestPlanTestPointsExtractionApiModel model module.
    * @module model/TestPlanTestPointsExtractionApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsExtractionApiModel {
       /**
@@ -22893,7 +23012,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsGroupApiModel' {
   /**
    * The TestPlanTestPointsGroupApiModel model module.
    * @module model/TestPlanTestPointsGroupApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsGroupApiModel {
       /**
@@ -22935,7 +23054,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsGroupApiResult' {
   /**
    * The TestPlanTestPointsGroupApiResult model module.
    * @module model/TestPlanTestPointsGroupApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsGroupApiResult {
       /**
@@ -22980,7 +23099,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsGroupSearchApiResult' 
   /**
    * The TestPlanTestPointsGroupSearchApiResult model module.
    * @module model/TestPlanTestPointsGroupSearchApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsGroupSearchApiResult {
       /**
@@ -23025,7 +23144,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsGroupSearchItemApiResu
   /**
    * The TestPlanTestPointsGroupSearchItemApiResult model module.
    * @module model/TestPlanTestPointsGroupSearchItemApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsGroupSearchItemApiResult {
       /**
@@ -23068,7 +23187,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsInquiryApiModel' {
   /**
    * The TestPlanTestPointsInquiryApiModel model module.
    * @module model/TestPlanTestPointsInquiryApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsInquiryApiModel {
       /**
@@ -23110,7 +23229,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsSearchApiModel' {
   /**
    * The TestPlanTestPointsSearchApiModel model module.
    * @module model/TestPlanTestPointsSearchApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsSearchApiModel {
       /**
@@ -23156,6 +23275,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsSearchApiModel' {
       workItemCreatedByIds: any;
       workItemModifiedDate: any;
       workItemModifiedByIds: any;
+      inquiryFilter: any;
   }
 
 }
@@ -23164,7 +23284,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsSearchApiResult' {
   /**
    * The TestPlanTestPointsSearchApiResult model module.
    * @module model/TestPlanTestPointsSearchApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsSearchApiResult {
       /**
@@ -23224,7 +23344,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsSearchStatusCountersAp
   /**
    * The TestPlanTestPointsSearchStatusCountersApiResult model module.
    * @module model/TestPlanTestPointsSearchStatusCountersApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsSearchStatusCountersApiResult {
       /**
@@ -23271,7 +23391,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsSectionSearchApiResult
   /**
    * The TestPlanTestPointsSectionSearchApiResult model module.
    * @module model/TestPlanTestPointsSectionSearchApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsSectionSearchApiResult {
       /**
@@ -23315,7 +23435,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsSetTestersApiModel' {
   /**
    * The TestPlanTestPointsSetTestersApiModel model module.
    * @module model/TestPlanTestPointsSetTestersApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsSetTestersApiModel {
       /**
@@ -23358,7 +23478,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsStatusCodeGroupApiResu
   /**
    * The TestPlanTestPointsStatusCodeGroupApiResult model module.
    * @module model/TestPlanTestPointsStatusCodeGroupApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsStatusCodeGroupApiResult {
       /**
@@ -23403,7 +23523,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsStatusGroupApiResult' 
   /**
    * The TestPlanTestPointsStatusGroupApiResult model module.
    * @module model/TestPlanTestPointsStatusGroupApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsStatusGroupApiResult {
       /**
@@ -23446,7 +23566,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsStatusTypeGroupApiResu
   /**
    * The TestPlanTestPointsStatusTypeGroupApiResult model module.
    * @module model/TestPlanTestPointsStatusTypeGroupApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsStatusTypeGroupApiResult {
       /**
@@ -23489,7 +23609,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsTesterAndStatusGroupAp
   /**
    * The TestPlanTestPointsTesterAndStatusGroupApiResult model module.
    * @module model/TestPlanTestPointsTesterAndStatusGroupApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsTesterAndStatusGroupApiResult {
       /**
@@ -23534,7 +23654,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsTesterAndStatusTypeGro
   /**
    * The TestPlanTestPointsTesterAndStatusTypeGroupApiResult model module.
    * @module model/TestPlanTestPointsTesterAndStatusTypeGroupApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsTesterAndStatusTypeGroupApiResult {
       /**
@@ -23579,7 +23699,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsTesterGroupApiResult' 
   /**
    * The TestPlanTestPointsTesterGroupApiResult model module.
    * @module model/TestPlanTestPointsTesterGroupApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsTesterGroupApiResult {
       /**
@@ -23622,7 +23742,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsTestSuiteSearchApiResu
   /**
    * The TestPlanTestPointsTestSuiteSearchApiResult model module.
    * @module model/TestPlanTestPointsTestSuiteSearchApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsTestSuiteSearchApiResult {
       /**
@@ -23665,7 +23785,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsWorkItemSearchApiResul
   /**
    * The TestPlanTestPointsWorkItemSearchApiResult model module.
    * @module model/TestPlanTestPointsWorkItemSearchApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanTestPointsWorkItemSearchApiResult {
       /**
@@ -23673,7 +23793,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsWorkItemSearchApiResul
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, id: any, globalId: any, versionId: any, versionNumber: any, duration: any, state: any, tags: any, attributes: any, isAutomated: any, name: any, priority: any, section: any, created: any): void;
+      static initialize(obj: any, id: any, globalId: any, versionId: any, versionNumber: any, duration: any, state: any, tags: any, attributes: any, isAutomated: any, type: any, name: any, priority: any, section: any, created: any): void;
       /**
        * Constructs a <code>TestPlanTestPointsWorkItemSearchApiResult</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -23700,12 +23820,13 @@ declare module 'testit-api-client/model/TestPlanTestPointsWorkItemSearchApiResul
        * @param tags {Array.<String>}
        * @param attributes {Object.<String, Object>}
        * @param isAutomated {Boolean}
+       * @param type {module:model/WorkItemEntityTypeApiModel}
        * @param name {String}
        * @param priority {module:model/WorkItemPriority}
        * @param section {module:model/TestPlanTestPointsSectionSearchApiResult}
        * @param created {module:model/AuditApiResult}
        */
-      constructor(id: string, globalId: number, versionId: string, versionNumber: number, duration: number, state: any, tags: Array<string>, attributes: any, isAutomated: boolean, name: string, priority: any, section: any, created: any);
+      constructor(id: string, globalId: number, versionId: string, versionNumber: number, duration: number, state: any, tags: Array<string>, attributes: any, isAutomated: boolean, type: any, name: string, priority: any, section: any, created: any);
       id: any;
       globalId: any;
       versionId: any;
@@ -23718,6 +23839,7 @@ declare module 'testit-api-client/model/TestPlanTestPointsWorkItemSearchApiResul
       attributes: any;
       orderRank: any;
       isAutomated: any;
+      type: any;
       name: any;
       priority: any;
       section: any;
@@ -23734,7 +23856,7 @@ declare module 'testit-api-client/model/TestPlanWithAnalyticModel' {
   /**
    * The TestPlanWithAnalyticModel model module.
    * @module model/TestPlanWithAnalyticModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanWithAnalyticModel {
       /**
@@ -23785,6 +23907,8 @@ declare module 'testit-api-client/model/TestPlanWithAnalyticModel' {
       id: any;
       lockedById: any;
       tags: any;
+      url: any;
+      bindDefectsToExternalIssueEnabled: any;
       name: any;
       startDate: any;
       endDate: any;
@@ -23805,7 +23929,7 @@ declare module 'testit-api-client/model/TestPlanWithTestSuiteTreeModel' {
   /**
    * The TestPlanWithTestSuiteTreeModel model module.
    * @module model/TestPlanWithTestSuiteTreeModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPlanWithTestSuiteTreeModel {
       /**
@@ -23856,6 +23980,8 @@ declare module 'testit-api-client/model/TestPlanWithTestSuiteTreeModel' {
       id: any;
       lockedById: any;
       tags: any;
+      url: any;
+      bindDefectsToExternalIssueEnabled: any;
       name: any;
       startDate: any;
       endDate: any;
@@ -23876,7 +24002,7 @@ declare module 'testit-api-client/model/TestPoint' {
   /**
    * The TestPoint model module.
    * @module model/TestPoint
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPoint {
       /**
@@ -23929,7 +24055,7 @@ declare module 'testit-api-client/model/TestPointAnalyticResult' {
   /**
    * The TestPointAnalyticResult model module.
    * @module model/TestPointAnalyticResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPointAnalyticResult {
       /**
@@ -23982,7 +24108,7 @@ declare module 'testit-api-client/model/TestPointByTestSuiteModel' {
   /**
    * The TestPointByTestSuiteModel model module.
    * @module model/TestPointByTestSuiteModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPointByTestSuiteModel {
       /**
@@ -24031,7 +24157,7 @@ declare module 'testit-api-client/model/TestPointChangeViewModel' {
   /**
    * The TestPointChangeViewModel model module.
    * @module model/TestPointChangeViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPointChangeViewModel {
       /**
@@ -24075,7 +24201,7 @@ declare module 'testit-api-client/model/TestPointChangeViewModelChangedFieldView
   /**
    * The TestPointChangeViewModelChangedFieldViewModel model module.
    * @module model/TestPointChangeViewModelChangedFieldViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPointChangeViewModelChangedFieldViewModel {
       /**
@@ -24108,7 +24234,7 @@ declare module 'testit-api-client/model/TestPointFilterModel' {
   /**
    * The TestPointFilterModel model module.
    * @module model/TestPointFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPointFilterModel {
       /**
@@ -24164,7 +24290,7 @@ declare module 'testit-api-client/model/TestPointFilterRequestModel' {
   /**
    * The TestPointFilterRequestModel model module.
    * @module model/TestPointFilterRequestModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPointFilterRequestModel {
       /**
@@ -24220,7 +24346,7 @@ declare module 'testit-api-client/model/TestPointResultApiResult' {
   /**
    * The TestPointResultApiResult model module.
    * @module model/TestPointResultApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPointResultApiResult {
       /**
@@ -24267,7 +24393,7 @@ declare module 'testit-api-client/model/TestPointSelectModel' {
   /**
    * The TestPointSelectModel model module.
    * @module model/TestPointSelectModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPointSelectModel {
       /**
@@ -24300,7 +24426,7 @@ declare module 'testit-api-client/model/TestPointSelector' {
   /**
    * The TestPointSelector model module.
    * @module model/TestPointSelector
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPointSelector {
       /**
@@ -24343,7 +24469,7 @@ declare module 'testit-api-client/model/TestPointsExtractionModel' {
   /**
    * The TestPointsExtractionModel model module.
    * @module model/TestPointsExtractionModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPointsExtractionModel {
       /**
@@ -24375,7 +24501,7 @@ declare module 'testit-api-client/model/TestPointShortApiResult' {
   /**
    * The TestPointShortApiResult model module.
    * @module model/TestPointShortApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPointShortApiResult {
       /**
@@ -24430,7 +24556,7 @@ declare module 'testit-api-client/model/TestPointShortModel' {
   /**
    * The TestPointShortModel model module.
    * @module model/TestPointShortModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPointShortModel {
       /**
@@ -24481,7 +24607,7 @@ declare module 'testit-api-client/model/TestPointShortResponseModel' {
   /**
    * The TestPointShortResponseModel model module.
    * @module model/TestPointShortResponseModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestPointShortResponseModel {
       /**
@@ -24625,86 +24751,12 @@ declare module 'testit-api-client/model/TestPointStatus' {
    */
 
 }
-declare module 'testit-api-client/model/TestPointWithLastResultResponseModel' {
-  export default TestPointWithLastResultResponseModel;
-  /**
-   * The TestPointWithLastResultResponseModel model module.
-   * @module model/TestPointWithLastResultResponseModel
-   * @version 7.2.7
-   */
-  class TestPointWithLastResultResponseModel {
-      /**
-       * Initializes the fields of this object.
-       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
-       * Only for internal use.
-       */
-      static initialize(obj: any, id: any, isAutomated: any, workItemId: any, testSuiteId: any, sectionId: any, createdById: any, duration: any, priority: any, sourceType: any): void;
-      /**
-       * Constructs a <code>TestPointWithLastResultResponseModel</code> from a plain JavaScript object, optionally creating a new instance.
-       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @param {module:model/TestPointWithLastResultResponseModel} obj Optional instance to populate.
-       * @return {module:model/TestPointWithLastResultResponseModel} The populated <code>TestPointWithLastResultResponseModel</code> instance.
-       */
-      static constructFromObject(data: any, obj: any): any;
-      /**
-       * Validates the JSON data with respect to <code>TestPointWithLastResultResponseModel</code>.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>TestPointWithLastResultResponseModel</code>.
-       */
-      static validateJSON(data: any): boolean;
-      /**
-       * Constructs a new <code>TestPointWithLastResultResponseModel</code>.
-       * @alias module:model/TestPointWithLastResultResponseModel
-       * @param id {String}
-       * @param isAutomated {Boolean}
-       * @param workItemId {String}
-       * @param testSuiteId {String}
-       * @param sectionId {String}
-       * @param createdById {String}
-       * @param duration {Number}
-       * @param priority {module:model/WorkItemPriorityModel}
-       * @param sourceType {module:model/WorkItemSourceTypeModel}
-       */
-      constructor(id: string, isAutomated: boolean, workItemId: string, testSuiteId: string, sectionId: string, createdById: string, duration: number, priority: any, sourceType: any);
-      id: any;
-      workItemName: any;
-      isAutomated: any;
-      testerId: any;
-      workItemId: any;
-      configurationId: any;
-      testSuiteId: any;
-      lastTestResult: any;
-      status: any;
-      statusModel: any;
-      workItemGlobalId: any;
-      workItemEntityTypeName: any;
-      sectionId: any;
-      sectionName: any;
-      createdDate: any;
-      modifiedDate: any;
-      createdById: any;
-      modifiedById: any;
-      attributes: any;
-      tagNames: any;
-      duration: any;
-      priority: any;
-      sourceType: any;
-      testSuiteNameBreadCrumbs: any;
-      groupCount: any;
-      iteration: any;
-  }
-  namespace TestPointWithLastResultResponseModel {
-      let RequiredProperties: string[];
-  }
-
-}
 declare module 'testit-api-client/model/TestResultApiResult' {
   export default TestResultApiResult;
   /**
    * The TestResultApiResult model module.
    * @module model/TestResultApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultApiResult {
       /**
@@ -24787,7 +24839,7 @@ declare module 'testit-api-client/model/TestResultChangeViewModel' {
   /**
    * The TestResultChangeViewModel model module.
    * @module model/TestResultChangeViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultChangeViewModel {
       /**
@@ -24828,7 +24880,7 @@ declare module 'testit-api-client/model/TestResultChangeViewModelChangedFieldVie
   /**
    * The TestResultChangeViewModelChangedFieldViewModel model module.
    * @module model/TestResultChangeViewModelChangedFieldViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultChangeViewModelChangedFieldViewModel {
       /**
@@ -24861,7 +24913,7 @@ declare module 'testit-api-client/model/TestResultChronologyModel' {
   /**
    * The TestResultChronologyModel model module.
    * @module model/TestResultChronologyModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultChronologyModel {
       /**
@@ -24903,7 +24955,7 @@ declare module 'testit-api-client/model/TestResultFailureClassApiResult' {
   /**
    * The TestResultFailureClassApiResult model module.
    * @module model/TestResultFailureClassApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultFailureClassApiResult {
       /**
@@ -24944,7 +24996,7 @@ declare module 'testit-api-client/model/TestResultHistoryReportApiResult' {
   /**
    * The TestResultHistoryReportApiResult model module.
    * @module model/TestResultHistoryReportApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultHistoryReportApiResult {
       /**
@@ -25017,7 +25069,7 @@ declare module 'testit-api-client/model/TestResultLinkApiResult' {
   /**
    * The TestResultLinkApiResult model module.
    * @module model/TestResultLinkApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultLinkApiResult {
       /**
@@ -25110,7 +25162,7 @@ declare module 'testit-api-client/model/TestResultResponse' {
   /**
    * The TestResultResponse model module.
    * @module model/TestResultResponse
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultResponse {
       /**
@@ -25191,7 +25243,7 @@ declare module 'testit-api-client/model/TestResultsExtractionApiModel' {
   /**
    * The TestResultsExtractionApiModel model module.
    * @module model/TestResultsExtractionApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultsExtractionApiModel {
       /**
@@ -25223,7 +25275,7 @@ declare module 'testit-api-client/model/TestResultsFilterApiModel' {
   /**
    * The TestResultsFilterApiModel model module.
    * @module model/TestResultsFilterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultsFilterApiModel {
       /**
@@ -25272,7 +25324,7 @@ declare module 'testit-api-client/model/TestResultShortApiResult' {
   /**
    * The TestResultShortApiResult model module.
    * @module model/TestResultShortApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultShortApiResult {
       /**
@@ -25326,7 +25378,7 @@ declare module 'testit-api-client/model/TestResultShortResponse' {
   /**
    * The TestResultShortResponse model module.
    * @module model/TestResultShortResponse
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultShortResponse {
       /**
@@ -25400,7 +25452,7 @@ declare module 'testit-api-client/model/TestResultsLocalFilterModel' {
   /**
    * The TestResultsLocalFilterModel model module.
    * @module model/TestResultsLocalFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultsLocalFilterModel {
       /**
@@ -25437,7 +25489,7 @@ declare module 'testit-api-client/model/TestResultsSelectApiModel' {
   /**
    * The TestResultsSelectApiModel model module.
    * @module model/TestResultsSelectApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultsSelectApiModel {
       /**
@@ -25480,7 +25532,7 @@ declare module 'testit-api-client/model/TestResultsStatisticsApiResult' {
   /**
    * The TestResultsStatisticsApiResult model module.
    * @module model/TestResultsStatisticsApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultsStatisticsApiResult {
       /**
@@ -25523,7 +25575,7 @@ declare module 'testit-api-client/model/TestResultsStatisticsFailureCategoriesAp
   /**
    * The TestResultsStatisticsFailureCategoriesApiResult model module.
    * @module model/TestResultsStatisticsFailureCategoriesApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultsStatisticsFailureCategoriesApiResult {
       /**
@@ -25568,7 +25620,7 @@ declare module 'testit-api-client/model/TestResultsStatisticsStatusesApiResult' 
   /**
    * The TestResultsStatisticsStatusesApiResult model module.
    * @module model/TestResultsStatisticsStatusesApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultsStatisticsStatusesApiResult {
       /**
@@ -25621,7 +25673,7 @@ declare module 'testit-api-client/model/TestResultStepCommentUpdateRequest' {
   /**
    * The TestResultStepCommentUpdateRequest model module.
    * @module model/TestResultStepCommentUpdateRequest
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultStepCommentUpdateRequest {
       /**
@@ -25669,7 +25721,7 @@ declare module 'testit-api-client/model/TestResultUpdateV2Request' {
   /**
    * The TestResultUpdateV2Request model module.
    * @module model/TestResultUpdateV2Request
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultUpdateV2Request {
       /**
@@ -25715,7 +25767,7 @@ declare module 'testit-api-client/model/TestResultV2GetModel' {
   /**
    * The TestResultV2GetModel model module.
    * @module model/TestResultV2GetModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultV2GetModel {
       /**
@@ -25780,7 +25832,7 @@ declare module 'testit-api-client/model/TestResultV2ShortModel' {
   /**
    * The TestResultV2ShortModel model module.
    * @module model/TestResultV2ShortModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestResultV2ShortModel {
       /**
@@ -25843,7 +25895,7 @@ declare module 'testit-api-client/model/TestRunAnalyticApiResult' {
   /**
    * The TestRunAnalyticApiResult model module.
    * @module model/TestRunAnalyticApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunAnalyticApiResult {
       /**
@@ -25888,7 +25940,7 @@ declare module 'testit-api-client/model/TestRunApiResult' {
   /**
    * The TestRunApiResult model module.
    * @module model/TestRunApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunApiResult {
       /**
@@ -25969,7 +26021,7 @@ declare module 'testit-api-client/model/TestRunByAutoTestApiResult' {
   /**
    * The TestRunByAutoTestApiResult model module.
    * @module model/TestRunByAutoTestApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunByAutoTestApiResult {
       /**
@@ -26021,7 +26073,7 @@ declare module 'testit-api-client/model/TestRunExtractionApiModel' {
   /**
    * The TestRunExtractionApiModel model module.
    * @module model/TestRunExtractionApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunExtractionApiModel {
       /**
@@ -26053,7 +26105,7 @@ declare module 'testit-api-client/model/TestRunFilterApiModel' {
   /**
    * The TestRunFilterApiModel model module.
    * @module model/TestRunFilterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunFilterApiModel {
       /**
@@ -26101,7 +26153,7 @@ declare module 'testit-api-client/model/TestRunGroupByFailureClassApiResult' {
   /**
    * The TestRunGroupByFailureClassApiResult model module.
    * @module model/TestRunGroupByFailureClassApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunGroupByFailureClassApiResult {
       /**
@@ -26144,7 +26196,7 @@ declare module 'testit-api-client/model/TestRunGroupByStatusApiResult' {
   /**
    * The TestRunGroupByStatusApiResult model module.
    * @module model/TestRunGroupByStatusApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunGroupByStatusApiResult {
       /**
@@ -26187,7 +26239,7 @@ declare module 'testit-api-client/model/TestRunGroupByStatusTypeApiResult' {
   /**
    * The TestRunGroupByStatusTypeApiResult model module.
    * @module model/TestRunGroupByStatusTypeApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunGroupByStatusTypeApiResult {
       /**
@@ -26230,7 +26282,7 @@ declare module 'testit-api-client/model/TestRunLaunchOptionApiModel' {
   /**
    * The TestRunLaunchOptionApiModel model module.
    * @module model/TestRunLaunchOptionApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunLaunchOptionApiModel {
       /**
@@ -26272,7 +26324,7 @@ declare module 'testit-api-client/model/TestRunNameApiResult' {
   /**
    * The TestRunNameApiResult model module.
    * @module model/TestRunNameApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunNameApiResult {
       /**
@@ -26315,7 +26367,7 @@ declare module 'testit-api-client/model/TestRunSelectApiModel' {
   /**
    * The TestRunSelectApiModel model module.
    * @module model/TestRunSelectApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunSelectApiModel {
       /**
@@ -26359,7 +26411,7 @@ declare module 'testit-api-client/model/TestRunShortApiResult' {
   /**
    * The TestRunShortApiResult model module.
    * @module model/TestRunShortApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunShortApiResult {
       /**
@@ -26462,7 +26514,7 @@ declare module 'testit-api-client/model/TestRunStatisticsFilterApiModel' {
   /**
    * The TestRunStatisticsFilterApiModel model module.
    * @module model/TestRunStatisticsFilterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunStatisticsFilterApiModel {
       /**
@@ -26499,7 +26551,7 @@ declare module 'testit-api-client/model/TestRunTestResultsPartialBulkSetModel' {
   /**
    * The TestRunTestResultsPartialBulkSetModel model module.
    * @module model/TestRunTestResultsPartialBulkSetModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunTestResultsPartialBulkSetModel {
       /**
@@ -26535,7 +26587,7 @@ declare module 'testit-api-client/model/TestRunTestResultsSelectModel' {
   /**
    * The TestRunTestResultsSelectModel model module.
    * @module model/TestRunTestResultsSelectModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunTestResultsSelectModel {
       /**
@@ -26568,7 +26620,7 @@ declare module 'testit-api-client/model/TestRunV2ApiResult' {
   /**
    * The TestRunV2ApiResult model module.
    * @module model/TestRunV2ApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestRunV2ApiResult {
       /**
@@ -26641,7 +26693,7 @@ declare module 'testit-api-client/model/TestStatusApiResult' {
   /**
    * The TestStatusApiResult model module.
    * @module model/TestStatusApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestStatusApiResult {
       /**
@@ -26667,11 +26719,11 @@ declare module 'testit-api-client/model/TestStatusApiResult' {
       /**
        * Constructs a new <code>TestStatusApiResult</code>.
        * @alias module:model/TestStatusApiResult
-       * @param id {String}
-       * @param name {String}
-       * @param type {module:model/TestStatusApiType} Collection of possible status types
-       * @param isSystem {Boolean}
-       * @param code {String}
+       * @param id {String} Identifier of the test status.
+       * @param name {String} Name of the test status.
+       * @param type {module:model/TestStatusApiType} Type of the test status.
+       * @param isSystem {Boolean} Indicates whether the test status is a system one.
+       * @param code {String} Code of the test status.
        */
       constructor(id: string, name: string, type: any, isSystem: boolean, code: string);
       id: any;
@@ -26691,7 +26743,7 @@ declare module 'testit-api-client/model/TestStatusApiResultCountReply' {
   /**
    * The TestStatusApiResultCountReply model module.
    * @module model/TestStatusApiResultCountReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestStatusApiResultCountReply {
       /**
@@ -26732,7 +26784,7 @@ declare module 'testit-api-client/model/TestStatusApiResultGroup' {
   /**
    * The TestStatusApiResultGroup model module.
    * @module model/TestStatusApiResultGroup
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestStatusApiResultGroup {
       /**
@@ -26777,7 +26829,7 @@ declare module 'testit-api-client/model/TestStatusApiResultGroupedReply' {
   /**
    * The TestStatusApiResultGroupedReply model module.
    * @module model/TestStatusApiResultGroupedReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestStatusApiResultGroupedReply {
       /**
@@ -26820,7 +26872,7 @@ declare module 'testit-api-client/model/TestStatusApiResultIReply' {
   /**
    * The TestStatusApiResultIReply model module.
    * @module model/TestStatusApiResultIReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestStatusApiResultIReply {
       /**
@@ -26873,7 +26925,7 @@ declare module 'testit-api-client/model/TestStatusApiResultReply' {
   /**
    * The TestStatusApiResultReply model module.
    * @module model/TestStatusApiResultReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestStatusApiResultReply {
       /**
@@ -26960,7 +27012,7 @@ declare module 'testit-api-client/model/TestStatusModel' {
   /**
    * The TestStatusModel model module.
    * @module model/TestStatusModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestStatusModel {
       /**
@@ -27010,7 +27062,7 @@ declare module 'testit-api-client/model/TestStatusShortApiResult' {
   /**
    * The TestStatusShortApiResult model module.
    * @module model/TestStatusShortApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestStatusShortApiResult {
       /**
@@ -27018,7 +27070,7 @@ declare module 'testit-api-client/model/TestStatusShortApiResult' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, id: any, code: any, name: any, type: any): void;
+      static initialize(obj: any, id: any, code: any, name: any, type: any, isSystem: any): void;
       /**
        * Constructs a <code>TestStatusShortApiResult</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -27040,12 +27092,14 @@ declare module 'testit-api-client/model/TestStatusShortApiResult' {
        * @param code {String} Code representing the test status.
        * @param name {String} Name of the test status.
        * @param type {module:model/TestStatusApiType} Type of the test status (e.g., Passed, Failed).
+       * @param isSystem {Boolean} Identifies test status as system.
        */
-      constructor(id: string, code: string, name: string, type: any);
+      constructor(id: string, code: string, name: string, type: any, isSystem: boolean);
       id: any;
       code: any;
       name: any;
       type: any;
+      isSystem: any;
   }
   namespace TestStatusShortApiResult {
       let RequiredProperties: string[];
@@ -27096,12 +27150,46 @@ declare module 'testit-api-client/model/TestStatusType' {
    */
 
 }
+declare module 'testit-api-client/model/TestStrategy' {
+  /**
+  * Enum class TestStrategy.
+  * @enum {}
+  * @readonly
+  */
+  export default class TestStrategy {
+      /**
+      * Returns a <code>TestStrategy</code> enum value from a Javascript object name.
+      * @param {Object} data The plain JavaScript object containing the name of the enum value.
+      * @return {module:model/TestStrategy} The enum <code>TestStrategy</code> value.
+      */
+      static constructFromObject(object: any): any;
+      /**
+       * value: "Manual"
+       * @const
+       */
+      Manual: string;
+      /**
+       * value: "Auto"
+       * @const
+       */
+      Auto: string;
+      /**
+       * value: "Hybrid"
+       * @const
+       */
+      Hybrid: string;
+  }
+  /**
+   * *
+   */
+
+}
 declare module 'testit-api-client/model/TestSuiteApiResult' {
   export default TestSuiteApiResult;
   /**
    * The TestSuiteApiResult model module.
    * @module model/TestSuiteApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestSuiteApiResult {
       /**
@@ -27156,7 +27244,7 @@ declare module 'testit-api-client/model/TestSuiteChangeViewModel' {
   /**
    * The TestSuiteChangeViewModel model module.
    * @module model/TestSuiteChangeViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestSuiteChangeViewModel {
       /**
@@ -27202,7 +27290,7 @@ declare module 'testit-api-client/model/TestSuiteChangeViewModelChangedFieldView
   /**
    * The TestSuiteChangeViewModelChangedFieldViewModel model module.
    * @module model/TestSuiteChangeViewModelChangedFieldViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestSuiteChangeViewModelChangedFieldViewModel {
       /**
@@ -27235,7 +27323,7 @@ declare module 'testit-api-client/model/TestSuiteHierarchyApiResult' {
   /**
    * The TestSuiteHierarchyApiResult model module.
    * @module model/TestSuiteHierarchyApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestSuiteHierarchyApiResult {
       /**
@@ -27291,7 +27379,7 @@ declare module 'testit-api-client/model/TestSuiteTestPlanApiModel' {
   /**
    * The TestSuiteTestPlanApiModel model module.
    * @module model/TestSuiteTestPlanApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestSuiteTestPlanApiModel {
       /**
@@ -27405,7 +27493,7 @@ declare module 'testit-api-client/model/TestSuiteV2GetModel' {
   /**
    * The TestSuiteV2GetModel model module.
    * @module model/TestSuiteV2GetModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestSuiteV2GetModel {
       /**
@@ -27455,7 +27543,7 @@ declare module 'testit-api-client/model/TestSuiteV2PostModel' {
   /**
    * The TestSuiteV2PostModel model module.
    * @module model/TestSuiteV2PostModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestSuiteV2PostModel {
       /**
@@ -27502,7 +27590,7 @@ declare module 'testit-api-client/model/TestSuiteV2PutModel' {
   /**
    * The TestSuiteV2PutModel model module.
    * @module model/TestSuiteV2PutModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestSuiteV2PutModel {
       /**
@@ -27549,7 +27637,7 @@ declare module 'testit-api-client/model/TestSuiteWithChildrenModel' {
   /**
    * The TestSuiteWithChildrenModel model module.
    * @module model/TestSuiteWithChildrenModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestSuiteWithChildrenModel {
       /**
@@ -27599,7 +27687,7 @@ declare module 'testit-api-client/model/TestSuiteWorkItemsSearchModel' {
   /**
    * The TestSuiteWorkItemsSearchModel model module.
    * @module model/TestSuiteWorkItemsSearchModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class TestSuiteWorkItemsSearchModel {
       /**
@@ -27634,6 +27722,7 @@ declare module 'testit-api-client/model/TestSuiteWorkItemsSearchModel' {
       attributes: any;
       isDeleted: any;
       sectionIds: any;
+      namespaceIds: any;
       createdByIds: any;
       modifiedByIds: any;
       states: any;
@@ -27651,6 +27740,9 @@ declare module 'testit-api-client/model/TestSuiteWorkItemsSearchModel' {
       workItemVersionIds: any;
       links: any;
       externalMetadata: any;
+      externalId: any;
+      parameterNames: any;
+      inquiryFilter: any;
   }
 
 }
@@ -27659,7 +27751,7 @@ declare module 'testit-api-client/model/UpdateEmptyTestRunApiModel' {
   /**
    * The UpdateEmptyTestRunApiModel model module.
    * @module model/UpdateEmptyTestRunApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateEmptyTestRunApiModel {
       /**
@@ -27707,7 +27799,7 @@ declare module 'testit-api-client/model/UpdateFailureCategoryApiModel' {
   /**
    * The UpdateFailureCategoryApiModel model module.
    * @module model/UpdateFailureCategoryApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateFailureCategoryApiModel {
       /**
@@ -27754,7 +27846,7 @@ declare module 'testit-api-client/model/UpdateFailureCategoryProjectApiModel' {
   /**
    * The UpdateFailureCategoryProjectApiModel model module.
    * @module model/UpdateFailureCategoryProjectApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateFailureCategoryProjectApiModel {
       /**
@@ -27800,7 +27892,7 @@ declare module 'testit-api-client/model/UpdateFailureClassRegexApiModel' {
   /**
    * The UpdateFailureClassRegexApiModel model module.
    * @module model/UpdateFailureClassRegexApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateFailureClassRegexApiModel {
       /**
@@ -27843,7 +27935,7 @@ declare module 'testit-api-client/model/UpdateLinkApiModel' {
   /**
    * The UpdateLinkApiModel model module.
    * @module model/UpdateLinkApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateLinkApiModel {
       /**
@@ -27891,7 +27983,7 @@ declare module 'testit-api-client/model/UpdateMultipleAttachmentsApiModel' {
   /**
    * The UpdateMultipleAttachmentsApiModel model module.
    * @module model/UpdateMultipleAttachmentsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateMultipleAttachmentsApiModel {
       /**
@@ -27933,7 +28025,7 @@ declare module 'testit-api-client/model/UpdateMultipleLinksApiModel' {
   /**
    * The UpdateMultipleLinksApiModel model module.
    * @module model/UpdateMultipleLinksApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateMultipleLinksApiModel {
       /**
@@ -27975,7 +28067,7 @@ declare module 'testit-api-client/model/UpdateMultipleTagsApiModel' {
   /**
    * The UpdateMultipleTagsApiModel model module.
    * @module model/UpdateMultipleTagsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateMultipleTagsApiModel {
       /**
@@ -28017,7 +28109,7 @@ declare module 'testit-api-client/model/UpdateMultipleTestRunsApiModel' {
   /**
    * The UpdateMultipleTestRunsApiModel model module.
    * @module model/UpdateMultipleTestRunsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateMultipleTestRunsApiModel {
       /**
@@ -28062,7 +28154,7 @@ declare module 'testit-api-client/model/UpdateParameterApiModel' {
   /**
    * The UpdateParameterApiModel model module.
    * @module model/UpdateParameterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateParameterApiModel {
       /**
@@ -28108,7 +28200,7 @@ declare module 'testit-api-client/model/UpdateProjectApiModel' {
   /**
    * The UpdateProjectApiModel model module.
    * @module model/UpdateProjectApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateProjectApiModel {
       /**
@@ -28116,7 +28208,7 @@ declare module 'testit-api-client/model/UpdateProjectApiModel' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, id: any, name: any): void;
+      static initialize(obj: any, id: any, name: any, testStrategy: any, testCaseCoverageMode: any): void;
       /**
        * Constructs a <code>UpdateProjectApiModel</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -28136,13 +28228,17 @@ declare module 'testit-api-client/model/UpdateProjectApiModel' {
        * @alias module:model/UpdateProjectApiModel
        * @param id {String} Unique ID of the project
        * @param name {String} Name of the project
+       * @param testStrategy {module:model/TestStrategy}
+       * @param testCaseCoverageMode {module:model/TestCaseCoverageMode}
        */
-      constructor(id: string, name: string);
+      constructor(id: string, name: string, testStrategy: any, testCaseCoverageMode: any);
       id: any;
       name: any;
       description: any;
       isFavorite: any;
       workflowId: any;
+      testStrategy: any;
+      testCaseCoverageMode: any;
   }
   namespace UpdateProjectApiModel {
       let RequiredProperties: string[];
@@ -28154,7 +28250,7 @@ declare module 'testit-api-client/model/UpdateStepApiModel' {
   /**
    * The UpdateStepApiModel model module.
    * @module model/UpdateStepApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateStepApiModel {
       /**
@@ -28200,7 +28296,7 @@ declare module 'testit-api-client/model/UpdateTagApiModel' {
   /**
    * The UpdateTagApiModel model module.
    * @module model/UpdateTagApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateTagApiModel {
       /**
@@ -28241,7 +28337,7 @@ declare module 'testit-api-client/model/UpdateTestPlanApiModel' {
   /**
    * The UpdateTestPlanApiModel model module.
    * @module model/UpdateTestPlanApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateTestPlanApiModel {
       /**
@@ -28284,6 +28380,8 @@ declare module 'testit-api-client/model/UpdateTestPlanApiModel' {
       hasAutomaticDurationTimer: any;
       attributes: any;
       tags: any;
+      url: any;
+      bindDefectsToExternalIssueEnabled: any;
   }
   namespace UpdateTestPlanApiModel {
       let RequiredProperties: string[];
@@ -28295,7 +28393,7 @@ declare module 'testit-api-client/model/UpdateTestStatusApiModel' {
   /**
    * The UpdateTestStatusApiModel model module.
    * @module model/UpdateTestStatusApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateTestStatusApiModel {
       /**
@@ -28337,7 +28435,7 @@ declare module 'testit-api-client/model/UpdateWorkflowApiModel' {
   /**
    * The UpdateWorkflowApiModel model module.
    * @module model/UpdateWorkflowApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateWorkflowApiModel {
       /**
@@ -28384,7 +28482,7 @@ declare module 'testit-api-client/model/UpdateWorkItemApiModel' {
   /**
    * The UpdateWorkItemApiModel model module.
    * @module model/UpdateWorkItemApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateWorkItemApiModel {
       /**
@@ -28432,9 +28530,13 @@ declare module 'testit-api-client/model/UpdateWorkItemApiModel' {
       postconditionSteps: any;
       iterations: any;
       autoTests: any;
+      relatedWorkItems: any;
       attachments: any;
       links: any;
       parameters: any;
+      layerName: any;
+      layerSource: any;
+      resetLayer: any;
   }
   namespace UpdateWorkItemApiModel {
       let RequiredProperties: string[];
@@ -28446,7 +28548,7 @@ declare module 'testit-api-client/model/UpdateWorkItemCommentApiModel' {
   /**
    * The UpdateWorkItemCommentApiModel model module.
    * @module model/UpdateWorkItemCommentApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UpdateWorkItemCommentApiModel {
       /**
@@ -28489,7 +28591,7 @@ declare module 'testit-api-client/model/UserCustomNameValidationResponse' {
   /**
    * The UserCustomNameValidationResponse model module.
    * @module model/UserCustomNameValidationResponse
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UserCustomNameValidationResponse {
       /**
@@ -28530,7 +28632,7 @@ declare module 'testit-api-client/model/UserNameApiResult' {
   /**
    * The UserNameApiResult model module.
    * @module model/UserNameApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class UserNameApiResult {
       /**
@@ -28556,7 +28658,7 @@ declare module 'testit-api-client/model/UserNameApiResult' {
       /**
        * Constructs a new <code>UserNameApiResult</code>.
        * @alias module:model/UserNameApiResult
-       * @param id {String}
+       * @param id {String} Identifier of the user.
        */
       constructor(id: string);
       id: any;
@@ -28572,7 +28674,7 @@ declare module 'testit-api-client/model/ValidationProblemDetails' {
   /**
    * The ValidationProblemDetails model module.
    * @module model/ValidationProblemDetails
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class ValidationProblemDetails {
       /**
@@ -28619,7 +28721,7 @@ declare module 'testit-api-client/model/WebhookBulkUpdateApiModel' {
   /**
    * The WebhookBulkUpdateApiModel model module.
    * @module model/WebhookBulkUpdateApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WebhookBulkUpdateApiModel {
       /**
@@ -28972,7 +29074,7 @@ declare module 'testit-api-client/model/WebhookLogApiResult' {
   /**
    * The WebhookLogApiResult model module.
    * @module model/WebhookLogApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WebhookLogApiResult {
       /**
@@ -29038,7 +29140,7 @@ declare module 'testit-api-client/model/WebHookModel' {
   /**
    * The WebHookModel model module.
    * @module model/WebHookModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WebHookModel {
       /**
@@ -29112,7 +29214,7 @@ declare module 'testit-api-client/model/WebHookPostModel' {
   /**
    * The WebHookPostModel model module.
    * @module model/WebHookPostModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WebHookPostModel {
       /**
@@ -29177,7 +29279,7 @@ declare module 'testit-api-client/model/WebhookResponse' {
   /**
    * The WebhookResponse model module.
    * @module model/WebhookResponse
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WebhookResponse {
       /**
@@ -29185,7 +29287,7 @@ declare module 'testit-api-client/model/WebhookResponse' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, statusCode: any, requestMeta: any, responseBody: any, responseMeta: any): void;
+      static initialize(obj: any, uri: any, statusCode: any, requestBody: any, requestMeta: any, responseBody: any, responseMeta: any): void;
       /**
        * Constructs a <code>WebhookResponse</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -29203,12 +29305,14 @@ declare module 'testit-api-client/model/WebhookResponse' {
       /**
        * Constructs a new <code>WebhookResponse</code>.
        * @alias module:model/WebhookResponse
+       * @param uri {String}
        * @param statusCode {Number}
+       * @param requestBody {String}
        * @param requestMeta {String}
        * @param responseBody {String}
        * @param responseMeta {String}
        */
-      constructor(statusCode: number, requestMeta: string, responseBody: string, responseMeta: string);
+      constructor(uri: string, statusCode: number, requestBody: string, requestMeta: string, responseBody: string, responseMeta: string);
       uri: any;
       statusCode: any;
       requestBody: any;
@@ -29226,7 +29330,7 @@ declare module 'testit-api-client/model/WebhooksDeleteApiModel' {
   /**
    * The WebhooksDeleteApiModel model module.
    * @module model/WebhooksDeleteApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WebhooksDeleteApiModel {
       /**
@@ -29269,7 +29373,7 @@ declare module 'testit-api-client/model/WebhooksDeleteFilterApiModel' {
   /**
    * The WebhooksDeleteFilterApiModel model module.
    * @module model/WebhooksDeleteFilterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WebhooksDeleteFilterApiModel {
       /**
@@ -29305,7 +29409,7 @@ declare module 'testit-api-client/model/WebhooksExtractionApiModel' {
   /**
    * The WebhooksExtractionApiModel model module.
    * @module model/WebhooksExtractionApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WebhooksExtractionApiModel {
       /**
@@ -29337,7 +29441,7 @@ declare module 'testit-api-client/model/WebhooksFilterApiModel' {
   /**
    * The WebhooksFilterApiModel model module.
    * @module model/WebhooksFilterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WebhooksFilterApiModel {
       /**
@@ -29372,7 +29476,7 @@ declare module 'testit-api-client/model/WebhooksUpdateApiModel' {
   /**
    * The WebhooksUpdateApiModel model module.
    * @module model/WebhooksUpdateApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WebhooksUpdateApiModel {
       /**
@@ -29417,7 +29521,7 @@ declare module 'testit-api-client/model/WebhooksUpdateApiResult' {
   /**
    * The WebhooksUpdateApiResult model module.
    * @module model/WebhooksUpdateApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WebhooksUpdateApiResult {
       /**
@@ -29458,7 +29562,7 @@ declare module 'testit-api-client/model/WebHookTestModel' {
   /**
    * The WebHookTestModel model module.
    * @module model/WebHookTestModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WebHookTestModel {
       /**
@@ -29535,7 +29639,7 @@ declare module 'testit-api-client/model/WorkflowApiResult' {
   /**
    * The WorkflowApiResult model module.
    * @module model/WorkflowApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowApiResult {
       /**
@@ -29594,7 +29698,7 @@ declare module 'testit-api-client/model/WorkflowExistsByNameApiResult' {
   /**
    * The WorkflowExistsByNameApiResult model module.
    * @module model/WorkflowExistsByNameApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowExistsByNameApiResult {
       /**
@@ -29635,7 +29739,7 @@ declare module 'testit-api-client/model/WorkflowProjectApiResult' {
   /**
    * The WorkflowProjectApiResult model module.
    * @module model/WorkflowProjectApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowProjectApiResult {
       /**
@@ -29676,7 +29780,7 @@ declare module 'testit-api-client/model/WorkflowProjectApiResultApiCollectionPre
   /**
    * The WorkflowProjectApiResultApiCollectionPreview model module.
    * @module model/WorkflowProjectApiResultApiCollectionPreview
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowProjectApiResultApiCollectionPreview {
       /**
@@ -29719,7 +29823,7 @@ declare module 'testit-api-client/model/WorkflowProjectApiResultCountReply' {
   /**
    * The WorkflowProjectApiResultCountReply model module.
    * @module model/WorkflowProjectApiResultCountReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowProjectApiResultCountReply {
       /**
@@ -29760,7 +29864,7 @@ declare module 'testit-api-client/model/WorkflowProjectApiResultGroup' {
   /**
    * The WorkflowProjectApiResultGroup model module.
    * @module model/WorkflowProjectApiResultGroup
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowProjectApiResultGroup {
       /**
@@ -29805,7 +29909,7 @@ declare module 'testit-api-client/model/WorkflowProjectApiResultGroupedReply' {
   /**
    * The WorkflowProjectApiResultGroupedReply model module.
    * @module model/WorkflowProjectApiResultGroupedReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowProjectApiResultGroupedReply {
       /**
@@ -29848,7 +29952,7 @@ declare module 'testit-api-client/model/WorkflowProjectApiResultIReply' {
   /**
    * The WorkflowProjectApiResultIReply model module.
    * @module model/WorkflowProjectApiResultIReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowProjectApiResultIReply {
       /**
@@ -29901,7 +30005,7 @@ declare module 'testit-api-client/model/WorkflowProjectApiResultReply' {
   /**
    * The WorkflowProjectApiResultReply model module.
    * @module model/WorkflowProjectApiResultReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowProjectApiResultReply {
       /**
@@ -29944,7 +30048,7 @@ declare module 'testit-api-client/model/WorkflowShortApiResult' {
   /**
    * The WorkflowShortApiResult model module.
    * @module model/WorkflowShortApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowShortApiResult {
       /**
@@ -30001,7 +30105,7 @@ declare module 'testit-api-client/model/WorkflowShortApiResultCountReply' {
   /**
    * The WorkflowShortApiResultCountReply model module.
    * @module model/WorkflowShortApiResultCountReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowShortApiResultCountReply {
       /**
@@ -30042,7 +30146,7 @@ declare module 'testit-api-client/model/WorkflowShortApiResultGroup' {
   /**
    * The WorkflowShortApiResultGroup model module.
    * @module model/WorkflowShortApiResultGroup
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowShortApiResultGroup {
       /**
@@ -30087,7 +30191,7 @@ declare module 'testit-api-client/model/WorkflowShortApiResultGroupedReply' {
   /**
    * The WorkflowShortApiResultGroupedReply model module.
    * @module model/WorkflowShortApiResultGroupedReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowShortApiResultGroupedReply {
       /**
@@ -30130,7 +30234,7 @@ declare module 'testit-api-client/model/WorkflowShortApiResultIReply' {
   /**
    * The WorkflowShortApiResultIReply model module.
    * @module model/WorkflowShortApiResultIReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowShortApiResultIReply {
       /**
@@ -30183,7 +30287,7 @@ declare module 'testit-api-client/model/WorkflowShortApiResultReply' {
   /**
    * The WorkflowShortApiResultReply model module.
    * @module model/WorkflowShortApiResultReply
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowShortApiResultReply {
       /**
@@ -30226,7 +30330,7 @@ declare module 'testit-api-client/model/WorkflowStatusApiModel' {
   /**
    * The WorkflowStatusApiModel model module.
    * @module model/WorkflowStatusApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowStatusApiModel {
       /**
@@ -30269,7 +30373,7 @@ declare module 'testit-api-client/model/WorkflowStatusApiResult' {
   /**
    * The WorkflowStatusApiResult model module.
    * @module model/WorkflowStatusApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkflowStatusApiResult {
       /**
@@ -30322,7 +30426,7 @@ declare module 'testit-api-client/model/WorkItemApiResult' {
   /**
    * The WorkItemApiResult model module.
    * @module model/WorkItemApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemApiResult {
       /**
@@ -30330,7 +30434,7 @@ declare module 'testit-api-client/model/WorkItemApiResult' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, id: any, globalId: any, versionId: any, versionNumber: any, projectId: any, sectionId: any, name: any, sourceType: any, entityTypeName: any, duration: any, medianDuration: any, state: any, priority: any, isAutomated: any, attributes: any, tags: any, sectionPreconditionSteps: any, sectionPostconditionSteps: any, preconditionSteps: any, steps: any, postconditionSteps: any, iterations: any, autoTests: any, attachments: any, links: any, externalIssues: any, parameters: any, createdDate: any, createdById: any, isDeleted: any): void;
+      static initialize(obj: any, id: any, globalId: any, versionId: any, versionNumber: any, projectId: any, sectionId: any, name: any, sourceType: any, entityTypeName: any, duration: any, medianDuration: any, state: any, priority: any, isAutomated: any, attributes: any, tags: any, sectionPreconditionSteps: any, sectionPostconditionSteps: any, preconditionSteps: any, steps: any, postconditionSteps: any, iterations: any, autoTests: any, relatedWorkItems: any, attachments: any, links: any, externalIssues: any, parameters: any, createdDate: any, createdById: any, isDeleted: any): void;
       /**
        * Constructs a <code>WorkItemApiResult</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -30371,6 +30475,7 @@ declare module 'testit-api-client/model/WorkItemApiResult' {
        * @param postconditionSteps {Array.<module:model/StepModel>} Set of postcondition steps that are executed after completing the main steps
        * @param iterations {Array.<module:model/IterationModel>} Associated iterations linked to the work item
        * @param autoTests {Array.<module:model/AutoTestModel>} Automated tests associated with the work item
+       * @param relatedWorkItems {Array.<module:model/RelatedTestCaseApiModel>} Set of related test cases linked to the work item. If the current work item is manual test case, the field contains related auto test cases. If the current work item is auto test case, the field contains related manual test cases.
        * @param attachments {Array.<module:model/AttachmentModel>} Files attached to the work item
        * @param links {Array.<module:model/LinkModel>} Set of links related to the work item
        * @param externalIssues {Array.<module:model/ExternalIssueApiResult>} Set of external issues related to the work item
@@ -30379,7 +30484,7 @@ declare module 'testit-api-client/model/WorkItemApiResult' {
        * @param createdById {String} Unique identifier of the work item creator
        * @param isDeleted {Boolean} Indicates whether the work item is marked as deleted
        */
-      constructor(id: string, globalId: number, versionId: string, versionNumber: number, projectId: string, sectionId: string, name: string, sourceType: any, entityTypeName: any, duration: number, medianDuration: number, state: any, priority: any, isAutomated: boolean, attributes: any, tags: Array<any>, sectionPreconditionSteps: Array<any>, sectionPostconditionSteps: Array<any>, preconditionSteps: Array<any>, steps: Array<any>, postconditionSteps: Array<any>, iterations: Array<any>, autoTests: Array<any>, attachments: Array<any>, links: Array<any>, externalIssues: Array<any>, parameters: Array<any>, createdDate: Date, createdById: string, isDeleted: boolean);
+      constructor(id: string, globalId: number, versionId: string, versionNumber: number, projectId: string, sectionId: string, name: string, sourceType: any, entityTypeName: any, duration: number, medianDuration: number, state: any, priority: any, isAutomated: boolean, attributes: any, tags: Array<any>, sectionPreconditionSteps: Array<any>, sectionPostconditionSteps: Array<any>, preconditionSteps: Array<any>, steps: Array<any>, postconditionSteps: Array<any>, iterations: Array<any>, autoTests: Array<any>, relatedWorkItems: Array<any>, attachments: Array<any>, links: Array<any>, externalIssues: Array<any>, parameters: Array<any>, createdDate: Date, createdById: string, isDeleted: boolean);
       id: any;
       globalId: any;
       versionId: any;
@@ -30395,6 +30500,8 @@ declare module 'testit-api-client/model/WorkItemApiResult' {
       state: any;
       priority: any;
       isAutomated: any;
+      mustBeApproved: any;
+      externalId: any;
       attributes: any;
       tags: any;
       sectionPreconditionSteps: any;
@@ -30404,6 +30511,8 @@ declare module 'testit-api-client/model/WorkItemApiResult' {
       postconditionSteps: any;
       iterations: any;
       autoTests: any;
+      relatedWorkItems: any;
+      layer: any;
       attachments: any;
       links: any;
       externalIssues: any;
@@ -30413,6 +30522,7 @@ declare module 'testit-api-client/model/WorkItemApiResult' {
       modifiedDate: any;
       modifiedById: any;
       isDeleted: any;
+      namespace: any;
   }
   namespace WorkItemApiResult {
       let RequiredProperties: string[];
@@ -30424,7 +30534,7 @@ declare module 'testit-api-client/model/WorkItemChangedAttributeViewModel' {
   /**
    * The WorkItemChangedAttributeViewModel model module.
    * @module model/WorkItemChangedAttributeViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemChangedAttributeViewModel {
       /**
@@ -30473,7 +30583,7 @@ declare module 'testit-api-client/model/WorkItemChangedFieldsViewModel' {
   /**
    * The WorkItemChangedFieldsViewModel model module.
    * @module model/WorkItemChangedFieldsViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemChangedFieldsViewModel {
       /**
@@ -30541,6 +30651,7 @@ declare module 'testit-api-client/model/WorkItemChangedFieldsViewModel' {
       versionNumber: any;
       entityTypeName: any;
       parentId: any;
+      relatedWorkItems: any;
   }
   namespace WorkItemChangedFieldsViewModel {
       let RequiredProperties: string[];
@@ -30552,7 +30663,7 @@ declare module 'testit-api-client/model/WorkItemChangeModel' {
   /**
    * The WorkItemChangeModel model module.
    * @module model/WorkItemChangeModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemChangeModel {
       /**
@@ -30607,7 +30718,7 @@ declare module 'testit-api-client/model/WorkItemCommentApiResult' {
   /**
    * The WorkItemCommentApiResult model module.
    * @module model/WorkItemCommentApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemCommentApiResult {
       /**
@@ -30681,6 +30792,11 @@ declare module 'testit-api-client/model/WorkItemEntityTypeApiModel' {
        * @const
        */
       SharedSteps: string;
+      /**
+       * value: "AutoTestCases"
+       * @const
+       */
+      AutoTestCases: string;
   }
   /**
    * *
@@ -30692,7 +30808,7 @@ declare module 'testit-api-client/model/WorkItemExternalMetadataFieldFilterApiMo
   /**
    * The WorkItemExternalMetadataFieldFilterApiModel model module.
    * @module model/WorkItemExternalMetadataFieldFilterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemExternalMetadataFieldFilterApiModel {
       /**
@@ -30735,7 +30851,7 @@ declare module 'testit-api-client/model/WorkItemExternalMetadataFieldFilterModel
   /**
    * The WorkItemExternalMetadataFieldFilterModel model module.
    * @module model/WorkItemExternalMetadataFieldFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemExternalMetadataFieldFilterModel {
       /**
@@ -30778,7 +30894,7 @@ declare module 'testit-api-client/model/WorkItemExternalMetadataFilterApiModel' 
   /**
    * The WorkItemExternalMetadataFilterApiModel model module.
    * @module model/WorkItemExternalMetadataFilterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemExternalMetadataFilterApiModel {
       /**
@@ -30814,7 +30930,7 @@ declare module 'testit-api-client/model/WorkItemExternalMetadataFilterModel' {
   /**
    * The WorkItemExternalMetadataFilterModel model module.
    * @module model/WorkItemExternalMetadataFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemExternalMetadataFilterModel {
       /**
@@ -30850,7 +30966,7 @@ declare module 'testit-api-client/model/WorkItemExtractionApiModel' {
   /**
    * The WorkItemExtractionApiModel model module.
    * @module model/WorkItemExtractionApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemExtractionApiModel {
       /**
@@ -30884,7 +31000,7 @@ declare module 'testit-api-client/model/WorkItemExtractionModel' {
   /**
    * The WorkItemExtractionModel model module.
    * @module model/WorkItemExtractionModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemExtractionModel {
       /**
@@ -30918,7 +31034,7 @@ declare module 'testit-api-client/model/WorkItemFilterApiModel' {
   /**
    * The WorkItemFilterApiModel model module.
    * @module model/WorkItemFilterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemFilterApiModel {
       /**
@@ -30951,6 +31067,7 @@ declare module 'testit-api-client/model/WorkItemFilterApiModel' {
       attributes: any;
       isDeleted: any;
       sectionIds: any;
+      namespaceIds: any;
       createdByIds: any;
       modifiedByIds: any;
       states: any;
@@ -30969,6 +31086,10 @@ declare module 'testit-api-client/model/WorkItemFilterApiModel' {
       links: any;
       externalMetadata: any;
       layers: any;
+      layerSources: any;
+      externalId: any;
+      parameterNames: any;
+      inquiryFilter: any;
   }
 
 }
@@ -30977,7 +31098,7 @@ declare module 'testit-api-client/model/WorkItemFilterModel' {
   /**
    * The WorkItemFilterModel model module.
    * @module model/WorkItemFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemFilterModel {
       /**
@@ -31010,6 +31131,7 @@ declare module 'testit-api-client/model/WorkItemFilterModel' {
       attributes: any;
       isDeleted: any;
       sectionIds: any;
+      namespaceIds: any;
       createdByIds: any;
       modifiedByIds: any;
       states: any;
@@ -31027,6 +31149,9 @@ declare module 'testit-api-client/model/WorkItemFilterModel' {
       workItemVersionIds: any;
       links: any;
       externalMetadata: any;
+      externalId: any;
+      parameterNames: any;
+      inquiryFilter: any;
   }
 
 }
@@ -31035,7 +31160,7 @@ declare module 'testit-api-client/model/WorkItemGroupGetModel' {
   /**
    * The WorkItemGroupGetModel model module.
    * @module model/WorkItemGroupGetModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemGroupGetModel {
       /**
@@ -31078,7 +31203,7 @@ declare module 'testit-api-client/model/WorkItemGroupModel' {
   /**
    * The WorkItemGroupModel model module.
    * @module model/WorkItemGroupModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemGroupModel {
       /**
@@ -31086,7 +31211,7 @@ declare module 'testit-api-client/model/WorkItemGroupModel' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, size: any, workItems: any): void;
+      static initialize(obj: any, key: any, size: any, workItems: any): void;
       /**
        * Constructs a <code>WorkItemGroupModel</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -31104,10 +31229,11 @@ declare module 'testit-api-client/model/WorkItemGroupModel' {
       /**
        * Constructs a new <code>WorkItemGroupModel</code>.
        * @alias module:model/WorkItemGroupModel
+       * @param key {Object}
        * @param size {Number}
        * @param workItems {Array.<module:model/WorkItemShortModel>}
        */
-      constructor(size: number, workItems: Array<any>);
+      constructor(key: any, size: number, workItems: Array<any>);
       key: any;
       size: any;
       workItems: any;
@@ -31176,7 +31302,7 @@ declare module 'testit-api-client/model/WorkItemIdApiModel' {
   /**
    * The WorkItemIdApiModel model module.
    * @module model/WorkItemIdApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemIdApiModel {
       /**
@@ -31217,7 +31343,7 @@ declare module 'testit-api-client/model/WorkItemIndexApiResult' {
   /**
    * The WorkItemIndexApiResult model module.
    * @module model/WorkItemIndexApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemIndexApiResult {
       /**
@@ -31260,7 +31386,7 @@ declare module 'testit-api-client/model/WorkItemLayerApiResult' {
   /**
    * The WorkItemLayerApiResult model module.
    * @module model/WorkItemLayerApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemLayerApiResult {
       /**
@@ -31304,7 +31430,7 @@ declare module 'testit-api-client/model/WorkItemLikeModel' {
   /**
    * The WorkItemLikeModel model module.
    * @module model/WorkItemLikeModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemLikeModel {
       /**
@@ -31355,7 +31481,7 @@ declare module 'testit-api-client/model/WorkItemLinkChangeViewModel' {
   /**
    * The WorkItemLinkChangeViewModel model module.
    * @module model/WorkItemLinkChangeViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemLinkChangeViewModel {
       /**
@@ -31406,7 +31532,7 @@ declare module 'testit-api-client/model/WorkItemLinkChangeViewModelArrayChangedF
   /**
    * The WorkItemLinkChangeViewModelArrayChangedFieldViewModel model module.
    * @module model/WorkItemLinkChangeViewModelArrayChangedFieldViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemLinkChangeViewModelArrayChangedFieldViewModel {
       /**
@@ -31439,7 +31565,7 @@ declare module 'testit-api-client/model/WorkItemLinkExtractionApiModel' {
   /**
    * The WorkItemLinkExtractionApiModel model module.
    * @module model/WorkItemLinkExtractionApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemLinkExtractionApiModel {
       /**
@@ -31473,7 +31599,7 @@ declare module 'testit-api-client/model/WorkItemLinkFilterApiModel' {
   /**
    * The WorkItemLinkFilterApiModel model module.
    * @module model/WorkItemLinkFilterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemLinkFilterApiModel {
       /**
@@ -31508,7 +31634,7 @@ declare module 'testit-api-client/model/WorkItemLinkFilterModel' {
   /**
    * The WorkItemLinkFilterModel model module.
    * @module model/WorkItemLinkFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemLinkFilterModel {
       /**
@@ -31543,7 +31669,7 @@ declare module 'testit-api-client/model/WorkItemLinkUrlApiModel' {
   /**
    * The WorkItemLinkUrlApiModel model module.
    * @module model/WorkItemLinkUrlApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemLinkUrlApiModel {
       /**
@@ -31586,7 +31712,7 @@ declare module 'testit-api-client/model/WorkItemLinkUrlApiResult' {
   /**
    * The WorkItemLinkUrlApiResult model module.
    * @module model/WorkItemLinkUrlApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemLinkUrlApiResult {
       /**
@@ -31627,7 +31753,7 @@ declare module 'testit-api-client/model/WorkItemLinkUrlFilterApiModel' {
   /**
    * The WorkItemLinkUrlFilterApiModel model module.
    * @module model/WorkItemLinkUrlFilterApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemLinkUrlFilterApiModel {
       /**
@@ -31660,7 +31786,7 @@ declare module 'testit-api-client/model/WorkItemLocalFilterModel' {
   /**
    * The WorkItemLocalFilterModel model module.
    * @module model/WorkItemLocalFilterModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemLocalFilterModel {
       /**
@@ -31689,6 +31815,7 @@ declare module 'testit-api-client/model/WorkItemLocalFilterModel' {
       attributes: any;
       isDeleted: any;
       sectionIds: any;
+      namespaceIds: any;
       createdByIds: any;
       modifiedByIds: any;
       states: any;
@@ -31706,6 +31833,9 @@ declare module 'testit-api-client/model/WorkItemLocalFilterModel' {
       workItemVersionIds: any;
       links: any;
       externalMetadata: any;
+      externalId: any;
+      parameterNames: any;
+      inquiryFilter: any;
   }
 
 }
@@ -31714,7 +31844,7 @@ declare module 'testit-api-client/model/WorkItemLocalSelectModel' {
   /**
    * The WorkItemLocalSelectModel model module.
    * @module model/WorkItemLocalSelectModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemLocalSelectModel {
       /**
@@ -31747,7 +31877,7 @@ declare module 'testit-api-client/model/WorkItemModel' {
   /**
    * The WorkItemModel model module.
    * @module model/WorkItemModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemModel {
       /**
@@ -31807,6 +31937,7 @@ declare module 'testit-api-client/model/WorkItemModel' {
       entityTypeName: any;
       isAutomated: any;
       autoTests: any;
+      relatedWorkItems: any;
       attachments: any;
       sectionPreconditionSteps: any;
       sectionPostconditionSteps: any;
@@ -31819,6 +31950,9 @@ declare module 'testit-api-client/model/WorkItemModel' {
       createdById: any;
       modifiedById: any;
       globalId: any;
+      externalId: any;
+      namespace: any;
+      mustBeApproved: any;
       id: any;
       sectionId: any;
       description: any;
@@ -31844,7 +31978,7 @@ declare module 'testit-api-client/model/WorkItemMovePostModel' {
   /**
    * The WorkItemMovePostModel model module.
    * @module model/WorkItemMovePostModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemMovePostModel {
       /**
@@ -31889,7 +32023,7 @@ declare module 'testit-api-client/model/WorkItemParameterKeyApiModel' {
   /**
    * The WorkItemParameterKeyApiModel model module.
    * @module model/WorkItemParameterKeyApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemParameterKeyApiModel {
       /**
@@ -31930,7 +32064,7 @@ declare module 'testit-api-client/model/WorkItemParameterKeyApiResult' {
   /**
    * The WorkItemParameterKeyApiResult model module.
    * @module model/WorkItemParameterKeyApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemParameterKeyApiResult {
       /**
@@ -31938,7 +32072,7 @@ declare module 'testit-api-client/model/WorkItemParameterKeyApiResult' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, id: any): void;
+      static initialize(obj: any, id: any, isDeleted: any): void;
       /**
        * Constructs a <code>WorkItemParameterKeyApiResult</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -31957,9 +32091,11 @@ declare module 'testit-api-client/model/WorkItemParameterKeyApiResult' {
        * Constructs a new <code>WorkItemParameterKeyApiResult</code>.
        * @alias module:model/WorkItemParameterKeyApiResult
        * @param id {String}
+       * @param isDeleted {Boolean} Indicates that the parameter is deleted
        */
-      constructor(id: string);
+      constructor(id: string, isDeleted: boolean);
       id: any;
+      isDeleted: any;
   }
   namespace WorkItemParameterKeyApiResult {
       let RequiredProperties: string[];
@@ -31971,7 +32107,7 @@ declare module 'testit-api-client/model/WorkItemParameterKeyModel' {
   /**
    * The WorkItemParameterKeyModel model module.
    * @module model/WorkItemParameterKeyModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemParameterKeyModel {
       /**
@@ -31979,7 +32115,7 @@ declare module 'testit-api-client/model/WorkItemParameterKeyModel' {
        * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
        * Only for internal use.
        */
-      static initialize(obj: any, id: any): void;
+      static initialize(obj: any, id: any, isDeleted: any): void;
       /**
        * Constructs a <code>WorkItemParameterKeyModel</code> from a plain JavaScript object, optionally creating a new instance.
        * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
@@ -31998,101 +32134,13 @@ declare module 'testit-api-client/model/WorkItemParameterKeyModel' {
        * Constructs a new <code>WorkItemParameterKeyModel</code>.
        * @alias module:model/WorkItemParameterKeyModel
        * @param id {String}
+       * @param isDeleted {Boolean} Indicates that the parameter is deleted
        */
-      constructor(id: string);
+      constructor(id: string, isDeleted: boolean);
       id: any;
+      isDeleted: any;
   }
   namespace WorkItemParameterKeyModel {
-      let RequiredProperties: string[];
-  }
-
-}
-declare module 'testit-api-client/model/WorkItemPreviewApiModel' {
-  export default WorkItemPreviewApiModel;
-  /**
-   * The WorkItemPreviewApiModel model module.
-   * @module model/WorkItemPreviewApiModel
-   * @version 7.2.7
-   */
-  class WorkItemPreviewApiModel {
-      /**
-       * Initializes the fields of this object.
-       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
-       * Only for internal use.
-       */
-      static initialize(obj: any, name: any, description: any, steps: any): void;
-      /**
-       * Constructs a <code>WorkItemPreviewApiModel</code> from a plain JavaScript object, optionally creating a new instance.
-       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @param {module:model/WorkItemPreviewApiModel} obj Optional instance to populate.
-       * @return {module:model/WorkItemPreviewApiModel} The populated <code>WorkItemPreviewApiModel</code> instance.
-       */
-      static constructFromObject(data: any, obj: any): any;
-      /**
-       * Validates the JSON data with respect to <code>WorkItemPreviewApiModel</code>.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>WorkItemPreviewApiModel</code>.
-       */
-      static validateJSON(data: any): boolean;
-      /**
-       * Constructs a new <code>WorkItemPreviewApiModel</code>.
-       * @alias module:model/WorkItemPreviewApiModel
-       * @param name {String}
-       * @param description {String}
-       * @param steps {Array.<module:model/WorkItemPreviewStepApiModel>}
-       */
-      constructor(name: string, description: string, steps: Array<any>);
-      name: any;
-      description: any;
-      steps: any;
-  }
-  namespace WorkItemPreviewApiModel {
-      let RequiredProperties: string[];
-  }
-
-}
-declare module 'testit-api-client/model/WorkItemPreviewStepApiModel' {
-  export default WorkItemPreviewStepApiModel;
-  /**
-   * The WorkItemPreviewStepApiModel model module.
-   * @module model/WorkItemPreviewStepApiModel
-   * @version 7.2.7
-   */
-  class WorkItemPreviewStepApiModel {
-      /**
-       * Initializes the fields of this object.
-       * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
-       * Only for internal use.
-       */
-      static initialize(obj: any, number: any, action: any, expected: any): void;
-      /**
-       * Constructs a <code>WorkItemPreviewStepApiModel</code> from a plain JavaScript object, optionally creating a new instance.
-       * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @param {module:model/WorkItemPreviewStepApiModel} obj Optional instance to populate.
-       * @return {module:model/WorkItemPreviewStepApiModel} The populated <code>WorkItemPreviewStepApiModel</code> instance.
-       */
-      static constructFromObject(data: any, obj: any): any;
-      /**
-       * Validates the JSON data with respect to <code>WorkItemPreviewStepApiModel</code>.
-       * @param {Object} data The plain JavaScript object bearing properties of interest.
-       * @return {boolean} to indicate whether the JSON data is valid with respect to <code>WorkItemPreviewStepApiModel</code>.
-       */
-      static validateJSON(data: any): boolean;
-      /**
-       * Constructs a new <code>WorkItemPreviewStepApiModel</code>.
-       * @alias module:model/WorkItemPreviewStepApiModel
-       * @param number {Number}
-       * @param action {String}
-       * @param expected {String}
-       */
-      constructor(number: number, action: string, expected: string);
-      number: any;
-      action: any;
-      expected: any;
-  }
-  namespace WorkItemPreviewStepApiModel {
       let RequiredProperties: string[];
   }
 
@@ -32234,7 +32282,7 @@ declare module 'testit-api-client/model/WorkItemSearchQueryModel' {
   /**
    * The WorkItemSearchQueryModel model module.
    * @module model/WorkItemSearchQueryModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemSearchQueryModel {
       /**
@@ -32264,6 +32312,7 @@ declare module 'testit-api-client/model/WorkItemSearchQueryModel' {
       attributes: any;
       isDeleted: any;
       sectionIds: any;
+      namespaceIds: any;
       createdByIds: any;
       modifiedByIds: any;
       states: any;
@@ -32281,6 +32330,9 @@ declare module 'testit-api-client/model/WorkItemSearchQueryModel' {
       workItemVersionIds: any;
       links: any;
       externalMetadata: any;
+      externalId: any;
+      parameterNames: any;
+      inquiryFilter: any;
   }
 
 }
@@ -32289,7 +32341,7 @@ declare module 'testit-api-client/model/WorkItemSelectApiModel' {
   /**
    * The WorkItemSelectApiModel model module.
    * @module model/WorkItemSelectApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemSelectApiModel {
       /**
@@ -32331,7 +32383,7 @@ declare module 'testit-api-client/model/WorkItemSelectModel' {
   /**
    * The WorkItemSelectModel model module.
    * @module model/WorkItemSelectModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemSelectModel {
       /**
@@ -32374,7 +32426,7 @@ declare module 'testit-api-client/model/WorkItemShortApiResult' {
   /**
    * The WorkItemShortApiResult model module.
    * @module model/WorkItemShortApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemShortApiResult {
       /**
@@ -32416,7 +32468,7 @@ declare module 'testit-api-client/model/WorkItemShortApiResult' {
        * @param priority {module:model/WorkItemPriorityModel} Work Item priority level
        * @param sourceType {module:model/WorkItemSourceTypeModel} Work Item priority level
        * @param isDeleted {Boolean} Flag determining whether Work Item is deleted
-       * @param iterations {Array.<module:model/IterationApiResult>} Set of iterations related to Work Item
+       * @param iterations {Array.<module:model/IterationApiResult>} Set of iterations related to Work Item. Incomplete in search responses (ids only / may be empty). Use GET work item by id for full iterations.
        * @param links {Array.<module:model/LinkShortApiResult>} Set of links related to Work Item
        */
       constructor(id: string, versionId: string, versionNumber: number, name: string, entityTypeName: string, projectId: string, sectionId: string, sectionName: string, isAutomated: boolean, globalId: number, duration: number, createdById: string, state: any, priority: any, sourceType: any, isDeleted: boolean, iterations: Array<any>, links: Array<any>);
@@ -32456,7 +32508,7 @@ declare module 'testit-api-client/model/WorkItemShortModel' {
   /**
    * The WorkItemShortModel model module.
    * @module model/WorkItemShortModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemShortModel {
       /**
@@ -32697,7 +32749,7 @@ declare module 'testit-api-client/model/WorkItemStepChangeViewModel' {
   /**
    * The WorkItemStepChangeViewModel model module.
    * @module model/WorkItemStepChangeViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemStepChangeViewModel {
       /**
@@ -32749,7 +32801,7 @@ declare module 'testit-api-client/model/WorkItemStepChangeViewModelArrayChangedF
   /**
    * The WorkItemStepChangeViewModelArrayChangedFieldWithDiffsViewModel model module.
    * @module model/WorkItemStepChangeViewModelArrayChangedFieldWithDiffsViewModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemStepChangeViewModelArrayChangedFieldWithDiffsViewModel {
       /**
@@ -32806,6 +32858,11 @@ declare module 'testit-api-client/model/WorkItemTypeModel' {
        * @const
        */
       SharedSteps: string;
+      /**
+       * value: "AutoTestCases"
+       * @const
+       */
+      AutoTestCases: string;
   }
   /**
    * *
@@ -32817,7 +32874,7 @@ declare module 'testit-api-client/model/WorkItemUpdatingFieldsApiModel' {
   /**
    * The WorkItemUpdatingFieldsApiModel model module.
    * @module model/WorkItemUpdatingFieldsApiModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemUpdatingFieldsApiModel {
       /**
@@ -32855,7 +32912,7 @@ declare module 'testit-api-client/model/WorkItemUpdatingFieldsApiResult' {
   /**
    * The WorkItemUpdatingFieldsApiResult model module.
    * @module model/WorkItemUpdatingFieldsApiResult
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemUpdatingFieldsApiResult {
       /**
@@ -32908,7 +32965,7 @@ declare module 'testit-api-client/model/WorkItemVersionModel' {
   /**
    * The WorkItemVersionModel model module.
    * @module model/WorkItemVersionModel
-   * @version 7.2.7
+   * @version 7.2.8
    */
   class WorkItemVersionModel {
       /**

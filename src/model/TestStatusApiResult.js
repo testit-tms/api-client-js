@@ -17,17 +17,17 @@ import TestStatusApiType from './TestStatusApiType';
 /**
  * The TestStatusApiResult model module.
  * @module model/TestStatusApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestStatusApiResult {
     /**
      * Constructs a new <code>TestStatusApiResult</code>.
      * @alias module:model/TestStatusApiResult
-     * @param id {String} 
-     * @param name {String} 
-     * @param type {module:model/TestStatusApiType} Collection of possible status types
-     * @param isSystem {Boolean} 
-     * @param code {String} 
+     * @param id {String} Identifier of the test status.
+     * @param name {String} Name of the test status.
+     * @param type {module:model/TestStatusApiType} Type of the test status.
+     * @param isSystem {Boolean} Indicates whether the test status is a system one.
+     * @param code {String} Code of the test status.
      */
     constructor(id, name, type, isSystem, code) { 
         
@@ -118,32 +118,37 @@ class TestStatusApiResult {
 TestStatusApiResult.RequiredProperties = ["id", "name", "type", "isSystem", "code"];
 
 /**
+ * Identifier of the test status.
  * @member {String} id
  */
 TestStatusApiResult.prototype['id'] = undefined;
 
 /**
+ * Name of the test status.
  * @member {String} name
  */
 TestStatusApiResult.prototype['name'] = undefined;
 
 /**
- * Collection of possible status types
+ * Type of the test status.
  * @member {module:model/TestStatusApiType} type
  */
 TestStatusApiResult.prototype['type'] = undefined;
 
 /**
+ * Indicates whether the test status is a system one.
  * @member {Boolean} isSystem
  */
 TestStatusApiResult.prototype['isSystem'] = undefined;
 
 /**
+ * Code of the test status.
  * @member {String} code
  */
 TestStatusApiResult.prototype['code'] = undefined;
 
 /**
+ * Description of the test status.
  * @member {String} description
  */
 TestStatusApiResult.prototype['description'] = undefined;

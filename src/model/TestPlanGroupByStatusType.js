@@ -17,7 +17,7 @@ import TestStatusType from './TestStatusType';
 /**
  * The TestPlanGroupByStatusType model module.
  * @module model/TestPlanGroupByStatusType
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPlanGroupByStatusType {
     /**

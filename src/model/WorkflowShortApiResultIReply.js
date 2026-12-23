@@ -21,7 +21,7 @@ import WorkflowShortApiResultReply from './WorkflowShortApiResultReply';
 /**
  * The WorkflowShortApiResultIReply model module.
  * @module model/WorkflowShortApiResultIReply
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkflowShortApiResultIReply {
     /**

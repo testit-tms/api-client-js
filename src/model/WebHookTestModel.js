@@ -17,7 +17,7 @@ import RequestTypeModel from './RequestTypeModel';
 /**
  * The WebHookTestModel model module.
  * @module model/WebHookTestModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WebHookTestModel {
     /**

@@ -18,7 +18,7 @@ import CustomAttributeTypesEnum from './CustomAttributeTypesEnum';
 /**
  * The GlobalCustomAttributePostModel model module.
  * @module model/GlobalCustomAttributePostModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class GlobalCustomAttributePostModel {
     /**

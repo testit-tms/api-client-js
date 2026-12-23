@@ -17,7 +17,7 @@ import CustomAttributeModel from './CustomAttributeModel';
 /**
  * The ProjectCustomAttributeTemplateGetModel model module.
  * @module model/ProjectCustomAttributeTemplateGetModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ProjectCustomAttributeTemplateGetModel {
     /**

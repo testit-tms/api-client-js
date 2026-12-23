@@ -17,7 +17,7 @@ import LayerSource from './LayerSource';
 /**
  * The WorkItemLayerApiResult model module.
  * @module model/WorkItemLayerApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemLayerApiResult {
     /**

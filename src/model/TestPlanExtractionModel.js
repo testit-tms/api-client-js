@@ -17,7 +17,7 @@ import GuidExtractionModel from './GuidExtractionModel';
 /**
  * The TestPlanExtractionModel model module.
  * @module model/TestPlanExtractionModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPlanExtractionModel {
     /**

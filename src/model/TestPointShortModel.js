@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TestPointShortModel model module.
  * @module model/TestPointShortModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPointShortModel {
     /**

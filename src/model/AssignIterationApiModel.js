@@ -17,7 +17,7 @@ import ParameterIterationModel from './ParameterIterationModel';
 /**
  * The AssignIterationApiModel model module.
  * @module model/AssignIterationApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AssignIterationApiModel {
     /**

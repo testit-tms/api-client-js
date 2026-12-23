@@ -28,7 +28,7 @@
   var instance;
 
   beforeEach(function() {
-    instance = new TestitApiClient.AutoTestCaseResult();
+    instance = new TestitApiClient.AutoTestCase();
   });
 
   var getProperty = function(object, getter, property) {
@@ -47,16 +47,16 @@
       object[property] = value;
   }
 
-  describe('AutoTestCaseResult', function() {
-    it('should create an instance of AutoTestCaseResult', function() {
-      // uncomment below and update the code to test AutoTestCaseResult
-      //var instance = new TestitApiClient.AutoTestCaseResult();
-      //expect(instance).to.be.a(TestitApiClient.AutoTestCaseResult);
+  describe('AutoTestCase', function() {
+    it('should create an instance of AutoTestCase', function() {
+      // uncomment below and update the code to test AutoTestCase
+      //var instance = new TestitApiClient.AutoTestCase();
+      //expect(instance).to.be.a(TestitApiClient.AutoTestCase);
     });
 
-    it('should have the property id (base name: "id")', function() {
-      // uncomment below and update the code to test the property id
-      //var instance = new TestitApiClient.AutoTestCaseResult();
+    it('should have the property globalId (base name: "globalId")', function() {
+      // uncomment below and update the code to test the property globalId
+      //var instance = new TestitApiClient.AutoTestCase();
       //expect(instance).to.be();
     });
 

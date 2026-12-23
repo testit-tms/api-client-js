@@ -22,7 +22,7 @@ import WorkItemTypeModel from './WorkItemTypeModel';
 /**
  * The WorkItemShortModel model module.
  * @module model/WorkItemShortModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemShortModel {
     /**

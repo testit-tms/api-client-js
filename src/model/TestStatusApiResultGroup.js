@@ -18,7 +18,7 @@ import TestStatusApiResult from './TestStatusApiResult';
 /**
  * The TestStatusApiResultGroup model module.
  * @module model/TestStatusApiResultGroup
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestStatusApiResultGroup {
     /**

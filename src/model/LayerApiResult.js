@@ -17,7 +17,7 @@ import LayerSource from './LayerSource';
 /**
  * The LayerApiResult model module.
  * @module model/LayerApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class LayerApiResult {
     /**

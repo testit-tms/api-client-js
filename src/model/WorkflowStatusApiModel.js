@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The WorkflowStatusApiModel model module.
  * @module model/WorkflowStatusApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkflowStatusApiModel {
     /**

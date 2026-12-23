@@ -9,14 +9,14 @@ Name | Type | Description | Notes
 **helpText** | **String** |  | [optional] 
 **type** | **String** |  | [optional] 
 **arrayValuesType** | **String** |  | [optional] 
-**defaultValue** | **Object** |  | [optional] 
+**defaultValue** | **Object** |  | 
 **isCustomValueAllowed** | **Boolean** |  | 
 **autoCompleteUrl** | **String** |  | [optional] 
 **controlType** | **String** |  | [optional] 
 **minLength** | **Number** |  | [optional] 
 **maxLength** | **Number** |  | [optional] 
 **isRequired** | **Boolean** |  | [optional] 
-**min** | **Object** |  | [optional] 
-**max** | **Object** |  | [optional] 
+**min** | **Object** |  | 
+**max** | **Object** |  | 
 
 

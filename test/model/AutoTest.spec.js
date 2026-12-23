@@ -222,6 +222,18 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property autoTestCase (base name: "autoTestCase")', function() {
+      // uncomment below and update the code to test the property autoTestCase
+      //var instance = new TestitApiClient.AutoTest();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property layer (base name: "layer")', function() {
+      // uncomment below and update the code to test the property layer
+      //var instance = new TestitApiClient.AutoTest();
+      //expect(instance).to.be();
+    });
+
   });
 
 }));

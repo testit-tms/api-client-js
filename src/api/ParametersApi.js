@@ -25,7 +25,7 @@ import ValidationProblemDetails from '../model/ValidationProblemDetails';
 /**
 * Parameters service.
 * @module api/ParametersApi
-* @version 7.2.7
+* @version 7.2.8
 */
 export default class ParametersApi {
 
@@ -138,7 +138,7 @@ export default class ParametersApi {
      * Get parameters as group
      *  Use case  User runs method execution  System search parameters  System returns parameters models as groups (listed in the response example)
      * @param {Object} opts Optional parameters
-     * @param {Array.<String>} [parameterKeyIds] 
+     * @param {Array.<String>} [workItemParameterIds] 
      * @param {String} [name] 
      * @param {Boolean} [isDeleted] 
      * @param {Array.<String>} [projectIds] 
@@ -156,7 +156,7 @@ export default class ParametersApi {
       let pathParams = {
       };
       let queryParams = {
-        'parameterKeyIds': this.apiClient.buildCollectionParam(opts['parameterKeyIds'], 'multi'),
+        'workItemParameterIds': this.apiClient.buildCollectionParam(opts['workItemParameterIds'], 'multi'),
         'name': opts['name'],
         'isDeleted': opts['isDeleted'],
         'projectIds': this.apiClient.buildCollectionParam(opts['projectIds'], 'multi'),
@@ -186,7 +186,7 @@ export default class ParametersApi {
      * Get parameters as group
      *  Use case  User runs method execution  System search parameters  System returns parameters models as groups (listed in the response example)
      * @param {Object} opts Optional parameters
-     * @param {Array.<String>} opts.parameterKeyIds 
+     * @param {Array.<String>} opts.workItemParameterIds 
      * @param {String} opts.name 
      * @param {Boolean} opts.isDeleted 
      * @param {Array.<String>} opts.projectIds 

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ExternalIssueApiPriority model module.
  * @module model/ExternalIssueApiPriority
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ExternalIssueApiPriority {
     /**

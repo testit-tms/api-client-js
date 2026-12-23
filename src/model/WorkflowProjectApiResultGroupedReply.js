@@ -17,7 +17,7 @@ import WorkflowProjectApiResultGroup from './WorkflowProjectApiResultGroup';
 /**
  * The WorkflowProjectApiResultGroupedReply model module.
  * @module model/WorkflowProjectApiResultGroupedReply
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkflowProjectApiResultGroupedReply {
     /**

@@ -17,7 +17,7 @@ import TestStatusApiType from './TestStatusApiType';
 /**
  * The CreateTestStatusApiModel model module.
  * @module model/CreateTestStatusApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class CreateTestStatusApiModel {
     /**

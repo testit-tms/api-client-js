@@ -22,7 +22,7 @@ import WorkItemStates from './WorkItemStates';
 /**
  * The WorkItemShortApiResult model module.
  * @module model/WorkItemShortApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemShortApiResult {
     /**
@@ -44,7 +44,7 @@ class WorkItemShortApiResult {
      * @param priority {module:model/WorkItemPriorityModel} Work Item priority level
      * @param sourceType {module:model/WorkItemSourceTypeModel} Work Item priority level
      * @param isDeleted {Boolean} Flag determining whether Work Item is deleted
-     * @param iterations {Array.<module:model/IterationApiResult>} Set of iterations related to Work Item
+     * @param iterations {Array.<module:model/IterationApiResult>} Set of iterations related to Work Item. Incomplete in search responses (ids only / may be empty). Use GET work item by id for full iterations.
      * @param links {Array.<module:model/LinkShortApiResult>} Set of links related to Work Item
      */
     constructor(id, versionId, versionNumber, name, entityTypeName, projectId, sectionId, sectionName, isAutomated, globalId, duration, createdById, state, priority, sourceType, isDeleted, iterations, links) { 
@@ -386,7 +386,7 @@ WorkItemShortApiResult.prototype['isDeleted'] = undefined;
 WorkItemShortApiResult.prototype['tagNames'] = undefined;
 
 /**
- * Set of iterations related to Work Item
+ * Set of iterations related to Work Item. Incomplete in search responses (ids only / may be empty). Use GET work item by id for full iterations.
  * @member {Array.<module:model/IterationApiResult>} iterations
  */
 WorkItemShortApiResult.prototype['iterations'] = undefined;

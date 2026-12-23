@@ -18,7 +18,7 @@ import StepPostModel from './StepPostModel';
 /**
  * The SectionPostModel model module.
  * @module model/SectionPostModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class SectionPostModel {
     /**

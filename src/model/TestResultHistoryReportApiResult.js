@@ -19,7 +19,7 @@ import TestStatusApiResult from './TestStatusApiResult';
 /**
  * The TestResultHistoryReportApiResult model module.
  * @module model/TestResultHistoryReportApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestResultHistoryReportApiResult {
     /**

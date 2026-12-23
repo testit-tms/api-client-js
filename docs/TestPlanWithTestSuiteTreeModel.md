@@ -18,6 +18,8 @@ Name | Type | Description | Notes
 **id** | **String** |  | 
 **lockedById** | **String** |  | [optional] 
 **tags** | [**[TagModel]**](TagModel.md) |  | [optional] 
+**url** | **String** |  | [optional] 
+**bindDefectsToExternalIssueEnabled** | **Boolean** | Null does not change the setting, false disables the linking | [optional] 
 **name** | **String** |  | 
 **startDate** | **Date** | Used for analytics | [optional] 
 **endDate** | **Date** | Used for analytics | [optional] 

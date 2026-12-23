@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ScheduleAutoTestsReportImportApiModel model module.
  * @module model/ScheduleAutoTestsReportImportApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ScheduleAutoTestsReportImportApiModel {
     /**

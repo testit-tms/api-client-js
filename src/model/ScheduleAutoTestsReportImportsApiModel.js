@@ -17,7 +17,7 @@ import ScheduleAutoTestsReportImportApiModel from './ScheduleAutoTestsReportImpo
 /**
  * The ScheduleAutoTestsReportImportsApiModel model module.
  * @module model/ScheduleAutoTestsReportImportsApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ScheduleAutoTestsReportImportsApiModel {
     /**

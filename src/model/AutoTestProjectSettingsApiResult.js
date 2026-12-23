@@ -17,7 +17,7 @@ import WorkItemUpdatingFieldsApiResult from './WorkItemUpdatingFieldsApiResult';
 /**
  * The AutoTestProjectSettingsApiResult model module.
  * @module model/AutoTestProjectSettingsApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AutoTestProjectSettingsApiResult {
     /**

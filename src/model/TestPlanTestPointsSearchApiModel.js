@@ -13,6 +13,7 @@
 
 import ApiClient from '../ApiClient';
 import DateTimeRangeSelectorModel from './DateTimeRangeSelectorModel';
+import IFilter from './IFilter';
 import Int64RangeSelectorModel from './Int64RangeSelectorModel';
 import TestPointStatus from './TestPointStatus';
 import WorkItemPriorityModel from './WorkItemPriorityModel';
@@ -20,7 +21,7 @@ import WorkItemPriorityModel from './WorkItemPriorityModel';
 /**
  * The TestPlanTestPointsSearchApiModel model module.
  * @module model/TestPlanTestPointsSearchApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPlanTestPointsSearchApiModel {
     /**
@@ -120,6 +121,9 @@ class TestPlanTestPointsSearchApiModel {
             if (data.hasOwnProperty('workItemModifiedByIds')) {
                 obj['workItemModifiedByIds'] = ApiClient.convertToType(data['workItemModifiedByIds'], ['String']);
             }
+            if (data.hasOwnProperty('inquiryFilter')) {
+                obj['inquiryFilter'] = ApiClient.convertToType(data['inquiryFilter'], IFilter);
+            }
         }
         return obj;
     }
@@ -213,6 +217,10 @@ class TestPlanTestPointsSearchApiModel {
         // ensure the json data is an array
         if (!Array.isArray(data['workItemModifiedByIds'])) {
             throw new Error("Expected the field `workItemModifiedByIds` to be an array in the JSON data but got " + data['workItemModifiedByIds']);
+        }
+        // validate the optional field `inquiryFilter`
+        if (data['inquiryFilter']) { // data not null
+          IFilter.validateJSON(data['inquiryFilter']);
         }
 
         return true;
@@ -360,6 +368,12 @@ TestPlanTestPointsSearchApiModel.prototype['workItemModifiedDate'] = undefined;
  * @member {Array.<String>} workItemModifiedByIds
  */
 TestPlanTestPointsSearchApiModel.prototype['workItemModifiedByIds'] = undefined;
+
+/**
+ * Specifies inquiry filter over result.
+ * @member {module:model/IFilter} inquiryFilter
+ */
+TestPlanTestPointsSearchApiModel.prototype['inquiryFilter'] = undefined;
 
 
 

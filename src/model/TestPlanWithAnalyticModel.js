@@ -19,7 +19,7 @@ import TestPointAnalyticResult from './TestPointAnalyticResult';
 /**
  * The TestPlanWithAnalyticModel model module.
  * @module model/TestPlanWithAnalyticModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPlanWithAnalyticModel {
     /**
@@ -110,6 +110,12 @@ class TestPlanWithAnalyticModel {
             if (data.hasOwnProperty('tags')) {
                 obj['tags'] = ApiClient.convertToType(data['tags'], [TagModel]);
             }
+            if (data.hasOwnProperty('url')) {
+                obj['url'] = ApiClient.convertToType(data['url'], 'String');
+            }
+            if (data.hasOwnProperty('bindDefectsToExternalIssueEnabled')) {
+                obj['bindDefectsToExternalIssueEnabled'] = ApiClient.convertToType(data['bindDefectsToExternalIssueEnabled'], 'Boolean');
+            }
             if (data.hasOwnProperty('name')) {
                 obj['name'] = ApiClient.convertToType(data['name'], 'String');
             }
@@ -182,6 +188,10 @@ class TestPlanWithAnalyticModel {
             for (const item of data['tags']) {
                 TagModel.validateJSON(item);
             };
+        }
+        // ensure the json data is a string
+        if (data['url'] && !(typeof data['url'] === 'string' || data['url'] instanceof String)) {
+            throw new Error("Expected the field `url` to be a primitive type in the JSON string but got " + data['url']);
         }
         // ensure the json data is a string
         if (data['name'] && !(typeof data['name'] === 'string' || data['name'] instanceof String)) {
@@ -284,6 +294,17 @@ TestPlanWithAnalyticModel.prototype['lockedById'] = undefined;
  * @member {Array.<module:model/TagModel>} tags
  */
 TestPlanWithAnalyticModel.prototype['tags'] = undefined;
+
+/**
+ * @member {String} url
+ */
+TestPlanWithAnalyticModel.prototype['url'] = undefined;
+
+/**
+ * Null does not change the setting, false disables the linking
+ * @member {Boolean} bindDefectsToExternalIssueEnabled
+ */
+TestPlanWithAnalyticModel.prototype['bindDefectsToExternalIssueEnabled'] = undefined;
 
 /**
  * @member {String} name

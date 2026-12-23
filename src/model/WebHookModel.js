@@ -18,7 +18,7 @@ import WebHookEventTypeModel from './WebHookEventTypeModel';
 /**
  * The WebHookModel model module.
  * @module model/WebHookModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WebHookModel {
     /**

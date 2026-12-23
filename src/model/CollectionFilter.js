@@ -18,7 +18,7 @@ import IFilter from './IFilter';
 /**
  * The CollectionFilter model module.
  * @module model/CollectionFilter
- * @version 7.2.7
+ * @version 7.2.8
  */
 class CollectionFilter {
     /**

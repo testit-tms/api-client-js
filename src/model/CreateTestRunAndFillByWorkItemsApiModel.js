@@ -19,7 +19,7 @@ import TestRunLaunchOptionApiModel from './TestRunLaunchOptionApiModel';
 /**
  * The CreateTestRunAndFillByWorkItemsApiModel model module.
  * @module model/CreateTestRunAndFillByWorkItemsApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class CreateTestRunAndFillByWorkItemsApiModel {
     /**

@@ -16,17 +16,18 @@ import ApiClient from '../ApiClient';
 /**
  * The WorkItemParameterKeyApiResult model module.
  * @module model/WorkItemParameterKeyApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemParameterKeyApiResult {
     /**
      * Constructs a new <code>WorkItemParameterKeyApiResult</code>.
      * @alias module:model/WorkItemParameterKeyApiResult
      * @param id {String} 
+     * @param isDeleted {Boolean} Indicates that the parameter is deleted
      */
-    constructor(id) { 
+    constructor(id, isDeleted) { 
         
-        WorkItemParameterKeyApiResult.initialize(this, id);
+        WorkItemParameterKeyApiResult.initialize(this, id, isDeleted);
     }
 
     /**
@@ -34,8 +35,9 @@ class WorkItemParameterKeyApiResult {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj, id) { 
+    static initialize(obj, id, isDeleted) { 
         obj['id'] = id;
+        obj['isDeleted'] = isDeleted;
     }
 
     /**
@@ -51,6 +53,9 @@ class WorkItemParameterKeyApiResult {
 
             if (data.hasOwnProperty('id')) {
                 obj['id'] = ApiClient.convertToType(data['id'], 'String');
+            }
+            if (data.hasOwnProperty('isDeleted')) {
+                obj['isDeleted'] = ApiClient.convertToType(data['isDeleted'], 'Boolean');
             }
         }
         return obj;
@@ -79,12 +84,18 @@ class WorkItemParameterKeyApiResult {
 
 }
 
-WorkItemParameterKeyApiResult.RequiredProperties = ["id"];
+WorkItemParameterKeyApiResult.RequiredProperties = ["id", "isDeleted"];
 
 /**
  * @member {String} id
  */
 WorkItemParameterKeyApiResult.prototype['id'] = undefined;
+
+/**
+ * Indicates that the parameter is deleted
+ * @member {Boolean} isDeleted
+ */
+WorkItemParameterKeyApiResult.prototype['isDeleted'] = undefined;
 
 
 

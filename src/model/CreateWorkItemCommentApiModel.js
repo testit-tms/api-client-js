@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateWorkItemCommentApiModel model module.
  * @module model/CreateWorkItemCommentApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class CreateWorkItemCommentApiModel {
     /**

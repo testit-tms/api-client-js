@@ -17,7 +17,7 @@ import ExternalIssueApiFieldSuggestionGroup from './ExternalIssueApiFieldSuggest
 /**
  * The ExternalIssueApiFieldSuggestionGroupedReply model module.
  * @module model/ExternalIssueApiFieldSuggestionGroupedReply
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ExternalIssueApiFieldSuggestionGroupedReply {
     /**

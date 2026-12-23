@@ -17,7 +17,7 @@ import WorkflowShortApiResultGroup from './WorkflowShortApiResultGroup';
 /**
  * The WorkflowShortApiResultGroupedReply model module.
  * @module model/WorkflowShortApiResultGroupedReply
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkflowShortApiResultGroupedReply {
     /**

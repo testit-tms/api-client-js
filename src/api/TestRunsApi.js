@@ -38,7 +38,7 @@ import ValidationProblemDetails from '../model/ValidationProblemDetails';
 /**
 * TestRuns service.
 * @module api/TestRunsApi
-* @version 7.2.7
+* @version 7.2.8
 */
 export default class TestRunsApi {
 

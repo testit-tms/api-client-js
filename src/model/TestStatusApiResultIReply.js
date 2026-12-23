@@ -21,7 +21,7 @@ import TestStatusApiResultReply from './TestStatusApiResultReply';
 /**
  * The TestStatusApiResultIReply model module.
  * @module model/TestStatusApiResultIReply
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestStatusApiResultIReply {
     /**

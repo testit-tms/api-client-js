@@ -24,7 +24,7 @@ import TestStatusApiResult from './TestStatusApiResult';
 /**
  * The TestResultApiResult model module.
  * @module model/TestResultApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestResultApiResult {
     /**

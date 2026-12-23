@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TestPointByTestSuiteModel model module.
  * @module model/TestPointByTestSuiteModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPointByTestSuiteModel {
     /**

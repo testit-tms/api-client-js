@@ -13,6 +13,7 @@
 
 import ApiClient from '../ApiClient';
 import DateTimeRangeSelectorModel from './DateTimeRangeSelectorModel';
+import IFilter from './IFilter';
 import Int64RangeSelectorModel from './Int64RangeSelectorModel';
 import WorkItemExternalMetadataFilterModel from './WorkItemExternalMetadataFilterModel';
 import WorkItemLinkFilterModel from './WorkItemLinkFilterModel';
@@ -24,7 +25,7 @@ import WorkItemTypeModel from './WorkItemTypeModel';
 /**
  * The WorkItemSearchQueryModel model module.
  * @module model/WorkItemSearchQueryModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemSearchQueryModel {
     /**
@@ -75,6 +76,9 @@ class WorkItemSearchQueryModel {
             }
             if (data.hasOwnProperty('sectionIds')) {
                 obj['sectionIds'] = ApiClient.convertToType(data['sectionIds'], ['String']);
+            }
+            if (data.hasOwnProperty('namespaceIds')) {
+                obj['namespaceIds'] = ApiClient.convertToType(data['namespaceIds'], ['String']);
             }
             if (data.hasOwnProperty('createdByIds')) {
                 obj['createdByIds'] = ApiClient.convertToType(data['createdByIds'], ['String']);
@@ -127,6 +131,15 @@ class WorkItemSearchQueryModel {
             if (data.hasOwnProperty('externalMetadata')) {
                 obj['externalMetadata'] = ApiClient.convertToType(data['externalMetadata'], WorkItemExternalMetadataFilterModel);
             }
+            if (data.hasOwnProperty('externalId')) {
+                obj['externalId'] = ApiClient.convertToType(data['externalId'], 'String');
+            }
+            if (data.hasOwnProperty('parameterNames')) {
+                obj['parameterNames'] = ApiClient.convertToType(data['parameterNames'], ['String']);
+            }
+            if (data.hasOwnProperty('inquiryFilter')) {
+                obj['inquiryFilter'] = ApiClient.convertToType(data['inquiryFilter'], IFilter);
+            }
         }
         return obj;
     }
@@ -156,6 +169,10 @@ class WorkItemSearchQueryModel {
         // ensure the json data is an array
         if (!Array.isArray(data['sectionIds'])) {
             throw new Error("Expected the field `sectionIds` to be an array in the JSON data but got " + data['sectionIds']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['namespaceIds'])) {
+            throw new Error("Expected the field `namespaceIds` to be an array in the JSON data but got " + data['namespaceIds']);
         }
         // ensure the json data is an array
         if (!Array.isArray(data['createdByIds'])) {
@@ -221,6 +238,18 @@ class WorkItemSearchQueryModel {
         if (data['externalMetadata']) { // data not null
           WorkItemExternalMetadataFilterModel.validateJSON(data['externalMetadata']);
         }
+        // ensure the json data is a string
+        if (data['externalId'] && !(typeof data['externalId'] === 'string' || data['externalId'] instanceof String)) {
+            throw new Error("Expected the field `externalId` to be a primitive type in the JSON string but got " + data['externalId']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['parameterNames'])) {
+            throw new Error("Expected the field `parameterNames` to be an array in the JSON data but got " + data['parameterNames']);
+        }
+        // validate the optional field `inquiryFilter`
+        if (data['inquiryFilter']) { // data not null
+          IFilter.validateJSON(data['inquiryFilter']);
+        }
 
         return true;
     }
@@ -271,6 +300,12 @@ WorkItemSearchQueryModel.prototype['isDeleted'] = undefined;
  * @member {Array.<String>} sectionIds
  */
 WorkItemSearchQueryModel.prototype['sectionIds'] = undefined;
+
+/**
+ * Collection of namespace identifiers
+ * @member {Array.<String>} namespaceIds
+ */
+WorkItemSearchQueryModel.prototype['namespaceIds'] = undefined;
 
 /**
  * Collection of identifiers of users who created work item
@@ -373,6 +408,24 @@ WorkItemSearchQueryModel.prototype['links'] = undefined;
  * @member {module:model/WorkItemExternalMetadataFilterModel} externalMetadata
  */
 WorkItemSearchQueryModel.prototype['externalMetadata'] = undefined;
+
+/**
+ * External identifier of the work item
+ * @member {String} externalId
+ */
+WorkItemSearchQueryModel.prototype['externalId'] = undefined;
+
+/**
+ * Collection of work item parameter names to search for
+ * @member {Array.<String>} parameterNames
+ */
+WorkItemSearchQueryModel.prototype['parameterNames'] = undefined;
+
+/**
+ * Inquiry filter over work item
+ * @member {module:model/IFilter} inquiryFilter
+ */
+WorkItemSearchQueryModel.prototype['inquiryFilter'] = undefined;
 
 
 

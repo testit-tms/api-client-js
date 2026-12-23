@@ -114,6 +114,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property namespaceIds (base name: "namespaceIds")', function() {
+      // uncomment below and update the code to test the property namespaceIds
+      //var instance = new TestitApiClient.WorkItemFilterApiModel();
+      //expect(instance).to.be();
+    });
+
     it('should have the property createdByIds (base name: "createdByIds")', function() {
       // uncomment below and update the code to test the property createdByIds
       //var instance = new TestitApiClient.WorkItemFilterApiModel();
@@ -218,6 +224,30 @@
 
     it('should have the property layers (base name: "layers")', function() {
       // uncomment below and update the code to test the property layers
+      //var instance = new TestitApiClient.WorkItemFilterApiModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property layerSources (base name: "layerSources")', function() {
+      // uncomment below and update the code to test the property layerSources
+      //var instance = new TestitApiClient.WorkItemFilterApiModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property externalId (base name: "externalId")', function() {
+      // uncomment below and update the code to test the property externalId
+      //var instance = new TestitApiClient.WorkItemFilterApiModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property parameterNames (base name: "parameterNames")', function() {
+      // uncomment below and update the code to test the property parameterNames
+      //var instance = new TestitApiClient.WorkItemFilterApiModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property inquiryFilter (base name: "inquiryFilter")', function() {
+      // uncomment below and update the code to test the property inquiryFilter
       //var instance = new TestitApiClient.WorkItemFilterApiModel();
       //expect(instance).to.be();
     });

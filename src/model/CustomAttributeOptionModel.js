@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CustomAttributeOptionModel model module.
  * @module model/CustomAttributeOptionModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class CustomAttributeOptionModel {
     /**

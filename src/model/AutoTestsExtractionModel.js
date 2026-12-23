@@ -17,7 +17,7 @@ import GuidExtractionModel from './GuidExtractionModel';
 /**
  * The AutoTestsExtractionModel model module.
  * @module model/AutoTestsExtractionModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AutoTestsExtractionModel {
     /**

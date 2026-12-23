@@ -18,7 +18,7 @@ import Inquiry from './Inquiry';
 /**
  * The FailureCategoryGroupSearchApiModel model module.
  * @module model/FailureCategoryGroupSearchApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class FailureCategoryGroupSearchApiModel {
     /**

@@ -18,7 +18,7 @@ import WorkflowProjectApiResult from './WorkflowProjectApiResult';
 /**
  * The WorkflowProjectApiResultGroup model module.
  * @module model/WorkflowProjectApiResultGroup
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkflowProjectApiResultGroup {
     /**

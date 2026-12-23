@@ -13,6 +13,7 @@
 
 
 import ApiClient from "../ApiClient";
+import CloneTestPlanApiModel from '../model/CloneTestPlanApiModel';
 import ConfigurationModel from '../model/ConfigurationModel';
 import CreateTestPlanApiModel from '../model/CreateTestPlanApiModel';
 import GetXlsxTestPointsByTestPlanApiModel from '../model/GetXlsxTestPointsByTestPlanApiModel';
@@ -27,17 +28,15 @@ import TestPlanSummaryModel from '../model/TestPlanSummaryModel';
 import TestPlanWithTestSuiteTreeModel from '../model/TestPlanWithTestSuiteTreeModel';
 import TestPointAnalyticResult from '../model/TestPointAnalyticResult';
 import TestPointSelectModel from '../model/TestPointSelectModel';
-import TestPointWithLastResultResponseModel from '../model/TestPointWithLastResultResponseModel';
 import TestRunApiResult from '../model/TestRunApiResult';
 import TestSuiteHierarchyApiResult from '../model/TestSuiteHierarchyApiResult';
 import UpdateTestPlanApiModel from '../model/UpdateTestPlanApiModel';
 import ValidationProblemDetails from '../model/ValidationProblemDetails';
-import WorkItemSelectModel from '../model/WorkItemSelectModel';
 
 /**
 * TestPlans service.
 * @module api/TestPlansApi
-* @version 7.2.7
+* @version 7.2.8
 */
 export default class TestPlansApi {
 
@@ -52,110 +51,6 @@ export default class TestPlansApi {
         this.apiClient = apiClient || ApiClient.instance;
     }
 
-
-
-    /**
-     * Add test-points to TestPlan with sections
-     * @param {String} id Test plan internal (guid format) or global (int format) identifier
-     * @param {Object} opts Optional parameters
-     * @param {module:model/WorkItemSelectModel} [workItemSelectModel] Filter object to retrieve work items for test-suite's project
-     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing HTTP response
-     */
-    addTestPointsWithSectionsWithHttpInfo(id, opts) {
-      opts = opts || {};
-      let postBody = opts['workItemSelectModel'];
-      // verify the required parameter 'id' is set
-      if (id === undefined || id === null) {
-        throw new Error("Missing the required parameter 'id' when calling addTestPointsWithSections");
-      }
-
-      let pathParams = {
-        'id': id
-      };
-      let queryParams = {
-      };
-      let headerParams = {
-      };
-      let formParams = {
-      };
-
-      let authNames = ['PrivateToken', 'Identity.Application'];
-      let contentTypes = ['application/json'];
-      let accepts = ['application/json'];
-      let returnType = null;
-      return this.apiClient.callApi(
-        '/api/v2/testPlans/{id}/test-points/withSections', 'POST',
-        pathParams, queryParams, headerParams, formParams, postBody,
-        authNames, contentTypes, accepts, returnType, null
-      );
-    }
-
-    /**
-     * Add test-points to TestPlan with sections
-     * @param {String} id Test plan internal (guid format) or global (int format) identifier
-     * @param {Object} opts Optional parameters
-     * @param {module:model/WorkItemSelectModel} opts.workItemSelectModel Filter object to retrieve work items for test-suite's project
-     * @return {Promise} a {@link https://www.promisejs.org/|Promise}
-     */
-    addTestPointsWithSections(id, opts) {
-      return this.addTestPointsWithSectionsWithHttpInfo(id, opts)
-        .then(function(response_and_data) {
-          return response_and_data.data;
-        });
-    }
-
-
-    /**
-     * Add WorkItems to TestPlan with Sections as TestSuites
-     *  Use case  User sets TestPlan identifier  User sets WorkItem identifiers (listed in request example)  User runs method execution  System added WorkItems and Sections to TestPlan  System returns no content response
-     * @param {String} id Test plan internal (guid format) or global (int format) identifier
-     * @param {Object} opts Optional parameters
-     * @param {Array.<String>} [requestBody] 
-     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing HTTP response
-     */
-    addWorkItemsWithSectionsWithHttpInfo(id, opts) {
-      opts = opts || {};
-      let postBody = opts['requestBody'];
-      // verify the required parameter 'id' is set
-      if (id === undefined || id === null) {
-        throw new Error("Missing the required parameter 'id' when calling addWorkItemsWithSections");
-      }
-
-      let pathParams = {
-        'id': id
-      };
-      let queryParams = {
-      };
-      let headerParams = {
-      };
-      let formParams = {
-      };
-
-      let authNames = ['PrivateToken', 'Identity.Application'];
-      let contentTypes = ['application/json'];
-      let accepts = ['application/json'];
-      let returnType = null;
-      return this.apiClient.callApi(
-        '/api/v2/testPlans/{id}/workItems/withSections', 'POST',
-        pathParams, queryParams, headerParams, formParams, postBody,
-        authNames, contentTypes, accepts, returnType, null
-      );
-    }
-
-    /**
-     * Add WorkItems to TestPlan with Sections as TestSuites
-     *  Use case  User sets TestPlan identifier  User sets WorkItem identifiers (listed in request example)  User runs method execution  System added WorkItems and Sections to TestPlan  System returns no content response
-     * @param {String} id Test plan internal (guid format) or global (int format) identifier
-     * @param {Object} opts Optional parameters
-     * @param {Array.<String>} opts.requestBody 
-     * @return {Promise} a {@link https://www.promisejs.org/|Promise}
-     */
-    addWorkItemsWithSections(id, opts) {
-      return this.addWorkItemsWithSectionsWithHttpInfo(id, opts)
-        .then(function(response_and_data) {
-          return response_and_data.data;
-        });
-    }
 
 
     /**
@@ -653,75 +548,6 @@ export default class TestPlansApi {
 
 
     /**
-     * Get TestPoints with last result from TestPlan
-     *  Use case  User sets test plan identifier  User sets filter (listed in request example)  User runs method execution  System return test points with last result from test plan
-     * @param {String} id Test plan internal (guid format) or global (int format) identifier
-     * @param {Object} opts Optional parameters
-     * @param {String} [testerId] 
-     * @param {Number} [skip] Amount of items to be skipped (offset)
-     * @param {Number} [take] Amount of items to be taken (limit)
-     * @param {String} [orderBy] SQL-like  ORDER BY statement (column1 ASC|DESC , column2 ASC|DESC)
-     * @param {String} [searchField] Property name for searching
-     * @param {String} [searchValue] Value for searching
-     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link Array.<module:model/TestPointWithLastResultResponseModel>} and HTTP response
-     */
-    apiV2TestPlansIdTestPointsLastResultsGetWithHttpInfo(id, opts) {
-      opts = opts || {};
-      let postBody = null;
-      // verify the required parameter 'id' is set
-      if (id === undefined || id === null) {
-        throw new Error("Missing the required parameter 'id' when calling apiV2TestPlansIdTestPointsLastResultsGet");
-      }
-
-      let pathParams = {
-        'id': id
-      };
-      let queryParams = {
-        'testerId': opts['testerId'],
-        'Skip': opts['skip'],
-        'Take': opts['take'],
-        'OrderBy': opts['orderBy'],
-        'SearchField': opts['searchField'],
-        'SearchValue': opts['searchValue']
-      };
-      let headerParams = {
-      };
-      let formParams = {
-      };
-
-      let authNames = ['PrivateToken', 'Identity.Application'];
-      let contentTypes = [];
-      let accepts = ['application/json'];
-      let returnType = [TestPointWithLastResultResponseModel];
-      return this.apiClient.callApi(
-        '/api/v2/testPlans/{id}/testPoints/lastResults', 'GET',
-        pathParams, queryParams, headerParams, formParams, postBody,
-        authNames, contentTypes, accepts, returnType, null
-      );
-    }
-
-    /**
-     * Get TestPoints with last result from TestPlan
-     *  Use case  User sets test plan identifier  User sets filter (listed in request example)  User runs method execution  System return test points with last result from test plan
-     * @param {String} id Test plan internal (guid format) or global (int format) identifier
-     * @param {Object} opts Optional parameters
-     * @param {String} opts.testerId 
-     * @param {Number} opts.skip Amount of items to be skipped (offset)
-     * @param {Number} opts.take Amount of items to be taken (limit)
-     * @param {String} opts.orderBy SQL-like  ORDER BY statement (column1 ASC|DESC , column2 ASC|DESC)
-     * @param {String} opts.searchField Property name for searching
-     * @param {String} opts.searchValue Value for searching
-     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link Array.<module:model/TestPointWithLastResultResponseModel>}
-     */
-    apiV2TestPlansIdTestPointsLastResultsGet(id, opts) {
-      return this.apiV2TestPlansIdTestPointsLastResultsGetWithHttpInfo(id, opts)
-        .then(function(response_and_data) {
-          return response_and_data.data;
-        });
-    }
-
-
-    /**
      * Reset TestPoints status of TestPlan
      *  Use case  User sets test plan identifier  User sets test points identifiers  User runs method execution  System reset test points statuses of test plan
      * @param {String} id Test plan internal (guid format) or global (int format) identifier
@@ -1174,12 +1000,15 @@ export default class TestPlansApi {
 
     /**
      * Clone TestPlan
-     *  Use case  User sets test plan identifier  User runs method execution  System clones test plan  System returns test plan (listed in response example)
+     *  Use case  User sets test plan identifier  User chooses whether to keep assigned testers  User runs method execution  System clones test plan  System returns test plan (listed in response example)
      * @param {String} id Test plan internal (guid format) or global (int format) identifier
+     * @param {Object} opts Optional parameters
+     * @param {module:model/CloneTestPlanApiModel} [cloneTestPlanApiModel] Clone options. An empty body keeps the previous behavior — testers of the copy are reset
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/TestPlanModel} and HTTP response
      */
-    cloneWithHttpInfo(id) {
-      let postBody = null;
+    cloneWithHttpInfo(id, opts) {
+      opts = opts || {};
+      let postBody = opts['cloneTestPlanApiModel'];
       // verify the required parameter 'id' is set
       if (id === undefined || id === null) {
         throw new Error("Missing the required parameter 'id' when calling clone");
@@ -1196,7 +1025,7 @@ export default class TestPlansApi {
       };
 
       let authNames = ['PrivateToken', 'Identity.Application'];
-      let contentTypes = [];
+      let contentTypes = ['application/json'];
       let accepts = ['application/json'];
       let returnType = TestPlanModel;
       return this.apiClient.callApi(
@@ -1208,12 +1037,14 @@ export default class TestPlansApi {
 
     /**
      * Clone TestPlan
-     *  Use case  User sets test plan identifier  User runs method execution  System clones test plan  System returns test plan (listed in response example)
+     *  Use case  User sets test plan identifier  User chooses whether to keep assigned testers  User runs method execution  System clones test plan  System returns test plan (listed in response example)
      * @param {String} id Test plan internal (guid format) or global (int format) identifier
+     * @param {Object} opts Optional parameters
+     * @param {module:model/CloneTestPlanApiModel} opts.cloneTestPlanApiModel Clone options. An empty body keeps the previous behavior — testers of the copy are reset
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/TestPlanModel}
      */
-    clone(id) {
-      return this.cloneWithHttpInfo(id)
+    clone(id, opts) {
+      return this.cloneWithHttpInfo(id, opts)
         .then(function(response_and_data) {
           return response_and_data.data;
         });

@@ -17,18 +17,19 @@ import WorkItemShortModel from './WorkItemShortModel';
 /**
  * The WorkItemGroupModel model module.
  * @module model/WorkItemGroupModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemGroupModel {
     /**
      * Constructs a new <code>WorkItemGroupModel</code>.
      * @alias module:model/WorkItemGroupModel
+     * @param key {Object} 
      * @param size {Number} 
      * @param workItems {Array.<module:model/WorkItemShortModel>} 
      */
-    constructor(size, workItems) { 
+    constructor(key, size, workItems) { 
         
-        WorkItemGroupModel.initialize(this, size, workItems);
+        WorkItemGroupModel.initialize(this, key, size, workItems);
     }
 
     /**
@@ -36,7 +37,8 @@ class WorkItemGroupModel {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj, size, workItems) { 
+    static initialize(obj, key, size, workItems) { 
+        obj['key'] = key;
         obj['size'] = size;
         obj['workItems'] = workItems;
     }
@@ -94,7 +96,7 @@ class WorkItemGroupModel {
 
 }
 
-WorkItemGroupModel.RequiredProperties = ["size", "workItems"];
+WorkItemGroupModel.RequiredProperties = ["key", "size", "workItems"];
 
 /**
  * @member {Object} key

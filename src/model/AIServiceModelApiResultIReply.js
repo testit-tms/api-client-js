@@ -21,7 +21,7 @@ import AIServiceModelApiResultReply from './AIServiceModelApiResultReply';
 /**
  * The AIServiceModelApiResultIReply model module.
  * @module model/AIServiceModelApiResultIReply
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AIServiceModelApiResultIReply {
     /**

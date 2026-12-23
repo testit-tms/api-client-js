@@ -12,21 +12,25 @@
  */
 
 import ApiClient from '../ApiClient';
+import TestCaseCoverageMode from './TestCaseCoverageMode';
+import TestStrategy from './TestStrategy';
 
 /**
  * The CreateProjectApiModel model module.
  * @module model/CreateProjectApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class CreateProjectApiModel {
     /**
      * Constructs a new <code>CreateProjectApiModel</code>.
      * @alias module:model/CreateProjectApiModel
      * @param name {String} Name of the project
+     * @param testStrategy {module:model/TestStrategy} 
+     * @param testCaseCoverageMode {module:model/TestCaseCoverageMode} 
      */
-    constructor(name) { 
+    constructor(name, testStrategy, testCaseCoverageMode) { 
         
-        CreateProjectApiModel.initialize(this, name);
+        CreateProjectApiModel.initialize(this, name, testStrategy, testCaseCoverageMode);
     }
 
     /**
@@ -34,8 +38,10 @@ class CreateProjectApiModel {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj, name) { 
+    static initialize(obj, name, testStrategy, testCaseCoverageMode) { 
         obj['name'] = name;
+        obj['testStrategy'] = testStrategy;
+        obj['testCaseCoverageMode'] = testCaseCoverageMode;
     }
 
     /**
@@ -60,6 +66,12 @@ class CreateProjectApiModel {
             }
             if (data.hasOwnProperty('workflowId')) {
                 obj['workflowId'] = ApiClient.convertToType(data['workflowId'], 'String');
+            }
+            if (data.hasOwnProperty('testStrategy')) {
+                obj['testStrategy'] = ApiClient.convertToType(data['testStrategy'], TestStrategy);
+            }
+            if (data.hasOwnProperty('testCaseCoverageMode')) {
+                obj['testCaseCoverageMode'] = ApiClient.convertToType(data['testCaseCoverageMode'], TestCaseCoverageMode);
             }
         }
         return obj;
@@ -96,7 +108,7 @@ class CreateProjectApiModel {
 
 }
 
-CreateProjectApiModel.RequiredProperties = ["name"];
+CreateProjectApiModel.RequiredProperties = ["name", "testStrategy", "testCaseCoverageMode"];
 
 /**
  * Name of the project
@@ -121,6 +133,16 @@ CreateProjectApiModel.prototype['isFavorite'] = undefined;
  * @member {String} workflowId
  */
 CreateProjectApiModel.prototype['workflowId'] = undefined;
+
+/**
+ * @member {module:model/TestStrategy} testStrategy
+ */
+CreateProjectApiModel.prototype['testStrategy'] = undefined;
+
+/**
+ * @member {module:model/TestCaseCoverageMode} testCaseCoverageMode
+ */
+CreateProjectApiModel.prototype['testCaseCoverageMode'] = undefined;
 
 
 

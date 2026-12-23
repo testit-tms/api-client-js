@@ -22,7 +22,7 @@ import TestStatusApiResult from './TestStatusApiResult';
 /**
  * The AutoTestApiResult model module.
  * @module model/AutoTestApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AutoTestApiResult {
     /**
@@ -112,6 +112,9 @@ class AutoTestApiResult {
             }
             if (data.hasOwnProperty('globalId')) {
                 obj['globalId'] = ApiClient.convertToType(data['globalId'], 'Number');
+            }
+            if (data.hasOwnProperty('autoTestCaseGlobalId')) {
+                obj['autoTestCaseGlobalId'] = ApiClient.convertToType(data['autoTestCaseGlobalId'], 'Number');
             }
             if (data.hasOwnProperty('isDeleted')) {
                 obj['isDeleted'] = ApiClient.convertToType(data['isDeleted'], 'Boolean');
@@ -384,6 +387,12 @@ AutoTestApiResult.prototype['externalKey'] = undefined;
  * @member {Number} globalId
  */
 AutoTestApiResult.prototype['globalId'] = undefined;
+
+/**
+ * Global identifier of the auto test case work item linked with the autotest
+ * @member {Number} autoTestCaseGlobalId
+ */
+AutoTestApiResult.prototype['autoTestCaseGlobalId'] = undefined;
 
 /**
  * @member {Boolean} isDeleted

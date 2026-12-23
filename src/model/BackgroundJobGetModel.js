@@ -19,7 +19,7 @@ import BackgroundJobType from './BackgroundJobType';
 /**
  * The BackgroundJobGetModel model module.
  * @module model/BackgroundJobGetModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class BackgroundJobGetModel {
     /**

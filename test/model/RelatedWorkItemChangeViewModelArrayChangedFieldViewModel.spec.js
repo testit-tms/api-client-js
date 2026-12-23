@@ -28,7 +28,7 @@
   var instance;
 
   beforeEach(function() {
-    instance = new TestitApiClient.CreateWorkItemPreviewsApiModel();
+    instance = new TestitApiClient.RelatedWorkItemChangeViewModelArrayChangedFieldViewModel();
   });
 
   var getProperty = function(object, getter, property) {
@@ -47,34 +47,22 @@
       object[property] = value;
   }
 
-  describe('CreateWorkItemPreviewsApiModel', function() {
-    it('should create an instance of CreateWorkItemPreviewsApiModel', function() {
-      // uncomment below and update the code to test CreateWorkItemPreviewsApiModel
-      //var instance = new TestitApiClient.CreateWorkItemPreviewsApiModel();
-      //expect(instance).to.be.a(TestitApiClient.CreateWorkItemPreviewsApiModel);
+  describe('RelatedWorkItemChangeViewModelArrayChangedFieldViewModel', function() {
+    it('should create an instance of RelatedWorkItemChangeViewModelArrayChangedFieldViewModel', function() {
+      // uncomment below and update the code to test RelatedWorkItemChangeViewModelArrayChangedFieldViewModel
+      //var instance = new TestitApiClient.RelatedWorkItemChangeViewModelArrayChangedFieldViewModel();
+      //expect(instance).to.be.a(TestitApiClient.RelatedWorkItemChangeViewModelArrayChangedFieldViewModel);
     });
 
-    it('should have the property sectionId (base name: "sectionId")', function() {
-      // uncomment below and update the code to test the property sectionId
-      //var instance = new TestitApiClient.CreateWorkItemPreviewsApiModel();
+    it('should have the property oldValue (base name: "oldValue")', function() {
+      // uncomment below and update the code to test the property oldValue
+      //var instance = new TestitApiClient.RelatedWorkItemChangeViewModelArrayChangedFieldViewModel();
       //expect(instance).to.be();
     });
 
-    it('should have the property previews (base name: "previews")', function() {
-      // uncomment below and update the code to test the property previews
-      //var instance = new TestitApiClient.CreateWorkItemPreviewsApiModel();
-      //expect(instance).to.be();
-    });
-
-    it('should have the property attributes (base name: "attributes")', function() {
-      // uncomment below and update the code to test the property attributes
-      //var instance = new TestitApiClient.CreateWorkItemPreviewsApiModel();
-      //expect(instance).to.be();
-    });
-
-    it('should have the property link (base name: "link")', function() {
-      // uncomment below and update the code to test the property link
-      //var instance = new TestitApiClient.CreateWorkItemPreviewsApiModel();
+    it('should have the property newValue (base name: "newValue")', function() {
+      // uncomment below and update the code to test the property newValue
+      //var instance = new TestitApiClient.RelatedWorkItemChangeViewModelArrayChangedFieldViewModel();
       //expect(instance).to.be();
     });
 

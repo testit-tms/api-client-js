@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The WorkItemIndexApiResult model module.
  * @module model/WorkItemIndexApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemIndexApiResult {
     /**

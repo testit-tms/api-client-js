@@ -16,17 +16,19 @@ import ApiClient from '../ApiClient';
 /**
  * The FailureCategoryGroupApiResult model module.
  * @module model/FailureCategoryGroupApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class FailureCategoryGroupApiResult {
     /**
      * Constructs a new <code>FailureCategoryGroupApiResult</code>.
      * @alias module:model/FailureCategoryGroupApiResult
+     * @param fieldValue {Object} Group field value
+     * @param displayFieldValue {Object} Group display field value
      * @param count {Number} Group entries count
      */
-    constructor(count) { 
+    constructor(fieldValue, displayFieldValue, count) { 
         
-        FailureCategoryGroupApiResult.initialize(this, count);
+        FailureCategoryGroupApiResult.initialize(this, fieldValue, displayFieldValue, count);
     }
 
     /**
@@ -34,7 +36,9 @@ class FailureCategoryGroupApiResult {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj, count) { 
+    static initialize(obj, fieldValue, displayFieldValue, count) { 
+        obj['fieldValue'] = fieldValue;
+        obj['displayFieldValue'] = displayFieldValue;
         obj['count'] = count;
     }
 
@@ -81,7 +85,7 @@ class FailureCategoryGroupApiResult {
 
 }
 
-FailureCategoryGroupApiResult.RequiredProperties = ["count"];
+FailureCategoryGroupApiResult.RequiredProperties = ["fieldValue", "displayFieldValue", "count"];
 
 /**
  * Group field value

@@ -17,7 +17,7 @@ import WorkItemStepChangeViewModel from './WorkItemStepChangeViewModel';
 /**
  * The SharedStepChangeViewModel model module.
  * @module model/SharedStepChangeViewModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class SharedStepChangeViewModel {
     /**

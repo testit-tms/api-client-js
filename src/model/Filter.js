@@ -18,7 +18,7 @@ import JsonElement from './JsonElement';
 /**
  * The Filter model module.
  * @module model/Filter
- * @version 7.2.7
+ * @version 7.2.8
  */
 class Filter {
     /**

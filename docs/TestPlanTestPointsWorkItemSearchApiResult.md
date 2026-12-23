@@ -16,6 +16,7 @@ Name | Type | Description | Notes
 **attributes** | **{String: Object}** |  | 
 **orderRank** | **String** |  | [optional] 
 **isAutomated** | **Boolean** |  | 
+**type** | [**WorkItemEntityTypeApiModel**](WorkItemEntityTypeApiModel.md) |  | 
 **name** | **String** |  | 
 **priority** | [**WorkItemPriority**](WorkItemPriority.md) |  | 
 **section** | [**TestPlanTestPointsSectionSearchApiResult**](TestPlanTestPointsSectionSearchApiResult.md) |  | 

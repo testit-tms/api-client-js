@@ -186,6 +186,24 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property layers (base name: "layers")', function() {
+      // uncomment below and update the code to test the property layers
+      //var instance = new TestitApiClient.AutoTestFilterApiModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property layerSources (base name: "layerSources")', function() {
+      // uncomment below and update the code to test the property layerSources
+      //var instance = new TestitApiClient.AutoTestFilterApiModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property autoTestCaseIds (base name: "autoTestCaseIds")', function() {
+      // uncomment below and update the code to test the property autoTestCaseIds
+      //var instance = new TestitApiClient.AutoTestFilterApiModel();
+      //expect(instance).to.be();
+    });
+
   });
 
 }));

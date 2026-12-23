@@ -16,21 +16,21 @@ import ApiClient from '../ApiClient';
 /**
  * The AutoTestShortApiResult model module.
  * @module model/AutoTestShortApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AutoTestShortApiResult {
     /**
      * Constructs a new <code>AutoTestShortApiResult</code>.
      * @alias module:model/AutoTestShortApiResult
+     * @param globalId {Number} 
      * @param id {String} 
      * @param projectId {String} 
-     * @param name {String} 
      * @param externalId {String} 
-     * @param globalId {Number} 
+     * @param name {String} 
      */
-    constructor(id, projectId, name, externalId, globalId) { 
+    constructor(globalId, id, projectId, externalId, name) { 
         
-        AutoTestShortApiResult.initialize(this, id, projectId, name, externalId, globalId);
+        AutoTestShortApiResult.initialize(this, globalId, id, projectId, externalId, name);
     }
 
     /**
@@ -38,12 +38,12 @@ class AutoTestShortApiResult {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj, id, projectId, name, externalId, globalId) { 
+    static initialize(obj, globalId, id, projectId, externalId, name) { 
+        obj['globalId'] = globalId;
         obj['id'] = id;
         obj['projectId'] = projectId;
-        obj['name'] = name;
         obj['externalId'] = externalId;
-        obj['globalId'] = globalId;
+        obj['name'] = name;
     }
 
     /**
@@ -57,20 +57,23 @@ class AutoTestShortApiResult {
         if (data) {
             obj = obj || new AutoTestShortApiResult();
 
+            if (data.hasOwnProperty('globalId')) {
+                obj['globalId'] = ApiClient.convertToType(data['globalId'], 'Number');
+            }
             if (data.hasOwnProperty('id')) {
                 obj['id'] = ApiClient.convertToType(data['id'], 'String');
             }
             if (data.hasOwnProperty('projectId')) {
                 obj['projectId'] = ApiClient.convertToType(data['projectId'], 'String');
             }
-            if (data.hasOwnProperty('name')) {
-                obj['name'] = ApiClient.convertToType(data['name'], 'String');
-            }
             if (data.hasOwnProperty('externalId')) {
                 obj['externalId'] = ApiClient.convertToType(data['externalId'], 'String');
             }
-            if (data.hasOwnProperty('globalId')) {
-                obj['globalId'] = ApiClient.convertToType(data['globalId'], 'Number');
+            if (data.hasOwnProperty('name')) {
+                obj['name'] = ApiClient.convertToType(data['name'], 'String');
+            }
+            if (data.hasOwnProperty('autoTestCaseGlobalId')) {
+                obj['autoTestCaseGlobalId'] = ApiClient.convertToType(data['autoTestCaseGlobalId'], 'Number');
             }
         }
         return obj;
@@ -97,12 +100,12 @@ class AutoTestShortApiResult {
             throw new Error("Expected the field `projectId` to be a primitive type in the JSON string but got " + data['projectId']);
         }
         // ensure the json data is a string
-        if (data['name'] && !(typeof data['name'] === 'string' || data['name'] instanceof String)) {
-            throw new Error("Expected the field `name` to be a primitive type in the JSON string but got " + data['name']);
-        }
-        // ensure the json data is a string
         if (data['externalId'] && !(typeof data['externalId'] === 'string' || data['externalId'] instanceof String)) {
             throw new Error("Expected the field `externalId` to be a primitive type in the JSON string but got " + data['externalId']);
+        }
+        // ensure the json data is a string
+        if (data['name'] && !(typeof data['name'] === 'string' || data['name'] instanceof String)) {
+            throw new Error("Expected the field `name` to be a primitive type in the JSON string but got " + data['name']);
         }
 
         return true;
@@ -111,7 +114,12 @@ class AutoTestShortApiResult {
 
 }
 
-AutoTestShortApiResult.RequiredProperties = ["id", "projectId", "name", "externalId", "globalId"];
+AutoTestShortApiResult.RequiredProperties = ["globalId", "id", "projectId", "externalId", "name"];
+
+/**
+ * @member {Number} globalId
+ */
+AutoTestShortApiResult.prototype['globalId'] = undefined;
 
 /**
  * @member {String} id
@@ -124,19 +132,19 @@ AutoTestShortApiResult.prototype['id'] = undefined;
 AutoTestShortApiResult.prototype['projectId'] = undefined;
 
 /**
- * @member {String} name
- */
-AutoTestShortApiResult.prototype['name'] = undefined;
-
-/**
  * @member {String} externalId
  */
 AutoTestShortApiResult.prototype['externalId'] = undefined;
 
 /**
- * @member {Number} globalId
+ * @member {String} name
  */
-AutoTestShortApiResult.prototype['globalId'] = undefined;
+AutoTestShortApiResult.prototype['name'] = undefined;
+
+/**
+ * @member {Number} autoTestCaseGlobalId
+ */
+AutoTestShortApiResult.prototype['autoTestCaseGlobalId'] = undefined;
 
 
 

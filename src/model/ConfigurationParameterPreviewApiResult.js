@@ -18,7 +18,7 @@ import ProjectNameApiResultApiCollectionPreview from './ProjectNameApiResultApiC
 /**
  * The ConfigurationParameterPreviewApiResult model module.
  * @module model/ConfigurationParameterPreviewApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ConfigurationParameterPreviewApiResult {
     /**

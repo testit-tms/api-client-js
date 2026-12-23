@@ -18,7 +18,7 @@ import ProjectShortApiResult from './ProjectShortApiResult';
 /**
  * The ProjectShortApiResultGroup model module.
  * @module model/ProjectShortApiResultGroup
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ProjectShortApiResultGroup {
     /**

@@ -16,14 +16,14 @@ import ApiClient from '../ApiClient';
 /**
  * The AuditApiResult model module.
  * @module model/AuditApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AuditApiResult {
     /**
      * Constructs a new <code>AuditApiResult</code>.
      * @alias module:model/AuditApiResult
-     * @param userId {String} 
-     * @param dateTime {Date} 
+     * @param userId {String} Identifier of the user.
+     * @param dateTime {Date} Date and time of the audit entry.
      */
     constructor(userId, dateTime) { 
         
@@ -94,16 +94,19 @@ class AuditApiResult {
 AuditApiResult.RequiredProperties = ["userId", "dateTime"];
 
 /**
+ * Identifier of the user.
  * @member {String} userId
  */
 AuditApiResult.prototype['userId'] = undefined;
 
 /**
+ * Name of the user. Absent when the user is not found.
  * @member {String} userName
  */
 AuditApiResult.prototype['userName'] = undefined;
 
 /**
+ * Date and time of the audit entry.
  * @member {Date} dateTime
  */
 AuditApiResult.prototype['dateTime'] = undefined;

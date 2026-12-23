@@ -17,7 +17,7 @@ import WorkItemTypeModel from './WorkItemTypeModel';
 /**
  * The WorkItemLinkUrlFilterApiModel model module.
  * @module model/WorkItemLinkUrlFilterApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemLinkUrlFilterApiModel {
     /**

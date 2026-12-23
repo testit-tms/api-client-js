@@ -16,5 +16,7 @@ Name | Type | Description | Notes
 **hasAutomaticDurationTimer** | **Boolean** | Boolean flag defines if test plan has automatic duration timer | [optional] 
 **attributes** | **{String: Object}** | Key value pair of test plan custom attributes | [optional] 
 **tags** | [**[TagApiModel]**](TagApiModel.md) | Test plan tag names collection | [optional] 
+**url** | **String** | Url of the task-tracker issue linked to the test plan. Null leaves the existing link and the issue relation unchanged; set BindDefectsToExternalIssueEnabled to false to remove them. | [optional] 
+**bindDefectsToExternalIssueEnabled** | **Boolean** | Indicates whether created defects are linked to the test plan external issue. Null leaves the existing setting unchanged; when set to true, Url must be specified as well; false disables the linking and removes the existing relation, and removes the linked issue Url too when Url is not specified. | [optional] 
 
 

@@ -23,7 +23,7 @@ import ValidationProblemDetails from '../model/ValidationProblemDetails';
 /**
 * ConfigurationParameters service.
 * @module api/ConfigurationParametersApi
-* @version 7.2.7
+* @version 7.2.8
 */
 export default class ConfigurationParametersApi {
 

@@ -32,5 +32,7 @@ Name | Type | Description | Notes
 **lastTestResultConfiguration** | [**ConfigurationShort**](ConfigurationShort.md) | Configuration of the autotest last test result | [optional] 
 **lastTestResultOutcome** | **String** | Outcome of the autotest last test result | [optional] 
 **stabilityPercentage** | **Number** | Stability percentage of the autotest | [optional] 
+**autoTestCase** | [**AutoTestCase**](AutoTestCase.md) | Auto test case linked with the autotest | [optional] 
+**layer** | [**LayerApiResult**](LayerApiResult.md) | Assigned layer of the autotest. | [optional] 
 
 

@@ -18,7 +18,7 @@ import StepCommentApiModel from './StepCommentApiModel';
 /**
  * The StepResultApiModel model module.
  * @module model/StepResultApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class StepResultApiModel {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateTestStatusApiModel model module.
  * @module model/UpdateTestStatusApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class UpdateTestStatusApiModel {
     /**

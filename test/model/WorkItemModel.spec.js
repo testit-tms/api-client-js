@@ -96,6 +96,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property relatedWorkItems (base name: "relatedWorkItems")', function() {
+      // uncomment below and update the code to test the property relatedWorkItems
+      //var instance = new TestitApiClient.WorkItemModel();
+      //expect(instance).to.be();
+    });
+
     it('should have the property attachments (base name: "attachments")', function() {
       // uncomment below and update the code to test the property attachments
       //var instance = new TestitApiClient.WorkItemModel();
@@ -164,6 +170,24 @@
 
     it('should have the property globalId (base name: "globalId")', function() {
       // uncomment below and update the code to test the property globalId
+      //var instance = new TestitApiClient.WorkItemModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property externalId (base name: "externalId")', function() {
+      // uncomment below and update the code to test the property externalId
+      //var instance = new TestitApiClient.WorkItemModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property namespace (base name: "namespace")', function() {
+      // uncomment below and update the code to test the property namespace
+      //var instance = new TestitApiClient.WorkItemModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property mustBeApproved (base name: "mustBeApproved")', function() {
+      // uncomment below and update the code to test the property mustBeApproved
       //var instance = new TestitApiClient.WorkItemModel();
       //expect(instance).to.be();
     });

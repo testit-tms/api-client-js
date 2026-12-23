@@ -12,8 +12,8 @@ docs/AIServiceModelApiResultReply.md
 docs/ActionUpdate.md
 docs/ApiExternalServiceCategory.md
 docs/AssignAttachmentApiModel.md
-docs/AssignAutoTestCaseIdApiModel.md
 docs/AssignIterationApiModel.md
+docs/AssignRelatedTestCaseIdApiModel.md
 docs/AttachmentApiResult.md
 docs/AttachmentChangeViewModel.md
 docs/AttachmentChangeViewModelArrayChangedFieldViewModel.md
@@ -28,8 +28,8 @@ docs/AutoTestApiResult.md
 docs/AutoTestAverageDurationApiResult.md
 docs/AutoTestBulkDeleteApiModel.md
 docs/AutoTestBulkDeleteApiResult.md
-docs/AutoTestCaseApiModel.md
-docs/AutoTestCaseResult.md
+docs/AutoTestCase.md
+docs/AutoTestCaseModel.md
 docs/AutoTestChangeViewModel.md
 docs/AutoTestChangeViewModelArrayChangedFieldViewModel.md
 docs/AutoTestClassCountApiModel.md
@@ -39,6 +39,7 @@ docs/AutoTestFilterApiModel.md
 docs/AutoTestFilterModel.md
 docs/AutoTestFlakyBulkApiModel.md
 docs/AutoTestIdModel.md
+docs/AutoTestLayerModel.md
 docs/AutoTestModel.md
 docs/AutoTestModelV2GetModel.md
 docs/AutoTestNamespaceApiResult.md
@@ -67,6 +68,7 @@ docs/AutoTestUpdateApiModel.md
 docs/AutoTestWorkItemIdentifierApiResult.md
 docs/AutoTestsApi.md
 docs/AutoTestsExtractionModel.md
+docs/AutoTestsProjectApi.md
 docs/AutotestResultOutcome.md
 docs/AutotestResultReasonFilterModel.md
 docs/AutotestResultReasonShortGetModel.md
@@ -80,6 +82,7 @@ docs/BackgroundJobType.md
 docs/BackgroundJobsApi.md
 docs/BooleanChangedFieldViewModel.md
 docs/BooleanNullableChangedFieldViewModel.md
+docs/CloneTestPlanApiModel.md
 docs/CollectionFilter.md
 docs/CollectionOperator.md
 docs/CompositeFilter.md
@@ -128,7 +131,6 @@ docs/CreateTestRunAndFillByWorkItemsApiModel.md
 docs/CreateTestStatusApiModel.md
 docs/CreateWorkItemApiModel.md
 docs/CreateWorkItemCommentApiModel.md
-docs/CreateWorkItemPreviewsApiModel.md
 docs/CreateWorkflowApiModel.md
 docs/CustomAttributeApiResult.md
 docs/CustomAttributeChangeModel.md
@@ -196,8 +198,6 @@ docs/FieldFilter.md
 docs/Filter.md
 docs/FilterModel.md
 docs/FilterOperator.md
-docs/GenerateWorkItemPreviewsApiModel.md
-docs/GenerateWorkItemPreviewsApiResult.md
 docs/GetAIServiceModelsApiModel.md
 docs/GetExternalFormApiResult.md
 docs/GetExternalIssueSuggestionsApiModel.md
@@ -266,8 +266,6 @@ docs/ParametersApi.md
 docs/ParametersFilterApiModel.md
 docs/PeriodViewModel.md
 docs/PeriodViewModelChangedFieldViewModel.md
-docs/PreviewsIssueLinkApiModel.md
-docs/PreviewsIssueLinkApiResult.md
 docs/ProblemDetails.md
 docs/ProjectApiResult.md
 docs/ProjectAttributeTemplatesApi.md
@@ -305,6 +303,10 @@ docs/ProjectTypeModel.md
 docs/ProjectWorkItemsApi.md
 docs/ProjectsApi.md
 docs/ProjectsFilterModel.md
+docs/RelatedTestCaseApiModel.md
+docs/RelatedTestCaseResult.md
+docs/RelatedWorkItemChangeViewModel.md
+docs/RelatedWorkItemChangeViewModelArrayChangedFieldViewModel.md
 docs/ReplaceProjectExternalServiceApiModel.md
 docs/RequestType.md
 docs/RequestTypeApiModel.md
@@ -354,6 +356,7 @@ docs/TagShortApiResult.md
 docs/TagsApi.md
 docs/TagsExtractionApiModel.md
 docs/TagsFilterApiModel.md
+docs/TestCaseCoverageMode.md
 docs/TestPlanApiResult.md
 docs/TestPlanChangeModel.md
 docs/TestPlanChangedFieldsViewModel.md
@@ -413,7 +416,6 @@ docs/TestPointShortApiResult.md
 docs/TestPointShortModel.md
 docs/TestPointShortResponseModel.md
 docs/TestPointStatus.md
-docs/TestPointWithLastResultResponseModel.md
 docs/TestPointsApi.md
 docs/TestPointsExtractionModel.md
 docs/TestResultApiResult.md
@@ -468,6 +470,7 @@ docs/TestStatusModel.md
 docs/TestStatusShortApiResult.md
 docs/TestStatusType.md
 docs/TestStatusesApi.md
+docs/TestStrategy.md
 docs/TestSuiteApiResult.md
 docs/TestSuiteChangeViewModel.md
 docs/TestSuiteChangeViewModelChangedFieldViewModel.md
@@ -557,8 +560,6 @@ docs/WorkItemMovePostModel.md
 docs/WorkItemParameterKeyApiModel.md
 docs/WorkItemParameterKeyApiResult.md
 docs/WorkItemParameterKeyModel.md
-docs/WorkItemPreviewApiModel.md
-docs/WorkItemPreviewStepApiModel.md
 docs/WorkItemPriority.md
 docs/WorkItemPriorityApiModel.md
 docs/WorkItemPriorityModel.md
@@ -604,6 +605,7 @@ package.json
 src/ApiClient.js
 src/api/AttachmentsApi.js
 src/api/AutoTestsApi.js
+src/api/AutoTestsProjectApi.js
 src/api/BackgroundJobsApi.js
 src/api/ConfigurationParametersApi.js
 src/api/ConfigurationsApi.js
@@ -647,8 +649,8 @@ src/model/AIServiceModelApiResultReply.js
 src/model/ActionUpdate.js
 src/model/ApiExternalServiceCategory.js
 src/model/AssignAttachmentApiModel.js
-src/model/AssignAutoTestCaseIdApiModel.js
 src/model/AssignIterationApiModel.js
+src/model/AssignRelatedTestCaseIdApiModel.js
 src/model/AttachmentApiResult.js
 src/model/AttachmentChangeViewModel.js
 src/model/AttachmentChangeViewModelArrayChangedFieldViewModel.js
@@ -662,8 +664,8 @@ src/model/AutoTestApiResult.js
 src/model/AutoTestAverageDurationApiResult.js
 src/model/AutoTestBulkDeleteApiModel.js
 src/model/AutoTestBulkDeleteApiResult.js
-src/model/AutoTestCaseApiModel.js
-src/model/AutoTestCaseResult.js
+src/model/AutoTestCase.js
+src/model/AutoTestCaseModel.js
 src/model/AutoTestChangeViewModel.js
 src/model/AutoTestChangeViewModelArrayChangedFieldViewModel.js
 src/model/AutoTestClassCountApiModel.js
@@ -673,6 +675,7 @@ src/model/AutoTestFilterApiModel.js
 src/model/AutoTestFilterModel.js
 src/model/AutoTestFlakyBulkApiModel.js
 src/model/AutoTestIdModel.js
+src/model/AutoTestLayerModel.js
 src/model/AutoTestModel.js
 src/model/AutoTestModelV2GetModel.js
 src/model/AutoTestNamespaceApiResult.js
@@ -712,6 +715,7 @@ src/model/BackgroundJobState.js
 src/model/BackgroundJobType.js
 src/model/BooleanChangedFieldViewModel.js
 src/model/BooleanNullableChangedFieldViewModel.js
+src/model/CloneTestPlanApiModel.js
 src/model/CollectionFilter.js
 src/model/CollectionOperator.js
 src/model/CompositeFilter.js
@@ -758,7 +762,6 @@ src/model/CreateTestRunAndFillByWorkItemsApiModel.js
 src/model/CreateTestStatusApiModel.js
 src/model/CreateWorkItemApiModel.js
 src/model/CreateWorkItemCommentApiModel.js
-src/model/CreateWorkItemPreviewsApiModel.js
 src/model/CreateWorkflowApiModel.js
 src/model/CustomAttributeApiResult.js
 src/model/CustomAttributeChangeModel.js
@@ -823,8 +826,6 @@ src/model/FieldFilter.js
 src/model/Filter.js
 src/model/FilterModel.js
 src/model/FilterOperator.js
-src/model/GenerateWorkItemPreviewsApiModel.js
-src/model/GenerateWorkItemPreviewsApiResult.js
 src/model/GetAIServiceModelsApiModel.js
 src/model/GetExternalFormApiResult.js
 src/model/GetExternalIssueSuggestionsApiModel.js
@@ -890,8 +891,6 @@ src/model/ParameterShortModel.js
 src/model/ParametersFilterApiModel.js
 src/model/PeriodViewModel.js
 src/model/PeriodViewModelChangedFieldViewModel.js
-src/model/PreviewsIssueLinkApiModel.js
-src/model/PreviewsIssueLinkApiResult.js
 src/model/ProblemDetails.js
 src/model/ProjectApiResult.js
 src/model/ProjectAttributesFilterModel.js
@@ -919,6 +918,10 @@ src/model/ProjectTestPlansFilterModel.js
 src/model/ProjectType.js
 src/model/ProjectTypeModel.js
 src/model/ProjectsFilterModel.js
+src/model/RelatedTestCaseApiModel.js
+src/model/RelatedTestCaseResult.js
+src/model/RelatedWorkItemChangeViewModel.js
+src/model/RelatedWorkItemChangeViewModelArrayChangedFieldViewModel.js
 src/model/ReplaceProjectExternalServiceApiModel.js
 src/model/RequestType.js
 src/model/RequestTypeApiModel.js
@@ -966,6 +969,7 @@ src/model/TagModel.js
 src/model/TagShortApiResult.js
 src/model/TagsExtractionApiModel.js
 src/model/TagsFilterApiModel.js
+src/model/TestCaseCoverageMode.js
 src/model/TestPlanApiResult.js
 src/model/TestPlanChangeModel.js
 src/model/TestPlanChangedFieldsViewModel.js
@@ -1024,7 +1028,6 @@ src/model/TestPointShortApiResult.js
 src/model/TestPointShortModel.js
 src/model/TestPointShortResponseModel.js
 src/model/TestPointStatus.js
-src/model/TestPointWithLastResultResponseModel.js
 src/model/TestPointsExtractionModel.js
 src/model/TestResultApiResult.js
 src/model/TestResultChangeViewModel.js
@@ -1075,6 +1078,7 @@ src/model/TestStatusApiType.js
 src/model/TestStatusModel.js
 src/model/TestStatusShortApiResult.js
 src/model/TestStatusType.js
+src/model/TestStrategy.js
 src/model/TestSuiteApiResult.js
 src/model/TestSuiteChangeViewModel.js
 src/model/TestSuiteChangeViewModelChangedFieldViewModel.js
@@ -1160,8 +1164,6 @@ src/model/WorkItemMovePostModel.js
 src/model/WorkItemParameterKeyApiModel.js
 src/model/WorkItemParameterKeyApiResult.js
 src/model/WorkItemParameterKeyModel.js
-src/model/WorkItemPreviewApiModel.js
-src/model/WorkItemPreviewStepApiModel.js
 src/model/WorkItemPriority.js
 src/model/WorkItemPriorityApiModel.js
 src/model/WorkItemPriorityModel.js
@@ -1200,6 +1202,7 @@ src/model/WorkflowStatusApiModel.js
 src/model/WorkflowStatusApiResult.js
 test/api/AttachmentsApi.spec.js
 test/api/AutoTestsApi.spec.js
+test/api/AutoTestsProjectApi.spec.js
 test/api/BackgroundJobsApi.spec.js
 test/api/ConfigurationParametersApi.spec.js
 test/api/ConfigurationsApi.spec.js
@@ -1242,8 +1245,8 @@ test/model/AIServiceModelApiResultReply.spec.js
 test/model/ActionUpdate.spec.js
 test/model/ApiExternalServiceCategory.spec.js
 test/model/AssignAttachmentApiModel.spec.js
-test/model/AssignAutoTestCaseIdApiModel.spec.js
 test/model/AssignIterationApiModel.spec.js
+test/model/AssignRelatedTestCaseIdApiModel.spec.js
 test/model/AttachmentApiResult.spec.js
 test/model/AttachmentChangeViewModel.spec.js
 test/model/AttachmentChangeViewModelArrayChangedFieldViewModel.spec.js
@@ -1257,8 +1260,8 @@ test/model/AutoTestApiResult.spec.js
 test/model/AutoTestAverageDurationApiResult.spec.js
 test/model/AutoTestBulkDeleteApiModel.spec.js
 test/model/AutoTestBulkDeleteApiResult.spec.js
-test/model/AutoTestCaseApiModel.spec.js
-test/model/AutoTestCaseResult.spec.js
+test/model/AutoTestCase.spec.js
+test/model/AutoTestCaseModel.spec.js
 test/model/AutoTestChangeViewModel.spec.js
 test/model/AutoTestChangeViewModelArrayChangedFieldViewModel.spec.js
 test/model/AutoTestClassCountApiModel.spec.js
@@ -1268,6 +1271,7 @@ test/model/AutoTestFilterApiModel.spec.js
 test/model/AutoTestFilterModel.spec.js
 test/model/AutoTestFlakyBulkApiModel.spec.js
 test/model/AutoTestIdModel.spec.js
+test/model/AutoTestLayerModel.spec.js
 test/model/AutoTestModel.spec.js
 test/model/AutoTestModelV2GetModel.spec.js
 test/model/AutoTestNamespaceApiResult.spec.js
@@ -1307,6 +1311,7 @@ test/model/BackgroundJobState.spec.js
 test/model/BackgroundJobType.spec.js
 test/model/BooleanChangedFieldViewModel.spec.js
 test/model/BooleanNullableChangedFieldViewModel.spec.js
+test/model/CloneTestPlanApiModel.spec.js
 test/model/CollectionFilter.spec.js
 test/model/CollectionOperator.spec.js
 test/model/CompositeFilter.spec.js
@@ -1353,7 +1358,6 @@ test/model/CreateTestRunAndFillByWorkItemsApiModel.spec.js
 test/model/CreateTestStatusApiModel.spec.js
 test/model/CreateWorkItemApiModel.spec.js
 test/model/CreateWorkItemCommentApiModel.spec.js
-test/model/CreateWorkItemPreviewsApiModel.spec.js
 test/model/CreateWorkflowApiModel.spec.js
 test/model/CustomAttributeApiResult.spec.js
 test/model/CustomAttributeChangeModel.spec.js
@@ -1418,8 +1422,6 @@ test/model/FieldFilter.spec.js
 test/model/Filter.spec.js
 test/model/FilterModel.spec.js
 test/model/FilterOperator.spec.js
-test/model/GenerateWorkItemPreviewsApiModel.spec.js
-test/model/GenerateWorkItemPreviewsApiResult.spec.js
 test/model/GetAIServiceModelsApiModel.spec.js
 test/model/GetExternalFormApiResult.spec.js
 test/model/GetExternalIssueSuggestionsApiModel.spec.js
@@ -1485,8 +1487,6 @@ test/model/ParameterShortModel.spec.js
 test/model/ParametersFilterApiModel.spec.js
 test/model/PeriodViewModel.spec.js
 test/model/PeriodViewModelChangedFieldViewModel.spec.js
-test/model/PreviewsIssueLinkApiModel.spec.js
-test/model/PreviewsIssueLinkApiResult.spec.js
 test/model/ProblemDetails.spec.js
 test/model/ProjectApiResult.spec.js
 test/model/ProjectAttributesFilterModel.spec.js
@@ -1514,6 +1514,10 @@ test/model/ProjectTestPlansFilterModel.spec.js
 test/model/ProjectType.spec.js
 test/model/ProjectTypeModel.spec.js
 test/model/ProjectsFilterModel.spec.js
+test/model/RelatedTestCaseApiModel.spec.js
+test/model/RelatedTestCaseResult.spec.js
+test/model/RelatedWorkItemChangeViewModel.spec.js
+test/model/RelatedWorkItemChangeViewModelArrayChangedFieldViewModel.spec.js
 test/model/ReplaceProjectExternalServiceApiModel.spec.js
 test/model/RequestType.spec.js
 test/model/RequestTypeApiModel.spec.js
@@ -1561,6 +1565,7 @@ test/model/TagModel.spec.js
 test/model/TagShortApiResult.spec.js
 test/model/TagsExtractionApiModel.spec.js
 test/model/TagsFilterApiModel.spec.js
+test/model/TestCaseCoverageMode.spec.js
 test/model/TestPlanApiResult.spec.js
 test/model/TestPlanChangeModel.spec.js
 test/model/TestPlanChangedFieldsViewModel.spec.js
@@ -1619,7 +1624,6 @@ test/model/TestPointShortApiResult.spec.js
 test/model/TestPointShortModel.spec.js
 test/model/TestPointShortResponseModel.spec.js
 test/model/TestPointStatus.spec.js
-test/model/TestPointWithLastResultResponseModel.spec.js
 test/model/TestPointsExtractionModel.spec.js
 test/model/TestResultApiResult.spec.js
 test/model/TestResultChangeViewModel.spec.js
@@ -1670,6 +1674,7 @@ test/model/TestStatusApiType.spec.js
 test/model/TestStatusModel.spec.js
 test/model/TestStatusShortApiResult.spec.js
 test/model/TestStatusType.spec.js
+test/model/TestStrategy.spec.js
 test/model/TestSuiteApiResult.spec.js
 test/model/TestSuiteChangeViewModel.spec.js
 test/model/TestSuiteChangeViewModelChangedFieldViewModel.spec.js
@@ -1755,8 +1760,6 @@ test/model/WorkItemMovePostModel.spec.js
 test/model/WorkItemParameterKeyApiModel.spec.js
 test/model/WorkItemParameterKeyApiResult.spec.js
 test/model/WorkItemParameterKeyModel.spec.js
-test/model/WorkItemPreviewApiModel.spec.js
-test/model/WorkItemPreviewStepApiModel.spec.js
 test/model/WorkItemPriority.spec.js
 test/model/WorkItemPriorityApiModel.spec.js
 test/model/WorkItemPriorityModel.spec.js

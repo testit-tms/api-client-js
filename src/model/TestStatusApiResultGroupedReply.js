@@ -17,7 +17,7 @@ import TestStatusApiResultGroup from './TestStatusApiResultGroup';
 /**
  * The TestStatusApiResultGroupedReply model module.
  * @module model/TestStatusApiResultGroupedReply
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestStatusApiResultGroupedReply {
     /**

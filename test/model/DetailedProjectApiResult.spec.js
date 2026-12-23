@@ -168,6 +168,18 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property testStrategy (base name: "testStrategy")', function() {
+      // uncomment below and update the code to test the property testStrategy
+      //var instance = new TestitApiClient.DetailedProjectApiResult();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property testCaseCoverageMode (base name: "testCaseCoverageMode")', function() {
+      // uncomment below and update the code to test the property testCaseCoverageMode
+      //var instance = new TestitApiClient.DetailedProjectApiResult();
+      //expect(instance).to.be();
+    });
+
   });
 
 }));

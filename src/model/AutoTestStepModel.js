@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AutoTestStepModel model module.
  * @module model/AutoTestStepModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AutoTestStepModel {
     /**

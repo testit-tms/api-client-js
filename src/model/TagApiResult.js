@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TagApiResult model module.
  * @module model/TagApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TagApiResult {
     /**

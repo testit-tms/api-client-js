@@ -16,6 +16,7 @@ Name | Type | Description | Notes
 **attributes** | **{String: [String]}** | Custom attributes of work item | [optional] 
 **isDeleted** | **Boolean** | Is result must consist of only actual/deleted work items | [optional] 
 **sectionIds** | **[String]** | Collection of section identifiers | [optional] 
+**namespaceIds** | **[String]** | Collection of namespace identifiers | [optional] 
 **createdByIds** | **[String]** | Collection of identifiers of users who created work item | [optional] 
 **modifiedByIds** | **[String]** | Collection of identifiers of users who applied last modification to work item | [optional] 
 **states** | [**[WorkItemStates]**](WorkItemStates.md) | Collection of states of work item | [optional] 
@@ -33,5 +34,8 @@ Name | Type | Description | Notes
 **workItemVersionIds** | **[String]** | Collection of identifiers work items versions. | [optional] 
 **links** | [**WorkItemLinkFilterModel**](WorkItemLinkFilterModel.md) | Specifies a work item filter by its links | [optional] 
 **externalMetadata** | [**WorkItemExternalMetadataFilterModel**](WorkItemExternalMetadataFilterModel.md) | Specifies work item filter by its external metadata | [optional] 
+**externalId** | **String** | External identifier of the work item | [optional] 
+**parameterNames** | **[String]** | Collection of work item parameter names to search for | [optional] 
+**inquiryFilter** | [**IFilter**](IFilter.md) | Inquiry filter over work item | [optional] 
 
 
