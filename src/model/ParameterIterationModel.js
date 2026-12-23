@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ParameterIterationModel model module.
  * @module model/ParameterIterationModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ParameterIterationModel {
     /**

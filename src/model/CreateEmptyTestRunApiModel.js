@@ -18,7 +18,7 @@ import CreateLinkApiModel from './CreateLinkApiModel';
 /**
  * The CreateEmptyTestRunApiModel model module.
  * @module model/CreateEmptyTestRunApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class CreateEmptyTestRunApiModel {
     /**

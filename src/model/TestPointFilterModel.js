@@ -21,7 +21,7 @@ import WorkItemSourceTypeModel from './WorkItemSourceTypeModel';
 /**
  * The TestPointFilterModel model module.
  * @module model/TestPointFilterModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPointFilterModel {
     /**

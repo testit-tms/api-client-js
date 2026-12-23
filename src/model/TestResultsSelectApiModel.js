@@ -18,7 +18,7 @@ import TestResultsFilterApiModel from './TestResultsFilterApiModel';
 /**
  * The TestResultsSelectApiModel model module.
  * @module model/TestResultsSelectApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestResultsSelectApiModel {
     /**

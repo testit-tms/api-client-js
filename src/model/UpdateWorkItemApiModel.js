@@ -14,7 +14,9 @@
 import ApiClient from '../ApiClient';
 import AssignAttachmentApiModel from './AssignAttachmentApiModel';
 import AssignIterationApiModel from './AssignIterationApiModel';
+import AssignRelatedTestCaseIdApiModel from './AssignRelatedTestCaseIdApiModel';
 import AutoTestIdModel from './AutoTestIdModel';
+import LayerSource from './LayerSource';
 import TagModel from './TagModel';
 import UpdateLinkApiModel from './UpdateLinkApiModel';
 import UpdateStepApiModel from './UpdateStepApiModel';
@@ -25,7 +27,7 @@ import WorkItemStateApiModel from './WorkItemStateApiModel';
 /**
  * The UpdateWorkItemApiModel model module.
  * @module model/UpdateWorkItemApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class UpdateWorkItemApiModel {
     /**
@@ -110,6 +112,9 @@ class UpdateWorkItemApiModel {
             if (data.hasOwnProperty('autoTests')) {
                 obj['autoTests'] = ApiClient.convertToType(data['autoTests'], [AutoTestIdModel]);
             }
+            if (data.hasOwnProperty('relatedWorkItems')) {
+                obj['relatedWorkItems'] = ApiClient.convertToType(data['relatedWorkItems'], [AssignRelatedTestCaseIdApiModel]);
+            }
             if (data.hasOwnProperty('attachments')) {
                 obj['attachments'] = ApiClient.convertToType(data['attachments'], [AssignAttachmentApiModel]);
             }
@@ -118,6 +123,15 @@ class UpdateWorkItemApiModel {
             }
             if (data.hasOwnProperty('parameters')) {
                 obj['parameters'] = ApiClient.convertToType(data['parameters'], [WorkItemParameterKeyApiModel]);
+            }
+            if (data.hasOwnProperty('layerName')) {
+                obj['layerName'] = ApiClient.convertToType(data['layerName'], 'String');
+            }
+            if (data.hasOwnProperty('layerSource')) {
+                obj['layerSource'] = ApiClient.convertToType(data['layerSource'], LayerSource);
+            }
+            if (data.hasOwnProperty('resetLayer')) {
+                obj['resetLayer'] = ApiClient.convertToType(data['resetLayer'], 'Boolean');
             }
         }
         return obj;
@@ -211,6 +225,16 @@ class UpdateWorkItemApiModel {
                 AutoTestIdModel.validateJSON(item);
             };
         }
+        if (data['relatedWorkItems']) { // data not null
+            // ensure the json data is an array
+            if (!Array.isArray(data['relatedWorkItems'])) {
+                throw new Error("Expected the field `relatedWorkItems` to be an array in the JSON data but got " + data['relatedWorkItems']);
+            }
+            // validate the optional field `relatedWorkItems` (array)
+            for (const item of data['relatedWorkItems']) {
+                AssignRelatedTestCaseIdApiModel.validateJSON(item);
+            };
+        }
         if (data['attachments']) { // data not null
             // ensure the json data is an array
             if (!Array.isArray(data['attachments'])) {
@@ -240,6 +264,10 @@ class UpdateWorkItemApiModel {
             for (const item of data['parameters']) {
                 WorkItemParameterKeyApiModel.validateJSON(item);
             };
+        }
+        // ensure the json data is a string
+        if (data['layerName'] && !(typeof data['layerName'] === 'string' || data['layerName'] instanceof String)) {
+            throw new Error("Expected the field `layerName` to be a primitive type in the JSON string but got " + data['layerName']);
         }
 
         return true;
@@ -335,6 +363,12 @@ UpdateWorkItemApiModel.prototype['iterations'] = undefined;
 UpdateWorkItemApiModel.prototype['autoTests'] = undefined;
 
 /**
+ * Set of related test cases linked to the work item. If the current work item is manual test case, the field contains related auto test cases. If the current work item is auto test case, the field is ignored.
+ * @member {Array.<module:model/AssignRelatedTestCaseIdApiModel>} relatedWorkItems
+ */
+UpdateWorkItemApiModel.prototype['relatedWorkItems'] = undefined;
+
+/**
  * Set of files attached to the work item
  * @member {Array.<module:model/AssignAttachmentApiModel>} attachments
  */
@@ -351,6 +385,24 @@ UpdateWorkItemApiModel.prototype['links'] = undefined;
  * @member {Array.<module:model/WorkItemParameterKeyApiModel>} parameters
  */
 UpdateWorkItemApiModel.prototype['parameters'] = undefined;
+
+/**
+ * Name of test pyramid layer associated with the work item
+ * @member {String} layerName
+ */
+UpdateWorkItemApiModel.prototype['layerName'] = undefined;
+
+/**
+ * Source of test pyramid layer associated with the work item
+ * @member {module:model/LayerSource} layerSource
+ */
+UpdateWorkItemApiModel.prototype['layerSource'] = undefined;
+
+/**
+ * Reset current test pyramid layer associated with the work item and re-evaluates it
+ * @member {Boolean} resetLayer
+ */
+UpdateWorkItemApiModel.prototype['resetLayer'] = undefined;
 
 
 

@@ -144,6 +144,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property relatedWorkItems (base name: "relatedWorkItems")', function() {
+      // uncomment below and update the code to test the property relatedWorkItems
+      //var instance = new TestitApiClient.CreateWorkItemApiModel();
+      //expect(instance).to.be();
+    });
+
     it('should have the property attachments (base name: "attachments")', function() {
       // uncomment below and update the code to test the property attachments
       //var instance = new TestitApiClient.CreateWorkItemApiModel();

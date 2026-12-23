@@ -19,6 +19,8 @@ Name | Type | Description | Notes
 **state** | [**WorkItemStateApiModel**](WorkItemStateApiModel.md) | State of the work item | 
 **priority** | [**WorkItemPriorityApiModel**](WorkItemPriorityApiModel.md) | Priority level of the work item | 
 **isAutomated** | **Boolean** |  | 
+**mustBeApproved** | **Boolean** | Indicates whether the work item has related manual tests with changes awaiting approval. Computed for auto test cases only; null for other work item types. | [optional] 
+**externalId** | **String** | External identifier of the work item from external systems | [optional] 
 **attributes** | **{String: Object}** | Set of custom attributes associated with the work item | 
 **tags** | [**[TagModel]**](TagModel.md) | Set of tags applied to the work item | 
 **sectionPreconditionSteps** | [**[StepModel]**](StepModel.md) | Set of section precondition steps that need to be executed before starting the work item steps | 
@@ -28,6 +30,8 @@ Name | Type | Description | Notes
 **postconditionSteps** | [**[StepModel]**](StepModel.md) | Set of postcondition steps that are executed after completing the main steps | 
 **iterations** | [**[IterationModel]**](IterationModel.md) | Associated iterations linked to the work item | 
 **autoTests** | [**[AutoTestModel]**](AutoTestModel.md) | Automated tests associated with the work item | 
+**relatedWorkItems** | [**[RelatedTestCaseApiModel]**](RelatedTestCaseApiModel.md) | Set of related test cases linked to the work item. If the current work item is manual test case, the field contains related auto test cases. If the current work item is auto test case, the field contains related manual test cases. | 
+**layer** | [**WorkItemLayerApiResult**](WorkItemLayerApiResult.md) | Test pyramid layer of the work item | [optional] 
 **attachments** | [**[AttachmentModel]**](AttachmentModel.md) | Files attached to the work item | 
 **links** | [**[LinkModel]**](LinkModel.md) | Set of links related to the work item | 
 **externalIssues** | [**[ExternalIssueApiResult]**](ExternalIssueApiResult.md) | Set of external issues related to the work item | 
@@ -37,5 +41,6 @@ Name | Type | Description | Notes
 **modifiedDate** | **Date** | Modification date of the work item | [optional] 
 **modifiedById** | **String** | Unique identifier of the work item modifier | [optional] 
 **isDeleted** | **Boolean** | Indicates whether the work item is marked as deleted | 
+**namespace** | **String** | Full namespace of the work item | [optional] 
 
 

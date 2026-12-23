@@ -17,6 +17,7 @@ import AutoTestModel from './AutoTestModel';
 import ExternalIssueModel from './ExternalIssueModel';
 import IterationModel from './IterationModel';
 import LinkModel from './LinkModel';
+import RelatedTestCaseResult from './RelatedTestCaseResult';
 import StepModel from './StepModel';
 import TagModel from './TagModel';
 import WorkItemParameterKeyModel from './WorkItemParameterKeyModel';
@@ -28,7 +29,7 @@ import WorkItemTypeModel from './WorkItemTypeModel';
 /**
  * The WorkItemModel model module.
  * @module model/WorkItemModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemModel {
     /**
@@ -130,6 +131,9 @@ class WorkItemModel {
             if (data.hasOwnProperty('autoTests')) {
                 obj['autoTests'] = ApiClient.convertToType(data['autoTests'], [AutoTestModel]);
             }
+            if (data.hasOwnProperty('relatedWorkItems')) {
+                obj['relatedWorkItems'] = ApiClient.convertToType(data['relatedWorkItems'], [RelatedTestCaseResult]);
+            }
             if (data.hasOwnProperty('attachments')) {
                 obj['attachments'] = ApiClient.convertToType(data['attachments'], [AttachmentModel]);
             }
@@ -165,6 +169,15 @@ class WorkItemModel {
             }
             if (data.hasOwnProperty('globalId')) {
                 obj['globalId'] = ApiClient.convertToType(data['globalId'], 'Number');
+            }
+            if (data.hasOwnProperty('externalId')) {
+                obj['externalId'] = ApiClient.convertToType(data['externalId'], 'String');
+            }
+            if (data.hasOwnProperty('namespace')) {
+                obj['namespace'] = ApiClient.convertToType(data['namespace'], 'String');
+            }
+            if (data.hasOwnProperty('mustBeApproved')) {
+                obj['mustBeApproved'] = ApiClient.convertToType(data['mustBeApproved'], 'Boolean');
             }
             if (data.hasOwnProperty('id')) {
                 obj['id'] = ApiClient.convertToType(data['id'], 'String');
@@ -242,6 +255,16 @@ class WorkItemModel {
                 AutoTestModel.validateJSON(item);
             };
         }
+        if (data['relatedWorkItems']) { // data not null
+            // ensure the json data is an array
+            if (!Array.isArray(data['relatedWorkItems'])) {
+                throw new Error("Expected the field `relatedWorkItems` to be an array in the JSON data but got " + data['relatedWorkItems']);
+            }
+            // validate the optional field `relatedWorkItems` (array)
+            for (const item of data['relatedWorkItems']) {
+                RelatedTestCaseResult.validateJSON(item);
+            };
+        }
         if (data['attachments']) { // data not null
             // ensure the json data is an array
             if (!Array.isArray(data['attachments'])) {
@@ -309,6 +332,14 @@ class WorkItemModel {
         // ensure the json data is a string
         if (data['modifiedById'] && !(typeof data['modifiedById'] === 'string' || data['modifiedById'] instanceof String)) {
             throw new Error("Expected the field `modifiedById` to be a primitive type in the JSON string but got " + data['modifiedById']);
+        }
+        // ensure the json data is a string
+        if (data['externalId'] && !(typeof data['externalId'] === 'string' || data['externalId'] instanceof String)) {
+            throw new Error("Expected the field `externalId` to be a primitive type in the JSON string but got " + data['externalId']);
+        }
+        // ensure the json data is a string
+        if (data['namespace'] && !(typeof data['namespace'] === 'string' || data['namespace'] instanceof String)) {
+            throw new Error("Expected the field `namespace` to be a primitive type in the JSON string but got " + data['namespace']);
         }
         // ensure the json data is a string
         if (data['id'] && !(typeof data['id'] === 'string' || data['id'] instanceof String)) {
@@ -423,6 +454,11 @@ WorkItemModel.prototype['isAutomated'] = undefined;
 WorkItemModel.prototype['autoTests'] = undefined;
 
 /**
+ * @member {Array.<module:model/RelatedTestCaseResult>} relatedWorkItems
+ */
+WorkItemModel.prototype['relatedWorkItems'] = undefined;
+
+/**
  * @member {Array.<module:model/AttachmentModel>} attachments
  */
 WorkItemModel.prototype['attachments'] = undefined;
@@ -482,6 +518,21 @@ WorkItemModel.prototype['modifiedById'] = undefined;
  * @member {Number} globalId
  */
 WorkItemModel.prototype['globalId'] = undefined;
+
+/**
+ * @member {String} externalId
+ */
+WorkItemModel.prototype['externalId'] = undefined;
+
+/**
+ * @member {String} namespace
+ */
+WorkItemModel.prototype['namespace'] = undefined;
+
+/**
+ * @member {Boolean} mustBeApproved
+ */
+WorkItemModel.prototype['mustBeApproved'] = undefined;
 
 /**
  * @member {String} id

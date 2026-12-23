@@ -18,7 +18,7 @@ import Inquiry from './Inquiry';
 /**
  * The GetExternalIssueSuggestionsApiModel model module.
  * @module model/GetExternalIssueSuggestionsApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class GetExternalIssueSuggestionsApiModel {
     /**

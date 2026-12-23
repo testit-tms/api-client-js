@@ -16,16 +16,17 @@ import ApiClient from '../ApiClient';
 /**
  * The ProjectExternalServiceSettingsApiResult model module.
  * @module model/ProjectExternalServiceSettingsApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ProjectExternalServiceSettingsApiResult {
     /**
      * Constructs a new <code>ProjectExternalServiceSettingsApiResult</code>.
      * @alias module:model/ProjectExternalServiceSettingsApiResult
+     * @param settings {Object} External service settings
      */
-    constructor() { 
+    constructor(settings) { 
         
-        ProjectExternalServiceSettingsApiResult.initialize(this);
+        ProjectExternalServiceSettingsApiResult.initialize(this, settings);
     }
 
     /**
@@ -33,7 +34,8 @@ class ProjectExternalServiceSettingsApiResult {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj) { 
+    static initialize(obj, settings) { 
+        obj['settings'] = settings;
     }
 
     /**
@@ -60,6 +62,12 @@ class ProjectExternalServiceSettingsApiResult {
      * @return {boolean} to indicate whether the JSON data is valid with respect to <code>ProjectExternalServiceSettingsApiResult</code>.
      */
     static validateJSON(data) {
+        // check to make sure all required properties are present in the JSON string
+        for (const property of ProjectExternalServiceSettingsApiResult.RequiredProperties) {
+            if (!data.hasOwnProperty(property)) {
+                throw new Error("The required field `" + property + "` is not found in the JSON data: " + JSON.stringify(data));
+            }
+        }
 
         return true;
     }
@@ -67,7 +75,7 @@ class ProjectExternalServiceSettingsApiResult {
 
 }
 
-
+ProjectExternalServiceSettingsApiResult.RequiredProperties = ["settings"];
 
 /**
  * External service settings

@@ -18,7 +18,7 @@ import TestPlanStatusModel from './TestPlanStatusModel';
 /**
  * The TestPlanModel model module.
  * @module model/TestPlanModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPlanModel {
     /**
@@ -104,6 +104,12 @@ class TestPlanModel {
             if (data.hasOwnProperty('tags')) {
                 obj['tags'] = ApiClient.convertToType(data['tags'], [TagModel]);
             }
+            if (data.hasOwnProperty('url')) {
+                obj['url'] = ApiClient.convertToType(data['url'], 'String');
+            }
+            if (data.hasOwnProperty('bindDefectsToExternalIssueEnabled')) {
+                obj['bindDefectsToExternalIssueEnabled'] = ApiClient.convertToType(data['bindDefectsToExternalIssueEnabled'], 'Boolean');
+            }
             if (data.hasOwnProperty('name')) {
                 obj['name'] = ApiClient.convertToType(data['name'], 'String');
             }
@@ -172,6 +178,10 @@ class TestPlanModel {
             for (const item of data['tags']) {
                 TagModel.validateJSON(item);
             };
+        }
+        // ensure the json data is a string
+        if (data['url'] && !(typeof data['url'] === 'string' || data['url'] instanceof String)) {
+            throw new Error("Expected the field `url` to be a primitive type in the JSON string but got " + data['url']);
         }
         // ensure the json data is a string
         if (data['name'] && !(typeof data['name'] === 'string' || data['name'] instanceof String)) {
@@ -269,6 +279,17 @@ TestPlanModel.prototype['lockedById'] = undefined;
  * @member {Array.<module:model/TagModel>} tags
  */
 TestPlanModel.prototype['tags'] = undefined;
+
+/**
+ * @member {String} url
+ */
+TestPlanModel.prototype['url'] = undefined;
+
+/**
+ * Null does not change the setting, false disables the linking
+ * @member {Boolean} bindDefectsToExternalIssueEnabled
+ */
+TestPlanModel.prototype['bindDefectsToExternalIssueEnabled'] = undefined;
 
 /**
  * @member {String} name

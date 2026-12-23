@@ -18,7 +18,7 @@ import TestPlanStatusModel from './TestPlanStatusModel';
 /**
  * The ProjectTestPlansFilterModel model module.
  * @module model/ProjectTestPlansFilterModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ProjectTestPlansFilterModel {
     /**

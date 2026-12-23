@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The SectionMoveModel model module.
  * @module model/SectionMoveModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class SectionMoveModel {
     /**

@@ -16,16 +16,18 @@ import ApiClient from '../ApiClient';
 /**
  * The CustomAttributeChangeModel model module.
  * @module model/CustomAttributeChangeModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class CustomAttributeChangeModel {
     /**
      * Constructs a new <code>CustomAttributeChangeModel</code>.
      * @alias module:model/CustomAttributeChangeModel
+     * @param oldValue {Object} 
+     * @param newValue {Object} 
      */
-    constructor() { 
+    constructor(oldValue, newValue) { 
         
-        CustomAttributeChangeModel.initialize(this);
+        CustomAttributeChangeModel.initialize(this, oldValue, newValue);
     }
 
     /**
@@ -33,7 +35,9 @@ class CustomAttributeChangeModel {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj) { 
+    static initialize(obj, oldValue, newValue) { 
+        obj['oldValue'] = oldValue;
+        obj['newValue'] = newValue;
     }
 
     /**
@@ -72,6 +76,12 @@ class CustomAttributeChangeModel {
      * @return {boolean} to indicate whether the JSON data is valid with respect to <code>CustomAttributeChangeModel</code>.
      */
     static validateJSON(data) {
+        // check to make sure all required properties are present in the JSON string
+        for (const property of CustomAttributeChangeModel.RequiredProperties) {
+            if (!data.hasOwnProperty(property)) {
+                throw new Error("The required field `" + property + "` is not found in the JSON data: " + JSON.stringify(data));
+            }
+        }
         // ensure the json data is a string
         if (data['type'] && !(typeof data['type'] === 'string' || data['type'] instanceof String)) {
             throw new Error("Expected the field `type` to be a primitive type in the JSON string but got " + data['type']);
@@ -91,7 +101,7 @@ class CustomAttributeChangeModel {
 
 }
 
-
+CustomAttributeChangeModel.RequiredProperties = ["oldValue", "newValue"];
 
 /**
  * @member {String} type

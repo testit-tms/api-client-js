@@ -17,7 +17,7 @@ import LinkType from './LinkType';
 /**
  * The CreateLinkApiModel model module.
  * @module model/CreateLinkApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class CreateLinkApiModel {
     /**

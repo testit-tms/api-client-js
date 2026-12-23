@@ -48,26 +48,6 @@
   }
 
   describe('TestPlansApi', function() {
-    describe('addTestPointsWithSections', function() {
-      it('should call addTestPointsWithSections successfully', function(done) {
-        //uncomment below and update the code to test addTestPointsWithSections
-        //instance.addTestPointsWithSections(function(error) {
-        //  if (error) throw error;
-        //expect().to.be();
-        //});
-        done();
-      });
-    });
-    describe('addWorkItemsWithSections', function() {
-      it('should call addWorkItemsWithSections successfully', function(done) {
-        //uncomment below and update the code to test addWorkItemsWithSections
-        //instance.addWorkItemsWithSections(function(error) {
-        //  if (error) throw error;
-        //expect().to.be();
-        //});
-        done();
-      });
-    });
     describe('apiV2TestPlansIdAnalyticsGet', function() {
       it('should call apiV2TestPlansIdAnalyticsGet successfully', function(done) {
         //uncomment below and update the code to test apiV2TestPlansIdAnalyticsGet
@@ -152,16 +132,6 @@
       it('should call apiV2TestPlansIdSummariesGet successfully', function(done) {
         //uncomment below and update the code to test apiV2TestPlansIdSummariesGet
         //instance.apiV2TestPlansIdSummariesGet(function(error) {
-        //  if (error) throw error;
-        //expect().to.be();
-        //});
-        done();
-      });
-    });
-    describe('apiV2TestPlansIdTestPointsLastResultsGet', function() {
-      it('should call apiV2TestPlansIdTestPointsLastResultsGet successfully', function(done) {
-        //uncomment below and update the code to test apiV2TestPlansIdTestPointsLastResultsGet
-        //instance.apiV2TestPlansIdTestPointsLastResultsGet(function(error) {
         //  if (error) throw error;
         //expect().to.be();
         //});

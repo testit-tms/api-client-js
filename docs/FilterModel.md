@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 **modifiedById** | **String** |  | [optional] 
 **data** | [**WorkItemSearchQueryModel**](WorkItemSearchQueryModel.md) |  | [optional] 
 **projectId** | **String** |  | 
-**fieldsToShow** | **Object** |  | [optional] 
+**fieldsToShow** | **Object** |  | 
 **name** | **String** |  | 
 **id** | **String** | Unique ID of the entity | 
 **isDeleted** | **Boolean** | Indicates if the entity is deleted | 

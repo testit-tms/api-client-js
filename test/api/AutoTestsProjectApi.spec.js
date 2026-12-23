@@ -28,7 +28,7 @@
   var instance;
 
   beforeEach(function() {
-    instance = new TestitApiClient.WorkItemPreviewStepApiModel();
+    instance = new TestitApiClient.AutoTestsProjectApi();
   });
 
   var getProperty = function(object, getter, property) {
@@ -47,31 +47,17 @@
       object[property] = value;
   }
 
-  describe('WorkItemPreviewStepApiModel', function() {
-    it('should create an instance of WorkItemPreviewStepApiModel', function() {
-      // uncomment below and update the code to test WorkItemPreviewStepApiModel
-      //var instance = new TestitApiClient.WorkItemPreviewStepApiModel();
-      //expect(instance).to.be.a(TestitApiClient.WorkItemPreviewStepApiModel);
+  describe('AutoTestsProjectApi', function() {
+    describe('apiV2ProjectsProjectIdAutoTestsImportPost', function() {
+      it('should call apiV2ProjectsProjectIdAutoTestsImportPost successfully', function(done) {
+        //uncomment below and update the code to test apiV2ProjectsProjectIdAutoTestsImportPost
+        //instance.apiV2ProjectsProjectIdAutoTestsImportPost(function(error) {
+        //  if (error) throw error;
+        //expect().to.be();
+        //});
+        done();
+      });
     });
-
-    it('should have the property number (base name: "number")', function() {
-      // uncomment below and update the code to test the property number
-      //var instance = new TestitApiClient.WorkItemPreviewStepApiModel();
-      //expect(instance).to.be();
-    });
-
-    it('should have the property action (base name: "action")', function() {
-      // uncomment below and update the code to test the property action
-      //var instance = new TestitApiClient.WorkItemPreviewStepApiModel();
-      //expect(instance).to.be();
-    });
-
-    it('should have the property expected (base name: "expected")', function() {
-      // uncomment below and update the code to test the property expected
-      //var instance = new TestitApiClient.WorkItemPreviewStepApiModel();
-      //expect(instance).to.be();
-    });
-
   });
 
 }));

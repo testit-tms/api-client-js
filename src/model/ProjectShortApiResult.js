@@ -17,7 +17,7 @@ import ProjectType from './ProjectType';
 /**
  * The ProjectShortApiResult model module.
  * @module model/ProjectShortApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ProjectShortApiResult {
     /**

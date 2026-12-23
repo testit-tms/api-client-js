@@ -17,7 +17,7 @@ import PeriodViewModel from './PeriodViewModel';
 /**
  * The PeriodViewModelChangedFieldViewModel model module.
  * @module model/PeriodViewModelChangedFieldViewModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class PeriodViewModelChangedFieldViewModel {
     /**

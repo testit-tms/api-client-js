@@ -36,7 +36,7 @@ import ValidationProblemDetails from '../model/ValidationProblemDetails';
 /**
 * Projects service.
 * @module api/ProjectsApi
-* @version 7.2.7
+* @version 7.2.8
 */
 export default class ProjectsApi {
 

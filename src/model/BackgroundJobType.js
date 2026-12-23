@@ -159,6 +159,27 @@ export default class BackgroundJobType {
         "ImportAutoTestsReport" = "ImportAutoTestsReport";
 
     
+        /**
+         * value: "AnalyzeAutoTestLayers"
+         * @const
+         */
+        "AnalyzeAutoTestLayers" = "AnalyzeAutoTestLayers";
+
+    
+        /**
+         * value: "ActualizeWorkItemIterations"
+         * @const
+         */
+        "ActualizeWorkItemIterations" = "ActualizeWorkItemIterations";
+
+    
+        /**
+         * value: "ActualizeWorkItemParameters"
+         * @const
+         */
+        "ActualizeWorkItemParameters" = "ActualizeWorkItemParameters";
+
+    
 
     /**
     * Returns a <code>BackgroundJobType</code> enum value from a Javascript object name.

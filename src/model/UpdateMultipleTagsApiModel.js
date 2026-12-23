@@ -18,7 +18,7 @@ import TagApiModel from './TagApiModel';
 /**
  * The UpdateMultipleTagsApiModel model module.
  * @module model/UpdateMultipleTagsApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class UpdateMultipleTagsApiModel {
     /**

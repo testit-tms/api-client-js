@@ -14,6 +14,7 @@ Name | Type | Description | Notes
 **attributes** | **{String: [String]}** | Custom attributes of work item | [optional] 
 **isDeleted** | **Boolean** | Is result must consist of only actual/deleted work items | [optional] 
 **sectionIds** | **[String]** | Collection of section identifiers | [optional] 
+**namespaceIds** | **[String]** | Collection of namespace identifiers | [optional] 
 **createdByIds** | **[String]** | Collection of identifiers of users who created work item | [optional] 
 **modifiedByIds** | **[String]** | Collection of identifiers of users who applied last modification to work item | [optional] 
 **states** | [**[WorkItemStates]**](WorkItemStates.md) | Collection of states of work item | [optional] 
@@ -32,5 +33,9 @@ Name | Type | Description | Notes
 **links** | [**WorkItemLinkFilterApiModel**](WorkItemLinkFilterApiModel.md) | Specifies a work item filter by its links | [optional] 
 **externalMetadata** | [**WorkItemExternalMetadataFilterApiModel**](WorkItemExternalMetadataFilterApiModel.md) | Specifies work item filter by its external metadata | [optional] 
 **layers** | **[String]** | Specifies auto test case layers to search for | [optional] 
+**layerSources** | [**[LayerSource]**](LayerSource.md) | Specifies list of auto test case layer sources to search for | [optional] 
+**externalId** | **String** | External identifier of the work item | [optional] 
+**parameterNames** | **[String]** | Collection of work item parameter names to search for | [optional] 
+**inquiryFilter** | [**IFilter**](IFilter.md) | Inquiry filter over work item | [optional] 
 
 

@@ -18,7 +18,7 @@ import NotificationTypeModel from './NotificationTypeModel';
 /**
  * The NotificationQueryFilterModel model module.
  * @module model/NotificationQueryFilterModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class NotificationQueryFilterModel {
     /**

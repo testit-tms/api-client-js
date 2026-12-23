@@ -16,17 +16,18 @@ import ApiClient from '../ApiClient';
 /**
  * The WorkItemParameterKeyModel model module.
  * @module model/WorkItemParameterKeyModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemParameterKeyModel {
     /**
      * Constructs a new <code>WorkItemParameterKeyModel</code>.
      * @alias module:model/WorkItemParameterKeyModel
      * @param id {String} 
+     * @param isDeleted {Boolean} Indicates that the parameter is deleted
      */
-    constructor(id) { 
+    constructor(id, isDeleted) { 
         
-        WorkItemParameterKeyModel.initialize(this, id);
+        WorkItemParameterKeyModel.initialize(this, id, isDeleted);
     }
 
     /**
@@ -34,8 +35,9 @@ class WorkItemParameterKeyModel {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj, id) { 
+    static initialize(obj, id, isDeleted) { 
         obj['id'] = id;
+        obj['isDeleted'] = isDeleted;
     }
 
     /**
@@ -51,6 +53,9 @@ class WorkItemParameterKeyModel {
 
             if (data.hasOwnProperty('id')) {
                 obj['id'] = ApiClient.convertToType(data['id'], 'String');
+            }
+            if (data.hasOwnProperty('isDeleted')) {
+                obj['isDeleted'] = ApiClient.convertToType(data['isDeleted'], 'Boolean');
             }
         }
         return obj;
@@ -79,12 +84,18 @@ class WorkItemParameterKeyModel {
 
 }
 
-WorkItemParameterKeyModel.RequiredProperties = ["id"];
+WorkItemParameterKeyModel.RequiredProperties = ["id", "isDeleted"];
 
 /**
  * @member {String} id
  */
 WorkItemParameterKeyModel.prototype['id'] = undefined;
+
+/**
+ * Indicates that the parameter is deleted
+ * @member {Boolean} isDeleted
+ */
+WorkItemParameterKeyModel.prototype['isDeleted'] = undefined;
 
 
 

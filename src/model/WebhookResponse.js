@@ -16,20 +16,22 @@ import ApiClient from '../ApiClient';
 /**
  * The WebhookResponse model module.
  * @module model/WebhookResponse
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WebhookResponse {
     /**
      * Constructs a new <code>WebhookResponse</code>.
      * @alias module:model/WebhookResponse
+     * @param uri {String} 
      * @param statusCode {Number} 
+     * @param requestBody {String} 
      * @param requestMeta {String} 
      * @param responseBody {String} 
      * @param responseMeta {String} 
      */
-    constructor(statusCode, requestMeta, responseBody, responseMeta) { 
+    constructor(uri, statusCode, requestBody, requestMeta, responseBody, responseMeta) { 
         
-        WebhookResponse.initialize(this, statusCode, requestMeta, responseBody, responseMeta);
+        WebhookResponse.initialize(this, uri, statusCode, requestBody, requestMeta, responseBody, responseMeta);
     }
 
     /**
@@ -37,8 +39,10 @@ class WebhookResponse {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj, statusCode, requestMeta, responseBody, responseMeta) { 
+    static initialize(obj, uri, statusCode, requestBody, requestMeta, responseBody, responseMeta) { 
+        obj['uri'] = uri;
         obj['statusCode'] = statusCode;
+        obj['requestBody'] = requestBody;
         obj['requestMeta'] = requestMeta;
         obj['responseBody'] = responseBody;
         obj['responseMeta'] = responseMeta;
@@ -116,7 +120,7 @@ class WebhookResponse {
 
 }
 
-WebhookResponse.RequiredProperties = ["statusCode", "requestMeta", "responseBody", "responseMeta"];
+WebhookResponse.RequiredProperties = ["uri", "statusCode", "requestBody", "requestMeta", "responseBody", "responseMeta"];
 
 /**
  * @member {String} uri

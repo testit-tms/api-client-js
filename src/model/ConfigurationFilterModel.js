@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ConfigurationFilterModel model module.
  * @module model/ConfigurationFilterModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ConfigurationFilterModel {
     /**

@@ -28,7 +28,7 @@
   var instance;
 
   beforeEach(function() {
-    instance = new TestitApiClient.GenerateWorkItemPreviewsApiResult();
+    instance = new TestitApiClient.CloneTestPlanApiModel();
   });
 
   var getProperty = function(object, getter, property) {
@@ -47,22 +47,16 @@
       object[property] = value;
   }
 
-  describe('GenerateWorkItemPreviewsApiResult', function() {
-    it('should create an instance of GenerateWorkItemPreviewsApiResult', function() {
-      // uncomment below and update the code to test GenerateWorkItemPreviewsApiResult
-      //var instance = new TestitApiClient.GenerateWorkItemPreviewsApiResult();
-      //expect(instance).to.be.a(TestitApiClient.GenerateWorkItemPreviewsApiResult);
+  describe('CloneTestPlanApiModel', function() {
+    it('should create an instance of CloneTestPlanApiModel', function() {
+      // uncomment below and update the code to test CloneTestPlanApiModel
+      //var instance = new TestitApiClient.CloneTestPlanApiModel();
+      //expect(instance).to.be.a(TestitApiClient.CloneTestPlanApiModel);
     });
 
-    it('should have the property previews (base name: "previews")', function() {
-      // uncomment below and update the code to test the property previews
-      //var instance = new TestitApiClient.GenerateWorkItemPreviewsApiResult();
-      //expect(instance).to.be();
-    });
-
-    it('should have the property link (base name: "link")', function() {
-      // uncomment below and update the code to test the property link
-      //var instance = new TestitApiClient.GenerateWorkItemPreviewsApiResult();
+    it('should have the property keepTesters (base name: "keepTesters")', function() {
+      // uncomment below and update the code to test the property keepTesters
+      //var instance = new TestitApiClient.CloneTestPlanApiModel();
       //expect(instance).to.be();
     });
 

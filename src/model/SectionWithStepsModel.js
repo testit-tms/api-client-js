@@ -18,7 +18,7 @@ import StepModel from './StepModel';
 /**
  * The SectionWithStepsModel model module.
  * @module model/SectionWithStepsModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class SectionWithStepsModel {
     /**

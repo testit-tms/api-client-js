@@ -17,7 +17,7 @@ import FilterOperator from './FilterOperator';
 /**
  * The FieldFilter model module.
  * @module model/FieldFilter
- * @version 7.2.7
+ * @version 7.2.8
  */
 class FieldFilter {
     /**

@@ -17,7 +17,7 @@ import OpenIdConnectionSettingsShortClientModel from './OpenIdConnectionSettings
 /**
  * The OpenIdConnectionClientShortModel model module.
  * @module model/OpenIdConnectionClientShortModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class OpenIdConnectionClientShortModel {
     /**

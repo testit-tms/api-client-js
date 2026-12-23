@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TestPointSelector model module.
  * @module model/TestPointSelector
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPointSelector {
     /**

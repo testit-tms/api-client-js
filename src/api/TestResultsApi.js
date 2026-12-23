@@ -32,7 +32,7 @@ import ValidationProblemDetails from '../model/ValidationProblemDetails';
 /**
 * TestResults service.
 * @module api/TestResultsApi
-* @version 7.2.7
+* @version 7.2.8
 */
 export default class TestResultsApi {
 

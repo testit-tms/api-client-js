@@ -18,7 +18,7 @@ import UpdateLinkApiModel from './UpdateLinkApiModel';
 /**
  * The UpdateEmptyTestRunApiModel model module.
  * @module model/UpdateEmptyTestRunApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class UpdateEmptyTestRunApiModel {
     /**

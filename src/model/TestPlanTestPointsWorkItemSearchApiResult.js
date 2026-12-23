@@ -14,13 +14,14 @@
 import ApiClient from '../ApiClient';
 import AuditApiResult from './AuditApiResult';
 import TestPlanTestPointsSectionSearchApiResult from './TestPlanTestPointsSectionSearchApiResult';
+import WorkItemEntityTypeApiModel from './WorkItemEntityTypeApiModel';
 import WorkItemPriority from './WorkItemPriority';
 import WorkItemState from './WorkItemState';
 
 /**
  * The TestPlanTestPointsWorkItemSearchApiResult model module.
  * @module model/TestPlanTestPointsWorkItemSearchApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPlanTestPointsWorkItemSearchApiResult {
     /**
@@ -35,14 +36,15 @@ class TestPlanTestPointsWorkItemSearchApiResult {
      * @param tags {Array.<String>} 
      * @param attributes {Object.<String, Object>} 
      * @param isAutomated {Boolean} 
+     * @param type {module:model/WorkItemEntityTypeApiModel} 
      * @param name {String} 
      * @param priority {module:model/WorkItemPriority} 
      * @param section {module:model/TestPlanTestPointsSectionSearchApiResult} 
      * @param created {module:model/AuditApiResult} 
      */
-    constructor(id, globalId, versionId, versionNumber, duration, state, tags, attributes, isAutomated, name, priority, section, created) { 
+    constructor(id, globalId, versionId, versionNumber, duration, state, tags, attributes, isAutomated, type, name, priority, section, created) { 
         
-        TestPlanTestPointsWorkItemSearchApiResult.initialize(this, id, globalId, versionId, versionNumber, duration, state, tags, attributes, isAutomated, name, priority, section, created);
+        TestPlanTestPointsWorkItemSearchApiResult.initialize(this, id, globalId, versionId, versionNumber, duration, state, tags, attributes, isAutomated, type, name, priority, section, created);
     }
 
     /**
@@ -50,7 +52,7 @@ class TestPlanTestPointsWorkItemSearchApiResult {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj, id, globalId, versionId, versionNumber, duration, state, tags, attributes, isAutomated, name, priority, section, created) { 
+    static initialize(obj, id, globalId, versionId, versionNumber, duration, state, tags, attributes, isAutomated, type, name, priority, section, created) { 
         obj['id'] = id;
         obj['globalId'] = globalId;
         obj['versionId'] = versionId;
@@ -60,6 +62,7 @@ class TestPlanTestPointsWorkItemSearchApiResult {
         obj['tags'] = tags;
         obj['attributes'] = attributes;
         obj['isAutomated'] = isAutomated;
+        obj['type'] = type;
         obj['name'] = name;
         obj['priority'] = priority;
         obj['section'] = section;
@@ -112,6 +115,9 @@ class TestPlanTestPointsWorkItemSearchApiResult {
             }
             if (data.hasOwnProperty('isAutomated')) {
                 obj['isAutomated'] = ApiClient.convertToType(data['isAutomated'], 'Boolean');
+            }
+            if (data.hasOwnProperty('type')) {
+                obj['type'] = ApiClient.convertToType(data['type'], WorkItemEntityTypeApiModel);
             }
             if (data.hasOwnProperty('name')) {
                 obj['name'] = ApiClient.convertToType(data['name'], 'String');
@@ -183,7 +189,7 @@ class TestPlanTestPointsWorkItemSearchApiResult {
 
 }
 
-TestPlanTestPointsWorkItemSearchApiResult.RequiredProperties = ["id", "globalId", "versionId", "versionNumber", "duration", "state", "tags", "attributes", "isAutomated", "name", "priority", "section", "created"];
+TestPlanTestPointsWorkItemSearchApiResult.RequiredProperties = ["id", "globalId", "versionId", "versionNumber", "duration", "state", "tags", "attributes", "isAutomated", "type", "name", "priority", "section", "created"];
 
 /**
  * @member {String} id
@@ -244,6 +250,11 @@ TestPlanTestPointsWorkItemSearchApiResult.prototype['orderRank'] = undefined;
  * @member {Boolean} isAutomated
  */
 TestPlanTestPointsWorkItemSearchApiResult.prototype['isAutomated'] = undefined;
+
+/**
+ * @member {module:model/WorkItemEntityTypeApiModel} type
+ */
+TestPlanTestPointsWorkItemSearchApiResult.prototype['type'] = undefined;
 
 /**
  * @member {String} name

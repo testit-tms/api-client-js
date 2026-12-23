@@ -17,7 +17,7 @@ import ProjectFailureCategoryGroupItemApiResult from './ProjectFailureCategoryGr
 /**
  * The ProjectFailureCategoryGroupItemApiResultReply model module.
  * @module model/ProjectFailureCategoryGroupItemApiResultReply
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ProjectFailureCategoryGroupItemApiResultReply {
     /**

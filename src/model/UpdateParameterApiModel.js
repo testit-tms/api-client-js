@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateParameterApiModel model module.
  * @module model/UpdateParameterApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class UpdateParameterApiModel {
     /**

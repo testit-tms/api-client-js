@@ -12,15 +12,17 @@
  */
 
 import ApiClient from '../ApiClient';
+import AutoTestCase from './AutoTestCase';
 import AutoTestStep from './AutoTestStep';
 import ConfigurationShort from './ConfigurationShort';
 import Label from './Label';
+import LayerApiResult from './LayerApiResult';
 import LinkApiResult from './LinkApiResult';
 
 /**
  * The AutoTest model module.
  * @module model/AutoTest
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AutoTest {
     /**
@@ -153,6 +155,12 @@ class AutoTest {
             if (data.hasOwnProperty('stabilityPercentage')) {
                 obj['stabilityPercentage'] = ApiClient.convertToType(data['stabilityPercentage'], 'Number');
             }
+            if (data.hasOwnProperty('autoTestCase')) {
+                obj['autoTestCase'] = ApiClient.convertToType(data['autoTestCase'], AutoTestCase);
+            }
+            if (data.hasOwnProperty('layer')) {
+                obj['layer'] = ApiClient.convertToType(data['layer'], LayerApiResult);
+            }
         }
         return obj;
     }
@@ -282,6 +290,14 @@ class AutoTest {
         // ensure the json data is a string
         if (data['lastTestResultOutcome'] && !(typeof data['lastTestResultOutcome'] === 'string' || data['lastTestResultOutcome'] instanceof String)) {
             throw new Error("Expected the field `lastTestResultOutcome` to be a primitive type in the JSON string but got " + data['lastTestResultOutcome']);
+        }
+        // validate the optional field `autoTestCase`
+        if (data['autoTestCase']) { // data not null
+          AutoTestCase.validateJSON(data['autoTestCase']);
+        }
+        // validate the optional field `layer`
+        if (data['layer']) { // data not null
+          LayerApiResult.validateJSON(data['layer']);
         }
 
         return true;
@@ -459,6 +475,18 @@ AutoTest.prototype['lastTestResultOutcome'] = undefined;
  * @member {Number} stabilityPercentage
  */
 AutoTest.prototype['stabilityPercentage'] = undefined;
+
+/**
+ * Auto test case linked with the autotest
+ * @member {module:model/AutoTestCase} autoTestCase
+ */
+AutoTest.prototype['autoTestCase'] = undefined;
+
+/**
+ * Assigned layer of the autotest.
+ * @member {module:model/LayerApiResult} layer
+ */
+AutoTest.prototype['layer'] = undefined;
 
 
 

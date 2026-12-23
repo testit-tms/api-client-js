@@ -28,7 +28,7 @@
   var instance;
 
   beforeEach(function() {
-    instance = new TestitApiClient.PreviewsIssueLinkApiResult();
+    instance = new TestitApiClient.RelatedWorkItemChangeViewModel();
   });
 
   var getProperty = function(object, getter, property) {
@@ -47,22 +47,28 @@
       object[property] = value;
   }
 
-  describe('PreviewsIssueLinkApiResult', function() {
-    it('should create an instance of PreviewsIssueLinkApiResult', function() {
-      // uncomment below and update the code to test PreviewsIssueLinkApiResult
-      //var instance = new TestitApiClient.PreviewsIssueLinkApiResult();
-      //expect(instance).to.be.a(TestitApiClient.PreviewsIssueLinkApiResult);
+  describe('RelatedWorkItemChangeViewModel', function() {
+    it('should create an instance of RelatedWorkItemChangeViewModel', function() {
+      // uncomment below and update the code to test RelatedWorkItemChangeViewModel
+      //var instance = new TestitApiClient.RelatedWorkItemChangeViewModel();
+      //expect(instance).to.be.a(TestitApiClient.RelatedWorkItemChangeViewModel);
     });
 
-    it('should have the property title (base name: "title")', function() {
-      // uncomment below and update the code to test the property title
-      //var instance = new TestitApiClient.PreviewsIssueLinkApiResult();
+    it('should have the property globalId (base name: "globalId")', function() {
+      // uncomment below and update the code to test the property globalId
+      //var instance = new TestitApiClient.RelatedWorkItemChangeViewModel();
       //expect(instance).to.be();
     });
 
-    it('should have the property url (base name: "url")', function() {
-      // uncomment below and update the code to test the property url
-      //var instance = new TestitApiClient.PreviewsIssueLinkApiResult();
+    it('should have the property name (base name: "name")', function() {
+      // uncomment below and update the code to test the property name
+      //var instance = new TestitApiClient.RelatedWorkItemChangeViewModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property externalId (base name: "externalId")', function() {
+      // uncomment below and update the code to test the property externalId
+      //var instance = new TestitApiClient.RelatedWorkItemChangeViewModel();
       //expect(instance).to.be();
     });
 

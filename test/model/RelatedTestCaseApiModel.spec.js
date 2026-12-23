@@ -28,7 +28,7 @@
   var instance;
 
   beforeEach(function() {
-    instance = new TestitApiClient.PreviewsIssueLinkApiModel();
+    instance = new TestitApiClient.RelatedTestCaseApiModel();
   });
 
   var getProperty = function(object, getter, property) {
@@ -47,22 +47,16 @@
       object[property] = value;
   }
 
-  describe('PreviewsIssueLinkApiModel', function() {
-    it('should create an instance of PreviewsIssueLinkApiModel', function() {
-      // uncomment below and update the code to test PreviewsIssueLinkApiModel
-      //var instance = new TestitApiClient.PreviewsIssueLinkApiModel();
-      //expect(instance).to.be.a(TestitApiClient.PreviewsIssueLinkApiModel);
+  describe('RelatedTestCaseApiModel', function() {
+    it('should create an instance of RelatedTestCaseApiModel', function() {
+      // uncomment below and update the code to test RelatedTestCaseApiModel
+      //var instance = new TestitApiClient.RelatedTestCaseApiModel();
+      //expect(instance).to.be.a(TestitApiClient.RelatedTestCaseApiModel);
     });
 
-    it('should have the property title (base name: "title")', function() {
-      // uncomment below and update the code to test the property title
-      //var instance = new TestitApiClient.PreviewsIssueLinkApiModel();
-      //expect(instance).to.be();
-    });
-
-    it('should have the property url (base name: "url")', function() {
-      // uncomment below and update the code to test the property url
-      //var instance = new TestitApiClient.PreviewsIssueLinkApiModel();
+    it('should have the property id (base name: "id")', function() {
+      // uncomment below and update the code to test the property id
+      //var instance = new TestitApiClient.RelatedTestCaseApiModel();
       //expect(instance).to.be();
     });
 

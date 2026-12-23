@@ -26,7 +26,7 @@ Name | Type | Description | Notes
 **sourceType** | [**WorkItemSourceTypeModel**](WorkItemSourceTypeModel.md) | Work Item priority level | 
 **isDeleted** | **Boolean** | Flag determining whether Work Item is deleted | 
 **tagNames** | **[String]** | Array of tag names of Work Item | [optional] 
-**iterations** | [**[IterationApiResult]**](IterationApiResult.md) | Set of iterations related to Work Item | 
+**iterations** | [**[IterationApiResult]**](IterationApiResult.md) | Set of iterations related to Work Item. Incomplete in search responses (ids only / may be empty). Use GET work item by id for full iterations. | 
 **links** | [**[LinkShortApiResult]**](LinkShortApiResult.md) | Set of links related to Work Item | 
 **layer** | [**WorkItemLayerApiResult**](WorkItemLayerApiResult.md) | Test pyramid layer of Work Item | [optional] 
 

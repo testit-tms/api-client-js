@@ -18,7 +18,7 @@ import TestPlanTestPointsSearchApiModel from './TestPlanTestPointsSearchApiModel
 /**
  * The GetXlsxTestPointsByTestPlanApiModel model module.
  * @module model/GetXlsxTestPointsByTestPlanApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class GetXlsxTestPointsByTestPlanApiModel {
     /**

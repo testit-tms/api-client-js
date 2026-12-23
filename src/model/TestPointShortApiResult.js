@@ -17,7 +17,7 @@ import TestStatusApiResult from './TestStatusApiResult';
 /**
  * The TestPointShortApiResult model module.
  * @module model/TestPointShortApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPointShortApiResult {
     /**

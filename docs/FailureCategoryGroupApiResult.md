@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**fieldValue** | **Object** | Group field value | [optional] 
-**displayFieldValue** | **Object** | Group display field value | [optional] 
+**fieldValue** | **Object** | Group field value | 
+**displayFieldValue** | **Object** | Group display field value | 
 **count** | **Number** | Group entries count | 
 
 

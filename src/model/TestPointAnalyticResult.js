@@ -22,7 +22,7 @@ import TestPlanGroupByTesterAndStatusCode from './TestPlanGroupByTesterAndStatus
 /**
  * The TestPointAnalyticResult model module.
  * @module model/TestPointAnalyticResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPointAnalyticResult {
     /**

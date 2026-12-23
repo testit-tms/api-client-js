@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ConfigurationParameterValueApiResult model module.
  * @module model/ConfigurationParameterValueApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ConfigurationParameterValueApiResult {
     /**

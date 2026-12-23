@@ -15,11 +15,12 @@ import ApiClient from '../ApiClient';
 import AutotestResultOutcome from './AutotestResultOutcome';
 import DateTimeRangeSelectorModel from './DateTimeRangeSelectorModel';
 import Int64RangeSelectorModel from './Int64RangeSelectorModel';
+import LayerSource from './LayerSource';
 
 /**
  * The AutoTestFilterApiModel model module.
  * @module model/AutoTestFilterApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AutoTestFilterApiModel {
     /**
@@ -116,6 +117,15 @@ class AutoTestFilterApiModel {
             if (data.hasOwnProperty('excludeTags')) {
                 obj['excludeTags'] = ApiClient.convertToType(data['excludeTags'], ['String']);
             }
+            if (data.hasOwnProperty('layers')) {
+                obj['layers'] = ApiClient.convertToType(data['layers'], ['String']);
+            }
+            if (data.hasOwnProperty('layerSources')) {
+                obj['layerSources'] = ApiClient.convertToType(data['layerSources'], [LayerSource]);
+            }
+            if (data.hasOwnProperty('autoTestCaseIds')) {
+                obj['autoTestCaseIds'] = ApiClient.convertToType(data['autoTestCaseIds'], ['String']);
+            }
         }
         return obj;
     }
@@ -189,6 +199,18 @@ class AutoTestFilterApiModel {
         // ensure the json data is an array
         if (!Array.isArray(data['excludeTags'])) {
             throw new Error("Expected the field `excludeTags` to be an array in the JSON data but got " + data['excludeTags']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['layers'])) {
+            throw new Error("Expected the field `layers` to be an array in the JSON data but got " + data['layers']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['layerSources'])) {
+            throw new Error("Expected the field `layerSources` to be an array in the JSON data but got " + data['layerSources']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['autoTestCaseIds'])) {
+            throw new Error("Expected the field `autoTestCaseIds` to be an array in the JSON data but got " + data['autoTestCaseIds']);
         }
 
         return true;
@@ -330,6 +352,24 @@ AutoTestFilterApiModel.prototype['tags'] = undefined;
  * @member {Array.<String>} excludeTags
  */
 AutoTestFilterApiModel.prototype['excludeTags'] = undefined;
+
+/**
+ * Specifies auto test layers to search for
+ * @member {Array.<String>} layers
+ */
+AutoTestFilterApiModel.prototype['layers'] = undefined;
+
+/**
+ * Specifies list of auto test layer sources to search for
+ * @member {Array.<module:model/LayerSource>} layerSources
+ */
+AutoTestFilterApiModel.prototype['layerSources'] = undefined;
+
+/**
+ * Specifies auto test case IDs to search for
+ * @member {Array.<String>} autoTestCaseIds
+ */
+AutoTestFilterApiModel.prototype['autoTestCaseIds'] = undefined;
 
 
 

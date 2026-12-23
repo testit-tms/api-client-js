@@ -35,7 +35,7 @@ import WorkItemIdApiModel from '../model/WorkItemIdApiModel';
 /**
 * AutoTests service.
 * @module api/AutoTestsApi
-* @version 7.2.7
+* @version 7.2.8
 */
 export default class AutoTestsApi {
 

@@ -17,7 +17,7 @@ import TestStatusApiType from './TestStatusApiType';
 /**
  * The TestStatusShortApiResult model module.
  * @module model/TestStatusShortApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestStatusShortApiResult {
     /**
@@ -27,10 +27,11 @@ class TestStatusShortApiResult {
      * @param code {String} Code representing the test status.
      * @param name {String} Name of the test status.
      * @param type {module:model/TestStatusApiType} Type of the test status (e.g., Passed, Failed).
+     * @param isSystem {Boolean} Identifies test status as system.
      */
-    constructor(id, code, name, type) { 
+    constructor(id, code, name, type, isSystem) { 
         
-        TestStatusShortApiResult.initialize(this, id, code, name, type);
+        TestStatusShortApiResult.initialize(this, id, code, name, type, isSystem);
     }
 
     /**
@@ -38,11 +39,12 @@ class TestStatusShortApiResult {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj, id, code, name, type) { 
+    static initialize(obj, id, code, name, type, isSystem) { 
         obj['id'] = id;
         obj['code'] = code;
         obj['name'] = name;
         obj['type'] = type;
+        obj['isSystem'] = isSystem;
     }
 
     /**
@@ -67,6 +69,9 @@ class TestStatusShortApiResult {
             }
             if (data.hasOwnProperty('type')) {
                 obj['type'] = ApiClient.convertToType(data['type'], TestStatusApiType);
+            }
+            if (data.hasOwnProperty('isSystem')) {
+                obj['isSystem'] = ApiClient.convertToType(data['isSystem'], 'Boolean');
             }
         }
         return obj;
@@ -103,7 +108,7 @@ class TestStatusShortApiResult {
 
 }
 
-TestStatusShortApiResult.RequiredProperties = ["id", "code", "name", "type"];
+TestStatusShortApiResult.RequiredProperties = ["id", "code", "name", "type", "isSystem"];
 
 /**
  * Identifier of the test status.
@@ -128,6 +133,12 @@ TestStatusShortApiResult.prototype['name'] = undefined;
  * @member {module:model/TestStatusApiType} type
  */
 TestStatusShortApiResult.prototype['type'] = undefined;
+
+/**
+ * Identifies test status as system.
+ * @member {Boolean} isSystem
+ */
+TestStatusShortApiResult.prototype['isSystem'] = undefined;
 
 
 

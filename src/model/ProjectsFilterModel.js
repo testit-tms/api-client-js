@@ -19,7 +19,7 @@ import ProjectTypeModel from './ProjectTypeModel';
 /**
  * The ProjectsFilterModel model module.
  * @module model/ProjectsFilterModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ProjectsFilterModel {
     /**

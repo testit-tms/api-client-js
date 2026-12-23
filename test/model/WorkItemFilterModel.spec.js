@@ -114,6 +114,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property namespaceIds (base name: "namespaceIds")', function() {
+      // uncomment below and update the code to test the property namespaceIds
+      //var instance = new TestitApiClient.WorkItemFilterModel();
+      //expect(instance).to.be();
+    });
+
     it('should have the property createdByIds (base name: "createdByIds")', function() {
       // uncomment below and update the code to test the property createdByIds
       //var instance = new TestitApiClient.WorkItemFilterModel();
@@ -212,6 +218,24 @@
 
     it('should have the property externalMetadata (base name: "externalMetadata")', function() {
       // uncomment below and update the code to test the property externalMetadata
+      //var instance = new TestitApiClient.WorkItemFilterModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property externalId (base name: "externalId")', function() {
+      // uncomment below and update the code to test the property externalId
+      //var instance = new TestitApiClient.WorkItemFilterModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property parameterNames (base name: "parameterNames")', function() {
+      // uncomment below and update the code to test the property parameterNames
+      //var instance = new TestitApiClient.WorkItemFilterModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property inquiryFilter (base name: "inquiryFilter")', function() {
+      // uncomment below and update the code to test the property inquiryFilter
       //var instance = new TestitApiClient.WorkItemFilterModel();
       //expect(instance).to.be();
     });

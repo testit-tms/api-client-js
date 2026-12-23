@@ -17,7 +17,7 @@ import AttachmentApiResult from './AttachmentApiResult';
 /**
  * The StepCommentApiModel model module.
  * @module model/StepCommentApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class StepCommentApiModel {
     /**

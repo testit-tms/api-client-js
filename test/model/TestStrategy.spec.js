@@ -28,7 +28,6 @@
   var instance;
 
   beforeEach(function() {
-    instance = new TestitApiClient.WorkItemPreviewApiModel();
   });
 
   var getProperty = function(object, getter, property) {
@@ -47,29 +46,11 @@
       object[property] = value;
   }
 
-  describe('WorkItemPreviewApiModel', function() {
-    it('should create an instance of WorkItemPreviewApiModel', function() {
-      // uncomment below and update the code to test WorkItemPreviewApiModel
-      //var instance = new TestitApiClient.WorkItemPreviewApiModel();
-      //expect(instance).to.be.a(TestitApiClient.WorkItemPreviewApiModel);
-    });
-
-    it('should have the property name (base name: "name")', function() {
-      // uncomment below and update the code to test the property name
-      //var instance = new TestitApiClient.WorkItemPreviewApiModel();
-      //expect(instance).to.be();
-    });
-
-    it('should have the property description (base name: "description")', function() {
-      // uncomment below and update the code to test the property description
-      //var instance = new TestitApiClient.WorkItemPreviewApiModel();
-      //expect(instance).to.be();
-    });
-
-    it('should have the property steps (base name: "steps")', function() {
-      // uncomment below and update the code to test the property steps
-      //var instance = new TestitApiClient.WorkItemPreviewApiModel();
-      //expect(instance).to.be();
+  describe('TestStrategy', function() {
+    it('should create an instance of TestStrategy', function() {
+      // uncomment below and update the code to test TestStrategy
+      //var instance = new TestitApiClient.TestStrategy();
+      //expect(instance).to.be.a(TestitApiClient.TestStrategy);
     });
 
   });

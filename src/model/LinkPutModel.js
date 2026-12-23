@@ -17,7 +17,7 @@ import LinkType from './LinkType';
 /**
  * The LinkPutModel model module.
  * @module model/LinkPutModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class LinkPutModel {
     /**

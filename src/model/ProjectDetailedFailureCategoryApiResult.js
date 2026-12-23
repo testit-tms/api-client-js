@@ -18,7 +18,7 @@ import FailureClassRegexApiResult from './FailureClassRegexApiResult';
 /**
  * The ProjectDetailedFailureCategoryApiResult model module.
  * @module model/ProjectDetailedFailureCategoryApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ProjectDetailedFailureCategoryApiResult {
     /**

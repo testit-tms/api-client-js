@@ -138,6 +138,18 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property url (base name: "url")', function() {
+      // uncomment below and update the code to test the property url
+      //var instance = new TestitApiClient.TestPlanWithTestSuiteTreeModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property bindDefectsToExternalIssueEnabled (base name: "bindDefectsToExternalIssueEnabled")', function() {
+      // uncomment below and update the code to test the property bindDefectsToExternalIssueEnabled
+      //var instance = new TestitApiClient.TestPlanWithTestSuiteTreeModel();
+      //expect(instance).to.be();
+    });
+
     it('should have the property name (base name: "name")', function() {
       // uncomment below and update the code to test the property name
       //var instance = new TestitApiClient.TestPlanWithTestSuiteTreeModel();

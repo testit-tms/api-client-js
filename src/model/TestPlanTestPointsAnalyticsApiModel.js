@@ -18,7 +18,7 @@ import TestPlanTestPointsSearchApiModel from './TestPlanTestPointsSearchApiModel
 /**
  * The TestPlanTestPointsAnalyticsApiModel model module.
  * @module model/TestPlanTestPointsAnalyticsApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPlanTestPointsAnalyticsApiModel {
     /**

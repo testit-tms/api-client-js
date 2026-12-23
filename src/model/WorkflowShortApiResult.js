@@ -17,7 +17,7 @@ import WorkflowProjectApiResultApiCollectionPreview from './WorkflowProjectApiRe
 /**
  * The WorkflowShortApiResult model module.
  * @module model/WorkflowShortApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkflowShortApiResult {
     /**

@@ -17,7 +17,7 @@ import LinkType from './LinkType';
 /**
  * The LinkPostModel model module.
  * @module model/LinkPostModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class LinkPostModel {
     /**

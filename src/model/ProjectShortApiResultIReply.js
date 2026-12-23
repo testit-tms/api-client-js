@@ -21,7 +21,7 @@ import ProjectShortApiResultReply from './ProjectShortApiResultReply';
 /**
  * The ProjectShortApiResultIReply model module.
  * @module model/ProjectShortApiResultIReply
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ProjectShortApiResultIReply {
     /**

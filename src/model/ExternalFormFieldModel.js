@@ -16,17 +16,20 @@ import ApiClient from '../ApiClient';
 /**
  * The ExternalFormFieldModel model module.
  * @module model/ExternalFormFieldModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ExternalFormFieldModel {
     /**
      * Constructs a new <code>ExternalFormFieldModel</code>.
      * @alias module:model/ExternalFormFieldModel
+     * @param defaultValue {Object} 
      * @param isCustomValueAllowed {Boolean} 
+     * @param min {Object} 
+     * @param max {Object} 
      */
-    constructor(isCustomValueAllowed) { 
+    constructor(defaultValue, isCustomValueAllowed, min, max) { 
         
-        ExternalFormFieldModel.initialize(this, isCustomValueAllowed);
+        ExternalFormFieldModel.initialize(this, defaultValue, isCustomValueAllowed, min, max);
     }
 
     /**
@@ -34,8 +37,11 @@ class ExternalFormFieldModel {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj, isCustomValueAllowed) { 
+    static initialize(obj, defaultValue, isCustomValueAllowed, min, max) { 
+        obj['defaultValue'] = defaultValue;
         obj['isCustomValueAllowed'] = isCustomValueAllowed;
+        obj['min'] = min;
+        obj['max'] = max;
     }
 
     /**
@@ -142,7 +148,7 @@ class ExternalFormFieldModel {
 
 }
 
-ExternalFormFieldModel.RequiredProperties = ["isCustomValueAllowed"];
+ExternalFormFieldModel.RequiredProperties = ["defaultValue", "isCustomValueAllowed", "min", "max"];
 
 /**
  * @member {String} fieldId

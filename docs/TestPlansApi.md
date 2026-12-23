@@ -4,8 +4,6 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**addTestPointsWithSections**](TestPlansApi.md#addTestPointsWithSections) | **POST** /api/v2/testPlans/{id}/test-points/withSections | Add test-points to TestPlan with sections
-[**addWorkItemsWithSections**](TestPlansApi.md#addWorkItemsWithSections) | **POST** /api/v2/testPlans/{id}/workItems/withSections | Add WorkItems to TestPlan with Sections as TestSuites
 [**apiV2TestPlansIdAnalyticsGet**](TestPlansApi.md#apiV2TestPlansIdAnalyticsGet) | **GET** /api/v2/testPlans/{id}/analytics | Get analytics by TestPlan
 [**apiV2TestPlansIdAutobalancePost**](TestPlansApi.md#apiV2TestPlansIdAutobalancePost) | **POST** /api/v2/testPlans/{id}/autobalance | Distribute test points between the users
 [**apiV2TestPlansIdConfigurationsGet**](TestPlansApi.md#apiV2TestPlansIdConfigurationsGet) | **GET** /api/v2/testPlans/{id}/configurations | Get TestPlan configurations
@@ -15,7 +13,6 @@ Method | HTTP request | Description
 [**apiV2TestPlansIdLinksGet**](TestPlansApi.md#apiV2TestPlansIdLinksGet) | **GET** /api/v2/testPlans/{id}/links | Get Links of TestPlan
 [**apiV2TestPlansIdPatch**](TestPlansApi.md#apiV2TestPlansIdPatch) | **PATCH** /api/v2/testPlans/{id} | Patch test plan
 [**apiV2TestPlansIdSummariesGet**](TestPlansApi.md#apiV2TestPlansIdSummariesGet) | **GET** /api/v2/testPlans/{id}/summaries | Get summary by TestPlan
-[**apiV2TestPlansIdTestPointsLastResultsGet**](TestPlansApi.md#apiV2TestPlansIdTestPointsLastResultsGet) | **GET** /api/v2/testPlans/{id}/testPoints/lastResults | Get TestPoints with last result from TestPlan
 [**apiV2TestPlansIdTestPointsResetPost**](TestPlansApi.md#apiV2TestPlansIdTestPointsResetPost) | **POST** /api/v2/testPlans/{id}/testPoints/reset | Reset TestPoints status of TestPlan
 [**apiV2TestPlansIdTestPointsTesterDelete**](TestPlansApi.md#apiV2TestPlansIdTestPointsTesterDelete) | **DELETE** /api/v2/testPlans/{id}/testPoints/tester | Unassign users from multiple test points
 [**apiV2TestPlansIdTestPointsTesterUserIdPost**](TestPlansApi.md#apiV2TestPlansIdTestPointsTesterUserIdPost) | **POST** /api/v2/testPlans/{id}/testPoints/tester/{userId} | Assign user as a tester to multiple test points
@@ -36,122 +33,6 @@ Method | HTTP request | Description
 [**start**](TestPlansApi.md#start) | **POST** /api/v2/testPlans/{id}/start | Start TestPlan
 [**updateTestPlan**](TestPlansApi.md#updateTestPlan) | **PUT** /api/v2/testPlans | Update TestPlan
 
-
-
-## addTestPointsWithSections
-
-> addTestPointsWithSections(id, opts)
-
-Add test-points to TestPlan with sections
-
-### Example
-
-```javascript
-import TestitApiClient from 'testit-api-client';
-let defaultClient = TestitApiClient.ApiClient.instance;
-// Configure API key authorization: PrivateToken
-let PrivateToken = defaultClient.authentications['PrivateToken'];
-PrivateToken.apiKey = 'YOUR API KEY';
-// Uncomment the following line to set a prefix for the API key, e.g. "Token" (defaults to null)
-//PrivateToken.apiKeyPrefix = 'Token';
-// Configure API key authorization: Identity.Application
-let Identity.Application = defaultClient.authentications['Identity.Application'];
-Identity.Application.apiKey = 'YOUR API KEY';
-// Uncomment the following line to set a prefix for the API key, e.g. "Token" (defaults to null)
-//Identity.Application.apiKeyPrefix = 'Token';
-
-let apiInstance = new TestitApiClient.TestPlansApi();
-let id = "3fa85f64-5717-4562-b3fc-2c963f66afa6"; // String | Test plan internal (guid format) or global (int format) identifier
-let opts = {
-  'workItemSelectModel': new TestitApiClient.WorkItemSelectModel() // WorkItemSelectModel | Filter object to retrieve work items for test-suite's project
-};
-apiInstance.addTestPointsWithSections(id, opts).then(() => {
-  console.log('API called successfully.');
-}, (error) => {
-  console.error(error);
-});
-
-```
-
-### Parameters
-
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **id** | **String**| Test plan internal (guid format) or global (int format) identifier | 
- **workItemSelectModel** | [**WorkItemSelectModel**](WorkItemSelectModel.md)| Filter object to retrieve work items for test-suite&#39;s project | [optional] 
-
-### Return type
-
-null (empty response body)
-
-### Authorization
-
-[PrivateToken](../README.md#PrivateToken), [Identity.Application](../README.md#Identity.Application)
-
-### HTTP request headers
-
-- **Content-Type**: application/json
-- **Accept**: application/json
-
-
-## addWorkItemsWithSections
-
-> addWorkItemsWithSections(id, opts)
-
-Add WorkItems to TestPlan with Sections as TestSuites
-
- Use case  User sets TestPlan identifier  User sets WorkItem identifiers (listed in request example)  User runs method execution  System added WorkItems and Sections to TestPlan  System returns no content response
-
-### Example
-
-```javascript
-import TestitApiClient from 'testit-api-client';
-let defaultClient = TestitApiClient.ApiClient.instance;
-// Configure API key authorization: PrivateToken
-let PrivateToken = defaultClient.authentications['PrivateToken'];
-PrivateToken.apiKey = 'YOUR API KEY';
-// Uncomment the following line to set a prefix for the API key, e.g. "Token" (defaults to null)
-//PrivateToken.apiKeyPrefix = 'Token';
-// Configure API key authorization: Identity.Application
-let Identity.Application = defaultClient.authentications['Identity.Application'];
-Identity.Application.apiKey = 'YOUR API KEY';
-// Uncomment the following line to set a prefix for the API key, e.g. "Token" (defaults to null)
-//Identity.Application.apiKeyPrefix = 'Token';
-
-let apiInstance = new TestitApiClient.TestPlansApi();
-let id = "3fa85f64-5717-4562-b3fc-2c963f66afa6"; // String | Test plan internal (guid format) or global (int format) identifier
-let opts = {
-  'requestBody': ["null"] // [String] | 
-};
-apiInstance.addWorkItemsWithSections(id, opts).then(() => {
-  console.log('API called successfully.');
-}, (error) => {
-  console.error(error);
-});
-
-```
-
-### Parameters
-
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **id** | **String**| Test plan internal (guid format) or global (int format) identifier | 
- **requestBody** | [**[String]**](String.md)|  | [optional] 
-
-### Return type
-
-null (empty response body)
-
-### Authorization
-
-[PrivateToken](../README.md#PrivateToken), [Identity.Application](../README.md#Identity.Application)
-
-### HTTP request headers
-
-- **Content-Type**: application/json
-- **Accept**: application/json
 
 
 ## apiV2TestPlansIdAnalyticsGet
@@ -691,75 +572,6 @@ Name | Type | Description  | Notes
 - **Accept**: application/json
 
 
-## apiV2TestPlansIdTestPointsLastResultsGet
-
-> [TestPointWithLastResultResponseModel] apiV2TestPlansIdTestPointsLastResultsGet(id, opts)
-
-Get TestPoints with last result from TestPlan
-
- Use case  User sets test plan identifier  User sets filter (listed in request example)  User runs method execution  System return test points with last result from test plan
-
-### Example
-
-```javascript
-import TestitApiClient from 'testit-api-client';
-let defaultClient = TestitApiClient.ApiClient.instance;
-// Configure API key authorization: PrivateToken
-let PrivateToken = defaultClient.authentications['PrivateToken'];
-PrivateToken.apiKey = 'YOUR API KEY';
-// Uncomment the following line to set a prefix for the API key, e.g. "Token" (defaults to null)
-//PrivateToken.apiKeyPrefix = 'Token';
-// Configure API key authorization: Identity.Application
-let Identity.Application = defaultClient.authentications['Identity.Application'];
-Identity.Application.apiKey = 'YOUR API KEY';
-// Uncomment the following line to set a prefix for the API key, e.g. "Token" (defaults to null)
-//Identity.Application.apiKeyPrefix = 'Token';
-
-let apiInstance = new TestitApiClient.TestPlansApi();
-let id = "3fa85f64-5717-4562-b3fc-2c963f66afa6"; // String | Test plan internal (guid format) or global (int format) identifier
-let opts = {
-  'testerId': "testerId_example", // String | 
-  'skip': 56, // Number | Amount of items to be skipped (offset)
-  'take': 56, // Number | Amount of items to be taken (limit)
-  'orderBy': "orderBy_example", // String | SQL-like  ORDER BY statement (column1 ASC|DESC , column2 ASC|DESC)
-  'searchField': "searchField_example", // String | Property name for searching
-  'searchValue': "searchValue_example" // String | Value for searching
-};
-apiInstance.apiV2TestPlansIdTestPointsLastResultsGet(id, opts).then((data) => {
-  console.log('API called successfully. Returned data: ' + data);
-}, (error) => {
-  console.error(error);
-});
-
-```
-
-### Parameters
-
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **id** | **String**| Test plan internal (guid format) or global (int format) identifier | 
- **testerId** | **String**|  | [optional] 
- **skip** | **Number**| Amount of items to be skipped (offset) | [optional] 
- **take** | **Number**| Amount of items to be taken (limit) | [optional] 
- **orderBy** | **String**| SQL-like  ORDER BY statement (column1 ASC|DESC , column2 ASC|DESC) | [optional] 
- **searchField** | **String**| Property name for searching | [optional] 
- **searchValue** | **String**| Value for searching | [optional] 
-
-### Return type
-
-[**[TestPointWithLastResultResponseModel]**](TestPointWithLastResultResponseModel.md)
-
-### Authorization
-
-[PrivateToken](../README.md#PrivateToken), [Identity.Application](../README.md#Identity.Application)
-
-### HTTP request headers
-
-- **Content-Type**: Not defined
-- **Accept**: application/json
-
-
 ## apiV2TestPlansIdTestPointsResetPost
 
 > apiV2TestPlansIdTestPointsResetPost(id, opts)
@@ -1248,11 +1060,11 @@ Name | Type | Description  | Notes
 
 ## clone
 
-> TestPlanModel clone(id)
+> TestPlanModel clone(id, opts)
 
 Clone TestPlan
 
- Use case  User sets test plan identifier  User runs method execution  System clones test plan  System returns test plan (listed in response example)
+ Use case  User sets test plan identifier  User chooses whether to keep assigned testers  User runs method execution  System clones test plan  System returns test plan (listed in response example)
 
 ### Example
 
@@ -1272,7 +1084,10 @@ Identity.Application.apiKey = 'YOUR API KEY';
 
 let apiInstance = new TestitApiClient.TestPlansApi();
 let id = "3fa85f64-5717-4562-b3fc-2c963f66afa6"; // String | Test plan internal (guid format) or global (int format) identifier
-apiInstance.clone(id).then((data) => {
+let opts = {
+  'cloneTestPlanApiModel': new TestitApiClient.CloneTestPlanApiModel() // CloneTestPlanApiModel | Clone options. An empty body keeps the previous behavior — testers of the copy are reset
+};
+apiInstance.clone(id, opts).then((data) => {
   console.log('API called successfully. Returned data: ' + data);
 }, (error) => {
   console.error(error);
@@ -1286,6 +1101,7 @@ apiInstance.clone(id).then((data) => {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **id** | **String**| Test plan internal (guid format) or global (int format) identifier | 
+ **cloneTestPlanApiModel** | [**CloneTestPlanApiModel**](CloneTestPlanApiModel.md)| Clone options. An empty body keeps the previous behavior — testers of the copy are reset | [optional] 
 
 ### Return type
 
@@ -1297,7 +1113,7 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
-- **Content-Type**: Not defined
+- **Content-Type**: application/json
 - **Accept**: application/json
 
 

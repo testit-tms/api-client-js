@@ -17,7 +17,7 @@ import GuidExtractionModel from './GuidExtractionModel';
 /**
  * The TagsExtractionApiModel model module.
  * @module model/TagsExtractionApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TagsExtractionApiModel {
     /**

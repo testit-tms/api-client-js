@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AssignAttachmentApiModel model module.
  * @module model/AssignAttachmentApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AssignAttachmentApiModel {
     /**

@@ -18,7 +18,7 @@ import GroupKey from './GroupKey';
 /**
  * The AIServiceModelApiResultGroup model module.
  * @module model/AIServiceModelApiResultGroup
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AIServiceModelApiResultGroup {
     /**

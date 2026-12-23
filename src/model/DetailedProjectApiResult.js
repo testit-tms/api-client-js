@@ -14,11 +14,13 @@
 import ApiClient from '../ApiClient';
 import CustomAttributeApiResult from './CustomAttributeApiResult';
 import ProjectType from './ProjectType';
+import TestCaseCoverageMode from './TestCaseCoverageMode';
+import TestStrategy from './TestStrategy';
 
 /**
  * The DetailedProjectApiResult model module.
  * @module model/DetailedProjectApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class DetailedProjectApiResult {
     /**
@@ -34,10 +36,12 @@ class DetailedProjectApiResult {
      * @param globalId {Number} Global ID of the project
      * @param type {module:model/ProjectType} Type of the project
      * @param workflowId {String} ID of the workflow used in project
+     * @param testStrategy {module:model/TestStrategy} Test strategy of the project
+     * @param testCaseCoverageMode {module:model/TestCaseCoverageMode} Coverage mode of test cases of the project
      */
-    constructor(id, name, isFavorite, workItemsCount, isDeleted, createdDate, createdById, globalId, type, workflowId) { 
+    constructor(id, name, isFavorite, workItemsCount, isDeleted, createdDate, createdById, globalId, type, workflowId, testStrategy, testCaseCoverageMode) { 
         
-        DetailedProjectApiResult.initialize(this, id, name, isFavorite, workItemsCount, isDeleted, createdDate, createdById, globalId, type, workflowId);
+        DetailedProjectApiResult.initialize(this, id, name, isFavorite, workItemsCount, isDeleted, createdDate, createdById, globalId, type, workflowId, testStrategy, testCaseCoverageMode);
     }
 
     /**
@@ -45,7 +49,7 @@ class DetailedProjectApiResult {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj, id, name, isFavorite, workItemsCount, isDeleted, createdDate, createdById, globalId, type, workflowId) { 
+    static initialize(obj, id, name, isFavorite, workItemsCount, isDeleted, createdDate, createdById, globalId, type, workflowId, testStrategy, testCaseCoverageMode) { 
         obj['id'] = id;
         obj['name'] = name;
         obj['isFavorite'] = isFavorite;
@@ -56,6 +60,8 @@ class DetailedProjectApiResult {
         obj['globalId'] = globalId;
         obj['type'] = type;
         obj['workflowId'] = workflowId;
+        obj['testStrategy'] = testStrategy;
+        obj['testCaseCoverageMode'] = testCaseCoverageMode;
     }
 
     /**
@@ -126,6 +132,12 @@ class DetailedProjectApiResult {
             if (data.hasOwnProperty('workflowId')) {
                 obj['workflowId'] = ApiClient.convertToType(data['workflowId'], 'String');
             }
+            if (data.hasOwnProperty('testStrategy')) {
+                obj['testStrategy'] = ApiClient.convertToType(data['testStrategy'], TestStrategy);
+            }
+            if (data.hasOwnProperty('testCaseCoverageMode')) {
+                obj['testCaseCoverageMode'] = ApiClient.convertToType(data['testCaseCoverageMode'], TestCaseCoverageMode);
+            }
         }
         return obj;
     }
@@ -193,7 +205,7 @@ class DetailedProjectApiResult {
 
 }
 
-DetailedProjectApiResult.RequiredProperties = ["id", "name", "isFavorite", "workItemsCount", "isDeleted", "createdDate", "createdById", "globalId", "type", "workflowId"];
+DetailedProjectApiResult.RequiredProperties = ["id", "name", "isFavorite", "workItemsCount", "isDeleted", "createdDate", "createdById", "globalId", "type", "workflowId", "testStrategy", "testCaseCoverageMode"];
 
 /**
  * Collection of the project attributes
@@ -308,6 +320,18 @@ DetailedProjectApiResult.prototype['type'] = undefined;
  * @member {String} workflowId
  */
 DetailedProjectApiResult.prototype['workflowId'] = undefined;
+
+/**
+ * Test strategy of the project
+ * @member {module:model/TestStrategy} testStrategy
+ */
+DetailedProjectApiResult.prototype['testStrategy'] = undefined;
+
+/**
+ * Coverage mode of test cases of the project
+ * @member {module:model/TestCaseCoverageMode} testCaseCoverageMode
+ */
+DetailedProjectApiResult.prototype['testCaseCoverageMode'] = undefined;
 
 
 

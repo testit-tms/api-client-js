@@ -16,13 +16,13 @@ import ApiClient from '../ApiClient';
 /**
  * The UserNameApiResult model module.
  * @module model/UserNameApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class UserNameApiResult {
     /**
      * Constructs a new <code>UserNameApiResult</code>.
      * @alias module:model/UserNameApiResult
-     * @param id {String} 
+     * @param id {String} Identifier of the user.
      */
     constructor(id) { 
         
@@ -89,11 +89,13 @@ class UserNameApiResult {
 UserNameApiResult.RequiredProperties = ["id"];
 
 /**
+ * Identifier of the user.
  * @member {String} id
  */
 UserNameApiResult.prototype['id'] = undefined;
 
 /**
+ * Name of the user. Absent when the user is not found.
  * @member {String} name
  */
 UserNameApiResult.prototype['name'] = undefined;

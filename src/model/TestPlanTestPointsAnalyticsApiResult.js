@@ -21,7 +21,7 @@ import TestPlanTestPointsTesterGroupApiResult from './TestPlanTestPointsTesterGr
 /**
  * The TestPlanTestPointsAnalyticsApiResult model module.
  * @module model/TestPlanTestPointsAnalyticsApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPlanTestPointsAnalyticsApiResult {
     /**

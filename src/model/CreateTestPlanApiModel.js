@@ -18,7 +18,7 @@ import TestSuiteTestPlanApiModel from './TestSuiteTestPlanApiModel';
 /**
  * The CreateTestPlanApiModel model module.
  * @module model/CreateTestPlanApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class CreateTestPlanApiModel {
     /**
@@ -85,6 +85,12 @@ class CreateTestPlanApiModel {
             if (data.hasOwnProperty('attributes')) {
                 obj['attributes'] = ApiClient.convertToType(data['attributes'], {'String': Object});
             }
+            if (data.hasOwnProperty('url')) {
+                obj['url'] = ApiClient.convertToType(data['url'], 'String');
+            }
+            if (data.hasOwnProperty('bindDefectsToExternalIssueEnabled')) {
+                obj['bindDefectsToExternalIssueEnabled'] = ApiClient.convertToType(data['bindDefectsToExternalIssueEnabled'], 'Boolean');
+            }
             if (data.hasOwnProperty('testSuite')) {
                 obj['testSuite'] = ApiClient.convertToType(data['testSuite'], TestSuiteTestPlanApiModel);
             }
@@ -133,6 +139,10 @@ class CreateTestPlanApiModel {
         // ensure the json data is a string
         if (data['productName'] && !(typeof data['productName'] === 'string' || data['productName'] instanceof String)) {
             throw new Error("Expected the field `productName` to be a primitive type in the JSON string but got " + data['productName']);
+        }
+        // ensure the json data is a string
+        if (data['url'] && !(typeof data['url'] === 'string' || data['url'] instanceof String)) {
+            throw new Error("Expected the field `url` to be a primitive type in the JSON string but got " + data['url']);
         }
         // validate the optional field `testSuite`
         if (data['testSuite']) { // data not null
@@ -206,6 +216,18 @@ CreateTestPlanApiModel.prototype['hasAutomaticDurationTimer'] = undefined;
  * @member {Object.<String, Object>} attributes
  */
 CreateTestPlanApiModel.prototype['attributes'] = undefined;
+
+/**
+ * Url of the task-tracker issue linked to the test plan. Null creates the test plan without a link.
+ * @member {String} url
+ */
+CreateTestPlanApiModel.prototype['url'] = undefined;
+
+/**
+ * Indicates whether created defects are linked to the test plan external issue. Null leaves the existing setting unchanged; when set to true, Url must be specified as well; false disables the linking and removes the existing relation, and removes the linked issue Url too when Url is not specified.
+ * @member {Boolean} bindDefectsToExternalIssueEnabled
+ */
+CreateTestPlanApiModel.prototype['bindDefectsToExternalIssueEnabled'] = undefined;
 
 /**
  * @member {module:model/TestSuiteTestPlanApiModel} testSuite

@@ -17,7 +17,7 @@ import ParameterShortModel from './ParameterShortModel';
 /**
  * The IterationModel model module.
  * @module model/IterationModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class IterationModel {
     /**

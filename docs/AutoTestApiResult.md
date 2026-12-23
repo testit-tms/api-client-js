@@ -18,6 +18,7 @@ Name | Type | Description | Notes
 **isFlaky** | **Boolean** |  | 
 **externalKey** | **String** |  | [optional] 
 **globalId** | **Number** |  | 
+**autoTestCaseGlobalId** | **Number** | Global identifier of the auto test case work item linked with the autotest | [optional] 
 **isDeleted** | **Boolean** |  | 
 **mustBeApproved** | **Boolean** |  | 
 **createdDate** | **Date** |  | 

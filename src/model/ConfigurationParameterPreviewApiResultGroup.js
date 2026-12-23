@@ -18,7 +18,7 @@ import GroupKey from './GroupKey';
 /**
  * The ConfigurationParameterPreviewApiResultGroup model module.
  * @module model/ConfigurationParameterPreviewApiResultGroup
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ConfigurationParameterPreviewApiResultGroup {
     /**

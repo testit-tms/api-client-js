@@ -4,9 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**uri** | **String** |  | [optional] 
+**uri** | **String** |  | 
 **statusCode** | **Number** |  | 
-**requestBody** | **String** |  | [optional] 
+**requestBody** | **String** |  | 
 **requestMeta** | **String** |  | 
 **responseBody** | **String** |  | 
 **responseMeta** | **String** |  | 

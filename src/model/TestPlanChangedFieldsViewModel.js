@@ -17,6 +17,7 @@ import BooleanNullableChangedFieldViewModel from './BooleanNullableChangedFieldV
 import CustomAttributeChangeModel from './CustomAttributeChangeModel';
 import PeriodViewModelChangedFieldViewModel from './PeriodViewModelChangedFieldViewModel';
 import StringArrayChangedFieldViewModel from './StringArrayChangedFieldViewModel';
+import StringChangedFieldViewModel from './StringChangedFieldViewModel';
 import StringChangedFieldWithDiffsViewModel from './StringChangedFieldWithDiffsViewModel';
 import TestPointChangeViewModelChangedFieldViewModel from './TestPointChangeViewModelChangedFieldViewModel';
 import TestResultChangeViewModelChangedFieldViewModel from './TestResultChangeViewModelChangedFieldViewModel';
@@ -25,7 +26,7 @@ import TestSuiteChangeViewModelChangedFieldViewModel from './TestSuiteChangeView
 /**
  * The TestPlanChangedFieldsViewModel model module.
  * @module model/TestPlanChangedFieldsViewModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPlanChangedFieldsViewModel {
     /**
@@ -92,6 +93,12 @@ class TestPlanChangedFieldsViewModel {
             if (data.hasOwnProperty('hasAutomaticDurationTimer')) {
                 obj['hasAutomaticDurationTimer'] = ApiClient.convertToType(data['hasAutomaticDurationTimer'], BooleanNullableChangedFieldViewModel);
             }
+            if (data.hasOwnProperty('url')) {
+                obj['url'] = ApiClient.convertToType(data['url'], StringChangedFieldViewModel);
+            }
+            if (data.hasOwnProperty('bindDefectsToExternalIssueEnabled')) {
+                obj['bindDefectsToExternalIssueEnabled'] = ApiClient.convertToType(data['bindDefectsToExternalIssueEnabled'], BooleanNullableChangedFieldViewModel);
+            }
             if (data.hasOwnProperty('attributes')) {
                 obj['attributes'] = ApiClient.convertToType(data['attributes'], {'String': CustomAttributeChangeModel});
             }
@@ -152,6 +159,14 @@ class TestPlanChangedFieldsViewModel {
         // validate the optional field `hasAutomaticDurationTimer`
         if (data['hasAutomaticDurationTimer']) { // data not null
           BooleanNullableChangedFieldViewModel.validateJSON(data['hasAutomaticDurationTimer']);
+        }
+        // validate the optional field `url`
+        if (data['url']) { // data not null
+          StringChangedFieldViewModel.validateJSON(data['url']);
+        }
+        // validate the optional field `bindDefectsToExternalIssueEnabled`
+        if (data['bindDefectsToExternalIssueEnabled']) { // data not null
+          BooleanNullableChangedFieldViewModel.validateJSON(data['bindDefectsToExternalIssueEnabled']);
         }
 
         return true;
@@ -221,6 +236,16 @@ TestPlanChangedFieldsViewModel.prototype['locking'] = undefined;
  * @member {module:model/BooleanNullableChangedFieldViewModel} hasAutomaticDurationTimer
  */
 TestPlanChangedFieldsViewModel.prototype['hasAutomaticDurationTimer'] = undefined;
+
+/**
+ * @member {module:model/StringChangedFieldViewModel} url
+ */
+TestPlanChangedFieldsViewModel.prototype['url'] = undefined;
+
+/**
+ * @member {module:model/BooleanNullableChangedFieldViewModel} bindDefectsToExternalIssueEnabled
+ */
+TestPlanChangedFieldsViewModel.prototype['bindDefectsToExternalIssueEnabled'] = undefined;
 
 /**
  * @member {Object.<String, module:model/CustomAttributeChangeModel>} attributes

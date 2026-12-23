@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The LinkShortApiResult model module.
  * @module model/LinkShortApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class LinkShortApiResult {
     /**

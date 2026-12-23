@@ -17,7 +17,7 @@ import WorkItemSearchQueryModel from './WorkItemSearchQueryModel';
 /**
  * The FilterModel model module.
  * @module model/FilterModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class FilterModel {
     /**
@@ -26,13 +26,14 @@ class FilterModel {
      * @param createdDate {Date} 
      * @param createdById {String} 
      * @param projectId {String} 
+     * @param fieldsToShow {Object} 
      * @param name {String} 
      * @param id {String} Unique ID of the entity
      * @param isDeleted {Boolean} Indicates if the entity is deleted
      */
-    constructor(createdDate, createdById, projectId, name, id, isDeleted) { 
+    constructor(createdDate, createdById, projectId, fieldsToShow, name, id, isDeleted) { 
         
-        FilterModel.initialize(this, createdDate, createdById, projectId, name, id, isDeleted);
+        FilterModel.initialize(this, createdDate, createdById, projectId, fieldsToShow, name, id, isDeleted);
     }
 
     /**
@@ -40,10 +41,11 @@ class FilterModel {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj, createdDate, createdById, projectId, name, id, isDeleted) { 
+    static initialize(obj, createdDate, createdById, projectId, fieldsToShow, name, id, isDeleted) { 
         obj['createdDate'] = createdDate;
         obj['createdById'] = createdById;
         obj['projectId'] = projectId;
+        obj['fieldsToShow'] = fieldsToShow;
         obj['name'] = name;
         obj['id'] = id;
         obj['isDeleted'] = isDeleted;
@@ -137,7 +139,7 @@ class FilterModel {
 
 }
 
-FilterModel.RequiredProperties = ["createdDate", "createdById", "projectId", "name", "id", "isDeleted"];
+FilterModel.RequiredProperties = ["createdDate", "createdById", "projectId", "fieldsToShow", "name", "id", "isDeleted"];
 
 /**
  * @member {Date} createdDate

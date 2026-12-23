@@ -22,7 +22,7 @@ import TestStatusType from './TestStatusType';
 /**
  * The AutoTestResultsForTestRunModel model module.
  * @module model/AutoTestResultsForTestRunModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AutoTestResultsForTestRunModel {
     /**

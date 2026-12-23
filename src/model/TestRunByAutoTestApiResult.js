@@ -18,7 +18,7 @@ import TestStatusApiResult from './TestStatusApiResult';
 /**
  * The TestRunByAutoTestApiResult model module.
  * @module model/TestRunByAutoTestApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestRunByAutoTestApiResult {
     /**

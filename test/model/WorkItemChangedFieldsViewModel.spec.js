@@ -180,6 +180,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property relatedWorkItems (base name: "relatedWorkItems")', function() {
+      // uncomment below and update the code to test the property relatedWorkItems
+      //var instance = new TestitApiClient.WorkItemChangedFieldsViewModel();
+      //expect(instance).to.be();
+    });
+
   });
 
 }));

@@ -18,7 +18,7 @@ import Inquiry from './Inquiry';
 /**
  * The SearchConfigurationParametersApiModel model module.
  * @module model/SearchConfigurationParametersApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class SearchConfigurationParametersApiModel {
     /**

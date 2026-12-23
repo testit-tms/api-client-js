@@ -60,6 +60,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property isDeleted (base name: "isDeleted")', function() {
+      // uncomment below and update the code to test the property isDeleted
+      //var instance = new TestitApiClient.WorkItemParameterKeyApiResult();
+      //expect(instance).to.be();
+    });
+
   });
 
 }));

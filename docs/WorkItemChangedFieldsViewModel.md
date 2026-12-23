@@ -25,5 +25,6 @@ Name | Type | Description | Notes
 **versionNumber** | [**Int32ChangedFieldViewModel**](Int32ChangedFieldViewModel.md) |  | 
 **entityTypeName** | [**StringChangedFieldViewModel**](StringChangedFieldViewModel.md) |  | 
 **parentId** | [**GuidNullableChangedFieldViewModel**](GuidNullableChangedFieldViewModel.md) |  | 
+**relatedWorkItems** | [**RelatedWorkItemChangeViewModelArrayChangedFieldViewModel**](RelatedWorkItemChangeViewModelArrayChangedFieldViewModel.md) |  | [optional] 
 
 

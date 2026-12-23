@@ -17,7 +17,7 @@ import AttachmentChangeViewModel from './AttachmentChangeViewModel';
 /**
  * The AttachmentChangeViewModelArrayChangedFieldViewModel model module.
  * @module model/AttachmentChangeViewModelArrayChangedFieldViewModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AttachmentChangeViewModelArrayChangedFieldViewModel {
     /**

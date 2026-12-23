@@ -18,7 +18,7 @@ import GroupKey from './GroupKey';
 /**
  * The ExternalIssueApiFieldSuggestionGroup model module.
  * @module model/ExternalIssueApiFieldSuggestionGroup
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ExternalIssueApiFieldSuggestionGroup {
     /**

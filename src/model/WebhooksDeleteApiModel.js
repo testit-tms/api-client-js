@@ -18,7 +18,7 @@ import WebhooksExtractionApiModel from './WebhooksExtractionApiModel';
 /**
  * The WebhooksDeleteApiModel model module.
  * @module model/WebhooksDeleteApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WebhooksDeleteApiModel {
     /**

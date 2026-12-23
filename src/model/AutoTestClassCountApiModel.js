@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AutoTestClassCountApiModel model module.
  * @module model/AutoTestClassCountApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AutoTestClassCountApiModel {
     /**

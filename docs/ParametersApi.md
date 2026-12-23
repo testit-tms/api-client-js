@@ -162,7 +162,7 @@ Identity.Application.apiKey = 'YOUR API KEY';
 
 let apiInstance = new TestitApiClient.ParametersApi();
 let opts = {
-  'parameterKeyIds': ["null"], // [String] | 
+  'workItemParameterIds': ["null"], // [String] | 
   'name': "name_example", // String | 
   'isDeleted': true, // Boolean | 
   'projectIds': ["null"], // [String] | 
@@ -185,7 +185,7 @@ apiInstance.apiV2ParametersGroupsGet(opts).then((data) => {
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **parameterKeyIds** | [**[String]**](String.md)|  | [optional] 
+ **workItemParameterIds** | [**[String]**](String.md)|  | [optional] 
  **name** | **String**|  | [optional] 
  **isDeleted** | **Boolean**|  | [optional] 
  **projectIds** | [**[String]**](String.md)|  | [optional] 

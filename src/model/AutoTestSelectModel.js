@@ -18,7 +18,7 @@ import AutoTestsExtractionModel from './AutoTestsExtractionModel';
 /**
  * The AutoTestSelectModel model module.
  * @module model/AutoTestSelectModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AutoTestSelectModel {
     /**

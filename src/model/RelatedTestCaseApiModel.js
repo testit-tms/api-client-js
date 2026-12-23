@@ -14,19 +14,19 @@
 import ApiClient from '../ApiClient';
 
 /**
- * The AssignAutoTestCaseIdApiModel model module.
- * @module model/AssignAutoTestCaseIdApiModel
- * @version 7.2.7
+ * The RelatedTestCaseApiModel model module.
+ * @module model/RelatedTestCaseApiModel
+ * @version 7.2.8
  */
-class AssignAutoTestCaseIdApiModel {
+class RelatedTestCaseApiModel {
     /**
-     * Constructs a new <code>AssignAutoTestCaseIdApiModel</code>.
-     * @alias module:model/AssignAutoTestCaseIdApiModel
-     * @param id {String} Unique ID of the automated test case
+     * Constructs a new <code>RelatedTestCaseApiModel</code>.
+     * @alias module:model/RelatedTestCaseApiModel
+     * @param id {String} Unique identifier of the related test case
      */
     constructor(id) { 
         
-        AssignAutoTestCaseIdApiModel.initialize(this, id);
+        RelatedTestCaseApiModel.initialize(this, id);
     }
 
     /**
@@ -39,15 +39,15 @@ class AssignAutoTestCaseIdApiModel {
     }
 
     /**
-     * Constructs a <code>AssignAutoTestCaseIdApiModel</code> from a plain JavaScript object, optionally creating a new instance.
+     * Constructs a <code>RelatedTestCaseApiModel</code> from a plain JavaScript object, optionally creating a new instance.
      * Copies all relevant properties from <code>data</code> to <code>obj</code> if supplied or a new instance if not.
      * @param {Object} data The plain JavaScript object bearing properties of interest.
-     * @param {module:model/AssignAutoTestCaseIdApiModel} obj Optional instance to populate.
-     * @return {module:model/AssignAutoTestCaseIdApiModel} The populated <code>AssignAutoTestCaseIdApiModel</code> instance.
+     * @param {module:model/RelatedTestCaseApiModel} obj Optional instance to populate.
+     * @return {module:model/RelatedTestCaseApiModel} The populated <code>RelatedTestCaseApiModel</code> instance.
      */
     static constructFromObject(data, obj) {
         if (data) {
-            obj = obj || new AssignAutoTestCaseIdApiModel();
+            obj = obj || new RelatedTestCaseApiModel();
 
             if (data.hasOwnProperty('id')) {
                 obj['id'] = ApiClient.convertToType(data['id'], 'String');
@@ -57,13 +57,13 @@ class AssignAutoTestCaseIdApiModel {
     }
 
     /**
-     * Validates the JSON data with respect to <code>AssignAutoTestCaseIdApiModel</code>.
+     * Validates the JSON data with respect to <code>RelatedTestCaseApiModel</code>.
      * @param {Object} data The plain JavaScript object bearing properties of interest.
-     * @return {boolean} to indicate whether the JSON data is valid with respect to <code>AssignAutoTestCaseIdApiModel</code>.
+     * @return {boolean} to indicate whether the JSON data is valid with respect to <code>RelatedTestCaseApiModel</code>.
      */
     static validateJSON(data) {
         // check to make sure all required properties are present in the JSON string
-        for (const property of AssignAutoTestCaseIdApiModel.RequiredProperties) {
+        for (const property of RelatedTestCaseApiModel.RequiredProperties) {
             if (!data.hasOwnProperty(property)) {
                 throw new Error("The required field `" + property + "` is not found in the JSON data: " + JSON.stringify(data));
             }
@@ -79,18 +79,18 @@ class AssignAutoTestCaseIdApiModel {
 
 }
 
-AssignAutoTestCaseIdApiModel.RequiredProperties = ["id"];
+RelatedTestCaseApiModel.RequiredProperties = ["id"];
 
 /**
- * Unique ID of the automated test case
+ * Unique identifier of the related test case
  * @member {String} id
  */
-AssignAutoTestCaseIdApiModel.prototype['id'] = undefined;
+RelatedTestCaseApiModel.prototype['id'] = undefined;
 
 
 
 
 
 
-export default AssignAutoTestCaseIdApiModel;
+export default RelatedTestCaseApiModel;
 

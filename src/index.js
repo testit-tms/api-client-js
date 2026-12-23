@@ -22,8 +22,8 @@ import AIServiceModelApiResultReply from './model/AIServiceModelApiResultReply';
 import ActionUpdate from './model/ActionUpdate';
 import ApiExternalServiceCategory from './model/ApiExternalServiceCategory';
 import AssignAttachmentApiModel from './model/AssignAttachmentApiModel';
-import AssignAutoTestCaseIdApiModel from './model/AssignAutoTestCaseIdApiModel';
 import AssignIterationApiModel from './model/AssignIterationApiModel';
+import AssignRelatedTestCaseIdApiModel from './model/AssignRelatedTestCaseIdApiModel';
 import AttachmentApiResult from './model/AttachmentApiResult';
 import AttachmentChangeViewModel from './model/AttachmentChangeViewModel';
 import AttachmentChangeViewModelArrayChangedFieldViewModel from './model/AttachmentChangeViewModelArrayChangedFieldViewModel';
@@ -37,8 +37,8 @@ import AutoTestApiResult from './model/AutoTestApiResult';
 import AutoTestAverageDurationApiResult from './model/AutoTestAverageDurationApiResult';
 import AutoTestBulkDeleteApiModel from './model/AutoTestBulkDeleteApiModel';
 import AutoTestBulkDeleteApiResult from './model/AutoTestBulkDeleteApiResult';
-import AutoTestCaseApiModel from './model/AutoTestCaseApiModel';
-import AutoTestCaseResult from './model/AutoTestCaseResult';
+import AutoTestCase from './model/AutoTestCase';
+import AutoTestCaseModel from './model/AutoTestCaseModel';
 import AutoTestChangeViewModel from './model/AutoTestChangeViewModel';
 import AutoTestChangeViewModelArrayChangedFieldViewModel from './model/AutoTestChangeViewModelArrayChangedFieldViewModel';
 import AutoTestClassCountApiModel from './model/AutoTestClassCountApiModel';
@@ -48,6 +48,7 @@ import AutoTestFilterApiModel from './model/AutoTestFilterApiModel';
 import AutoTestFilterModel from './model/AutoTestFilterModel';
 import AutoTestFlakyBulkApiModel from './model/AutoTestFlakyBulkApiModel';
 import AutoTestIdModel from './model/AutoTestIdModel';
+import AutoTestLayerModel from './model/AutoTestLayerModel';
 import AutoTestModel from './model/AutoTestModel';
 import AutoTestModelV2GetModel from './model/AutoTestModelV2GetModel';
 import AutoTestNamespaceApiResult from './model/AutoTestNamespaceApiResult';
@@ -87,6 +88,7 @@ import BackgroundJobState from './model/BackgroundJobState';
 import BackgroundJobType from './model/BackgroundJobType';
 import BooleanChangedFieldViewModel from './model/BooleanChangedFieldViewModel';
 import BooleanNullableChangedFieldViewModel from './model/BooleanNullableChangedFieldViewModel';
+import CloneTestPlanApiModel from './model/CloneTestPlanApiModel';
 import CollectionFilter from './model/CollectionFilter';
 import CollectionOperator from './model/CollectionOperator';
 import CompositeFilter from './model/CompositeFilter';
@@ -133,7 +135,6 @@ import CreateTestRunAndFillByWorkItemsApiModel from './model/CreateTestRunAndFil
 import CreateTestStatusApiModel from './model/CreateTestStatusApiModel';
 import CreateWorkItemApiModel from './model/CreateWorkItemApiModel';
 import CreateWorkItemCommentApiModel from './model/CreateWorkItemCommentApiModel';
-import CreateWorkItemPreviewsApiModel from './model/CreateWorkItemPreviewsApiModel';
 import CreateWorkflowApiModel from './model/CreateWorkflowApiModel';
 import CustomAttributeApiResult from './model/CustomAttributeApiResult';
 import CustomAttributeChangeModel from './model/CustomAttributeChangeModel';
@@ -198,8 +199,6 @@ import FieldFilter from './model/FieldFilter';
 import Filter from './model/Filter';
 import FilterModel from './model/FilterModel';
 import FilterOperator from './model/FilterOperator';
-import GenerateWorkItemPreviewsApiModel from './model/GenerateWorkItemPreviewsApiModel';
-import GenerateWorkItemPreviewsApiResult from './model/GenerateWorkItemPreviewsApiResult';
 import GetAIServiceModelsApiModel from './model/GetAIServiceModelsApiModel';
 import GetExternalFormApiResult from './model/GetExternalFormApiResult';
 import GetExternalIssueSuggestionsApiModel from './model/GetExternalIssueSuggestionsApiModel';
@@ -265,8 +264,6 @@ import ParameterShortModel from './model/ParameterShortModel';
 import ParametersFilterApiModel from './model/ParametersFilterApiModel';
 import PeriodViewModel from './model/PeriodViewModel';
 import PeriodViewModelChangedFieldViewModel from './model/PeriodViewModelChangedFieldViewModel';
-import PreviewsIssueLinkApiModel from './model/PreviewsIssueLinkApiModel';
-import PreviewsIssueLinkApiResult from './model/PreviewsIssueLinkApiResult';
 import ProblemDetails from './model/ProblemDetails';
 import ProjectApiResult from './model/ProjectApiResult';
 import ProjectAttributesFilterModel from './model/ProjectAttributesFilterModel';
@@ -294,6 +291,10 @@ import ProjectTestPlansFilterModel from './model/ProjectTestPlansFilterModel';
 import ProjectType from './model/ProjectType';
 import ProjectTypeModel from './model/ProjectTypeModel';
 import ProjectsFilterModel from './model/ProjectsFilterModel';
+import RelatedTestCaseApiModel from './model/RelatedTestCaseApiModel';
+import RelatedTestCaseResult from './model/RelatedTestCaseResult';
+import RelatedWorkItemChangeViewModel from './model/RelatedWorkItemChangeViewModel';
+import RelatedWorkItemChangeViewModelArrayChangedFieldViewModel from './model/RelatedWorkItemChangeViewModelArrayChangedFieldViewModel';
 import ReplaceProjectExternalServiceApiModel from './model/ReplaceProjectExternalServiceApiModel';
 import RequestType from './model/RequestType';
 import RequestTypeApiModel from './model/RequestTypeApiModel';
@@ -341,6 +342,7 @@ import TagModel from './model/TagModel';
 import TagShortApiResult from './model/TagShortApiResult';
 import TagsExtractionApiModel from './model/TagsExtractionApiModel';
 import TagsFilterApiModel from './model/TagsFilterApiModel';
+import TestCaseCoverageMode from './model/TestCaseCoverageMode';
 import TestPlanApiResult from './model/TestPlanApiResult';
 import TestPlanChangeModel from './model/TestPlanChangeModel';
 import TestPlanChangedFieldsViewModel from './model/TestPlanChangedFieldsViewModel';
@@ -399,7 +401,6 @@ import TestPointShortApiResult from './model/TestPointShortApiResult';
 import TestPointShortModel from './model/TestPointShortModel';
 import TestPointShortResponseModel from './model/TestPointShortResponseModel';
 import TestPointStatus from './model/TestPointStatus';
-import TestPointWithLastResultResponseModel from './model/TestPointWithLastResultResponseModel';
 import TestPointsExtractionModel from './model/TestPointsExtractionModel';
 import TestResultApiResult from './model/TestResultApiResult';
 import TestResultChangeViewModel from './model/TestResultChangeViewModel';
@@ -450,6 +451,7 @@ import TestStatusApiType from './model/TestStatusApiType';
 import TestStatusModel from './model/TestStatusModel';
 import TestStatusShortApiResult from './model/TestStatusShortApiResult';
 import TestStatusType from './model/TestStatusType';
+import TestStrategy from './model/TestStrategy';
 import TestSuiteApiResult from './model/TestSuiteApiResult';
 import TestSuiteChangeViewModel from './model/TestSuiteChangeViewModel';
 import TestSuiteChangeViewModelChangedFieldViewModel from './model/TestSuiteChangeViewModelChangedFieldViewModel';
@@ -535,8 +537,6 @@ import WorkItemMovePostModel from './model/WorkItemMovePostModel';
 import WorkItemParameterKeyApiModel from './model/WorkItemParameterKeyApiModel';
 import WorkItemParameterKeyApiResult from './model/WorkItemParameterKeyApiResult';
 import WorkItemParameterKeyModel from './model/WorkItemParameterKeyModel';
-import WorkItemPreviewApiModel from './model/WorkItemPreviewApiModel';
-import WorkItemPreviewStepApiModel from './model/WorkItemPreviewStepApiModel';
 import WorkItemPriority from './model/WorkItemPriority';
 import WorkItemPriorityApiModel from './model/WorkItemPriorityApiModel';
 import WorkItemPriorityModel from './model/WorkItemPriorityModel';
@@ -575,6 +575,7 @@ import WorkflowStatusApiModel from './model/WorkflowStatusApiModel';
 import WorkflowStatusApiResult from './model/WorkflowStatusApiResult';
 import AttachmentsApi from './api/AttachmentsApi';
 import AutoTestsApi from './api/AutoTestsApi';
+import AutoTestsProjectApi from './api/AutoTestsProjectApi';
 import BackgroundJobsApi from './api/BackgroundJobsApi';
 import ConfigurationParametersApi from './api/ConfigurationParametersApi';
 import ConfigurationsApi from './api/ConfigurationsApi';
@@ -639,7 +640,7 @@ import WorkflowsApi from './api/WorkflowsApi';
 * </pre>
 * </p>
 * @module index
-* @version 7.2.7
+* @version 7.2.8
 */
 export {
     /**
@@ -703,16 +704,16 @@ export {
     AssignAttachmentApiModel,
 
     /**
-     * The AssignAutoTestCaseIdApiModel model constructor.
-     * @property {module:model/AssignAutoTestCaseIdApiModel}
-     */
-    AssignAutoTestCaseIdApiModel,
-
-    /**
      * The AssignIterationApiModel model constructor.
      * @property {module:model/AssignIterationApiModel}
      */
     AssignIterationApiModel,
+
+    /**
+     * The AssignRelatedTestCaseIdApiModel model constructor.
+     * @property {module:model/AssignRelatedTestCaseIdApiModel}
+     */
+    AssignRelatedTestCaseIdApiModel,
 
     /**
      * The AttachmentApiResult model constructor.
@@ -793,16 +794,16 @@ export {
     AutoTestBulkDeleteApiResult,
 
     /**
-     * The AutoTestCaseApiModel model constructor.
-     * @property {module:model/AutoTestCaseApiModel}
+     * The AutoTestCase model constructor.
+     * @property {module:model/AutoTestCase}
      */
-    AutoTestCaseApiModel,
+    AutoTestCase,
 
     /**
-     * The AutoTestCaseResult model constructor.
-     * @property {module:model/AutoTestCaseResult}
+     * The AutoTestCaseModel model constructor.
+     * @property {module:model/AutoTestCaseModel}
      */
-    AutoTestCaseResult,
+    AutoTestCaseModel,
 
     /**
      * The AutoTestChangeViewModel model constructor.
@@ -857,6 +858,12 @@ export {
      * @property {module:model/AutoTestIdModel}
      */
     AutoTestIdModel,
+
+    /**
+     * The AutoTestLayerModel model constructor.
+     * @property {module:model/AutoTestLayerModel}
+     */
+    AutoTestLayerModel,
 
     /**
      * The AutoTestModel model constructor.
@@ -1091,6 +1098,12 @@ export {
      * @property {module:model/BooleanNullableChangedFieldViewModel}
      */
     BooleanNullableChangedFieldViewModel,
+
+    /**
+     * The CloneTestPlanApiModel model constructor.
+     * @property {module:model/CloneTestPlanApiModel}
+     */
+    CloneTestPlanApiModel,
 
     /**
      * The CollectionFilter model constructor.
@@ -1367,12 +1380,6 @@ export {
      * @property {module:model/CreateWorkItemCommentApiModel}
      */
     CreateWorkItemCommentApiModel,
-
-    /**
-     * The CreateWorkItemPreviewsApiModel model constructor.
-     * @property {module:model/CreateWorkItemPreviewsApiModel}
-     */
-    CreateWorkItemPreviewsApiModel,
 
     /**
      * The CreateWorkflowApiModel model constructor.
@@ -1757,18 +1764,6 @@ export {
      * @property {module:model/FilterOperator}
      */
     FilterOperator,
-
-    /**
-     * The GenerateWorkItemPreviewsApiModel model constructor.
-     * @property {module:model/GenerateWorkItemPreviewsApiModel}
-     */
-    GenerateWorkItemPreviewsApiModel,
-
-    /**
-     * The GenerateWorkItemPreviewsApiResult model constructor.
-     * @property {module:model/GenerateWorkItemPreviewsApiResult}
-     */
-    GenerateWorkItemPreviewsApiResult,
 
     /**
      * The GetAIServiceModelsApiModel model constructor.
@@ -2161,18 +2156,6 @@ export {
     PeriodViewModelChangedFieldViewModel,
 
     /**
-     * The PreviewsIssueLinkApiModel model constructor.
-     * @property {module:model/PreviewsIssueLinkApiModel}
-     */
-    PreviewsIssueLinkApiModel,
-
-    /**
-     * The PreviewsIssueLinkApiResult model constructor.
-     * @property {module:model/PreviewsIssueLinkApiResult}
-     */
-    PreviewsIssueLinkApiResult,
-
-    /**
      * The ProblemDetails model constructor.
      * @property {module:model/ProblemDetails}
      */
@@ -2333,6 +2316,30 @@ export {
      * @property {module:model/ProjectsFilterModel}
      */
     ProjectsFilterModel,
+
+    /**
+     * The RelatedTestCaseApiModel model constructor.
+     * @property {module:model/RelatedTestCaseApiModel}
+     */
+    RelatedTestCaseApiModel,
+
+    /**
+     * The RelatedTestCaseResult model constructor.
+     * @property {module:model/RelatedTestCaseResult}
+     */
+    RelatedTestCaseResult,
+
+    /**
+     * The RelatedWorkItemChangeViewModel model constructor.
+     * @property {module:model/RelatedWorkItemChangeViewModel}
+     */
+    RelatedWorkItemChangeViewModel,
+
+    /**
+     * The RelatedWorkItemChangeViewModelArrayChangedFieldViewModel model constructor.
+     * @property {module:model/RelatedWorkItemChangeViewModelArrayChangedFieldViewModel}
+     */
+    RelatedWorkItemChangeViewModelArrayChangedFieldViewModel,
 
     /**
      * The ReplaceProjectExternalServiceApiModel model constructor.
@@ -2615,6 +2622,12 @@ export {
      * @property {module:model/TagsFilterApiModel}
      */
     TagsFilterApiModel,
+
+    /**
+     * The TestCaseCoverageMode model constructor.
+     * @property {module:model/TestCaseCoverageMode}
+     */
+    TestCaseCoverageMode,
 
     /**
      * The TestPlanApiResult model constructor.
@@ -2965,12 +2978,6 @@ export {
     TestPointStatus,
 
     /**
-     * The TestPointWithLastResultResponseModel model constructor.
-     * @property {module:model/TestPointWithLastResultResponseModel}
-     */
-    TestPointWithLastResultResponseModel,
-
-    /**
      * The TestPointsExtractionModel model constructor.
      * @property {module:model/TestPointsExtractionModel}
      */
@@ -3269,6 +3276,12 @@ export {
      * @property {module:model/TestStatusType}
      */
     TestStatusType,
+
+    /**
+     * The TestStrategy model constructor.
+     * @property {module:model/TestStrategy}
+     */
+    TestStrategy,
 
     /**
      * The TestSuiteApiResult model constructor.
@@ -3781,18 +3794,6 @@ export {
     WorkItemParameterKeyModel,
 
     /**
-     * The WorkItemPreviewApiModel model constructor.
-     * @property {module:model/WorkItemPreviewApiModel}
-     */
-    WorkItemPreviewApiModel,
-
-    /**
-     * The WorkItemPreviewStepApiModel model constructor.
-     * @property {module:model/WorkItemPreviewStepApiModel}
-     */
-    WorkItemPreviewStepApiModel,
-
-    /**
      * The WorkItemPriority model constructor.
      * @property {module:model/WorkItemPriority}
      */
@@ -4019,6 +4020,12 @@ export {
     * @property {module:api/AutoTestsApi}
     */
     AutoTestsApi,
+
+    /**
+    * The AutoTestsProjectApi service constructor.
+    * @property {module:api/AutoTestsProjectApi}
+    */
+    AutoTestsProjectApi,
 
     /**
     * The BackgroundJobsApi service constructor.

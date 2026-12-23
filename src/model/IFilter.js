@@ -21,7 +21,7 @@ import JsonElement from './JsonElement';
 /**
  * The IFilter model module.
  * @module model/IFilter
- * @version 7.2.7
+ * @version 7.2.8
  */
 class IFilter {
     /**

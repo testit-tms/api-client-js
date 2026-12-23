@@ -126,6 +126,18 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property url (base name: "url")', function() {
+      // uncomment below and update the code to test the property url
+      //var instance = new TestitApiClient.UpdateTestPlanApiModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property bindDefectsToExternalIssueEnabled (base name: "bindDefectsToExternalIssueEnabled")', function() {
+      // uncomment below and update the code to test the property bindDefectsToExternalIssueEnabled
+      //var instance = new TestitApiClient.UpdateTestPlanApiModel();
+      //expect(instance).to.be();
+    });
+
   });
 
 }));

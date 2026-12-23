@@ -18,7 +18,7 @@ import WorkflowShortApiResult from './WorkflowShortApiResult';
 /**
  * The WorkflowShortApiResultGroup model module.
  * @module model/WorkflowShortApiResultGroup
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkflowShortApiResultGroup {
     /**

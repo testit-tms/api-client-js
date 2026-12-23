@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TestResultsStatisticsFailureCategoriesApiResult model module.
  * @module model/TestResultsStatisticsFailureCategoriesApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestResultsStatisticsFailureCategoriesApiResult {
     /**

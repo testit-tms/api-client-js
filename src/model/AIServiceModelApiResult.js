@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AIServiceModelApiResult model module.
  * @module model/AIServiceModelApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AIServiceModelApiResult {
     /**

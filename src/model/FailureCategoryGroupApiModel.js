@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The FailureCategoryGroupApiModel model module.
  * @module model/FailureCategoryGroupApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class FailureCategoryGroupApiModel {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The WorkItemChangedAttributeViewModel model module.
  * @module model/WorkItemChangedAttributeViewModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemChangedAttributeViewModel {
     /**

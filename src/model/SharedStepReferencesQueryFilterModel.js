@@ -20,7 +20,7 @@ import WorkItemTypeModel from './WorkItemTypeModel';
 /**
  * The SharedStepReferencesQueryFilterModel model module.
  * @module model/SharedStepReferencesQueryFilterModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class SharedStepReferencesQueryFilterModel {
     /**

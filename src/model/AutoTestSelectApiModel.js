@@ -18,7 +18,7 @@ import AutoTestFilterApiModel from './AutoTestFilterApiModel';
 /**
  * The AutoTestSelectApiModel model module.
  * @module model/AutoTestSelectApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class AutoTestSelectApiModel {
     /**

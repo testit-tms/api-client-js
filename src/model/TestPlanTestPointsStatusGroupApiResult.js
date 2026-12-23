@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TestPlanTestPointsStatusGroupApiResult model module.
  * @module model/TestPlanTestPointsStatusGroupApiResult
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestPlanTestPointsStatusGroupApiResult {
     /**

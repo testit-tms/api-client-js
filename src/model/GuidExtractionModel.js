@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GuidExtractionModel model module.
  * @module model/GuidExtractionModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class GuidExtractionModel {
     /**

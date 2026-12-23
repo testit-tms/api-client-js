@@ -17,7 +17,7 @@ import WorkItemLinkChangeViewModel from './WorkItemLinkChangeViewModel';
 /**
  * The WorkItemLinkChangeViewModelArrayChangedFieldViewModel model module.
  * @module model/WorkItemLinkChangeViewModelArrayChangedFieldViewModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class WorkItemLinkChangeViewModelArrayChangedFieldViewModel {
     /**

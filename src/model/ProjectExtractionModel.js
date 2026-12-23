@@ -17,7 +17,7 @@ import GuidExtractionModel from './GuidExtractionModel';
 /**
  * The ProjectExtractionModel model module.
  * @module model/ProjectExtractionModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class ProjectExtractionModel {
     /**

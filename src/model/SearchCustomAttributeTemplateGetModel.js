@@ -18,7 +18,7 @@ import ProjectShortestModel from './ProjectShortestModel';
 /**
  * The SearchCustomAttributeTemplateGetModel model module.
  * @module model/SearchCustomAttributeTemplateGetModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class SearchCustomAttributeTemplateGetModel {
     /**

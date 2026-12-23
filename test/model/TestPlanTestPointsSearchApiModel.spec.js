@@ -192,6 +192,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property inquiryFilter (base name: "inquiryFilter")', function() {
+      // uncomment below and update the code to test the property inquiryFilter
+      //var instance = new TestitApiClient.TestPlanTestPointsSearchApiModel();
+      //expect(instance).to.be();
+    });
+
   });
 
 }));

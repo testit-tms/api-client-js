@@ -17,7 +17,7 @@ import GuidExtractionModel from './GuidExtractionModel';
 /**
  * The TestResultsExtractionApiModel model module.
  * @module model/TestResultsExtractionApiModel
- * @version 7.2.7
+ * @version 7.2.8
  */
 class TestResultsExtractionApiModel {
     /**
