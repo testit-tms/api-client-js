@@ -18,7 +18,7 @@ import TestPlanStatusModel from './TestPlanStatusModel';
 /**
  * The TestPlanModel model module.
  * @module model/TestPlanModel
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class TestPlanModel {
     /**

@@ -144,6 +144,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property externalId (base name: "externalId")', function() {
+      // uncomment below and update the code to test the property externalId
+      //var instance = new TestitApiClient.WorkItemApiResult();
+      //expect(instance).to.be();
+    });
+
     it('should have the property attributes (base name: "attributes")', function() {
       // uncomment below and update the code to test the property attributes
       //var instance = new TestitApiClient.WorkItemApiResult();

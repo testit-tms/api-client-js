@@ -18,7 +18,7 @@ import TestPlanTestPointsSearchStatusCountersApiResult from './TestPlanTestPoint
 /**
  * The TestPlanTestPointsGroupSearchApiResult model module.
  * @module model/TestPlanTestPointsGroupSearchApiResult
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class TestPlanTestPointsGroupSearchApiResult {
     /**

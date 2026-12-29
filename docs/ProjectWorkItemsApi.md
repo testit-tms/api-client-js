@@ -4,8 +4,6 @@ All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**apiV2ProjectsProjectIdWorkItemsPreviewsBulkPost**](ProjectWorkItemsApi.md#apiV2ProjectsProjectIdWorkItemsPreviewsBulkPost) | **POST** /api/v2/projects/{projectId}/work-items/previews/bulk | 
-[**apiV2ProjectsProjectIdWorkItemsPreviewsPost**](ProjectWorkItemsApi.md#apiV2ProjectsProjectIdWorkItemsPreviewsPost) | **POST** /api/v2/projects/{projectId}/work-items/previews | 
 [**apiV2ProjectsProjectIdWorkItemsSearchGroupedPost**](ProjectWorkItemsApi.md#apiV2ProjectsProjectIdWorkItemsSearchGroupedPost) | **POST** /api/v2/projects/{projectId}/workItems/search/grouped | Search for work items and group results by attribute
 [**apiV2ProjectsProjectIdWorkItemsSearchIdPost**](ProjectWorkItemsApi.md#apiV2ProjectsProjectIdWorkItemsSearchIdPost) | **POST** /api/v2/projects/{projectId}/workItems/search/id | Search for work items and extract IDs only
 [**apiV2ProjectsProjectIdWorkItemsSearchPost**](ProjectWorkItemsApi.md#apiV2ProjectsProjectIdWorkItemsSearchPost) | **POST** /api/v2/projects/{projectId}/workItems/search | Search for work items
@@ -13,120 +11,6 @@ Method | HTTP request | Description
 [**apiV2ProjectsProjectIdWorkItemsTagsGet**](ProjectWorkItemsApi.md#apiV2ProjectsProjectIdWorkItemsTagsGet) | **GET** /api/v2/projects/{projectId}/workItems/tags | Get WorkItems Tags
 [**getWorkItemsByProjectId**](ProjectWorkItemsApi.md#getWorkItemsByProjectId) | **GET** /api/v2/projects/{projectId}/workItems | Get project work items
 
-
-
-## apiV2ProjectsProjectIdWorkItemsPreviewsBulkPost
-
-> apiV2ProjectsProjectIdWorkItemsPreviewsBulkPost(projectId, opts)
-
-
-
-### Example
-
-```javascript
-import TestitApiClient from 'testit-api-client';
-let defaultClient = TestitApiClient.ApiClient.instance;
-// Configure API key authorization: PrivateToken
-let PrivateToken = defaultClient.authentications['PrivateToken'];
-PrivateToken.apiKey = 'YOUR API KEY';
-// Uncomment the following line to set a prefix for the API key, e.g. "Token" (defaults to null)
-//PrivateToken.apiKeyPrefix = 'Token';
-// Configure API key authorization: Cookies
-let Cookies = defaultClient.authentications['Cookies'];
-Cookies.apiKey = 'YOUR API KEY';
-// Uncomment the following line to set a prefix for the API key, e.g. "Token" (defaults to null)
-//Cookies.apiKeyPrefix = 'Token';
-
-let apiInstance = new TestitApiClient.ProjectWorkItemsApi();
-let projectId = "projectId_example"; // String | Internal (UUID) or global (integer) identifier
-let opts = {
-  'createWorkItemPreviewsApiModel': new TestitApiClient.CreateWorkItemPreviewsApiModel() // CreateWorkItemPreviewsApiModel | 
-};
-apiInstance.apiV2ProjectsProjectIdWorkItemsPreviewsBulkPost(projectId, opts).then(() => {
-  console.log('API called successfully.');
-}, (error) => {
-  console.error(error);
-});
-
-```
-
-### Parameters
-
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **projectId** | **String**| Internal (UUID) or global (integer) identifier | 
- **createWorkItemPreviewsApiModel** | [**CreateWorkItemPreviewsApiModel**](CreateWorkItemPreviewsApiModel.md)|  | [optional] 
-
-### Return type
-
-null (empty response body)
-
-### Authorization
-
-[PrivateToken](../README.md#PrivateToken), [Cookies](../README.md#Cookies)
-
-### HTTP request headers
-
-- **Content-Type**: application/json
-- **Accept**: application/json
-
-
-## apiV2ProjectsProjectIdWorkItemsPreviewsPost
-
-> GenerateWorkItemPreviewsApiResult apiV2ProjectsProjectIdWorkItemsPreviewsPost(projectId, opts)
-
-
-
-### Example
-
-```javascript
-import TestitApiClient from 'testit-api-client';
-let defaultClient = TestitApiClient.ApiClient.instance;
-// Configure API key authorization: PrivateToken
-let PrivateToken = defaultClient.authentications['PrivateToken'];
-PrivateToken.apiKey = 'YOUR API KEY';
-// Uncomment the following line to set a prefix for the API key, e.g. "Token" (defaults to null)
-//PrivateToken.apiKeyPrefix = 'Token';
-// Configure API key authorization: Cookies
-let Cookies = defaultClient.authentications['Cookies'];
-Cookies.apiKey = 'YOUR API KEY';
-// Uncomment the following line to set a prefix for the API key, e.g. "Token" (defaults to null)
-//Cookies.apiKeyPrefix = 'Token';
-
-let apiInstance = new TestitApiClient.ProjectWorkItemsApi();
-let projectId = "projectId_example"; // String | Internal (UUID) or global (integer) identifier
-let opts = {
-  'generateWorkItemPreviewsApiModel': new TestitApiClient.GenerateWorkItemPreviewsApiModel() // GenerateWorkItemPreviewsApiModel | 
-};
-apiInstance.apiV2ProjectsProjectIdWorkItemsPreviewsPost(projectId, opts).then((data) => {
-  console.log('API called successfully. Returned data: ' + data);
-}, (error) => {
-  console.error(error);
-});
-
-```
-
-### Parameters
-
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **projectId** | **String**| Internal (UUID) or global (integer) identifier | 
- **generateWorkItemPreviewsApiModel** | [**GenerateWorkItemPreviewsApiModel**](GenerateWorkItemPreviewsApiModel.md)|  | [optional] 
-
-### Return type
-
-[**GenerateWorkItemPreviewsApiResult**](GenerateWorkItemPreviewsApiResult.md)
-
-### Authorization
-
-[PrivateToken](../README.md#PrivateToken), [Cookies](../README.md#Cookies)
-
-### HTTP request headers
-
-- **Content-Type**: application/json
-- **Accept**: application/json
 
 
 ## apiV2ProjectsProjectIdWorkItemsSearchGroupedPost
@@ -405,7 +289,7 @@ Name | Type | Description  | Notes
 
 Get WorkItems Tags
 
-  Use case    User sets project internal identifier    User runs method execution    System returns work items tags
+ Use case  User sets project internal identifier  User runs method execution  System returns work items tags
 
 ### Example
 
@@ -464,7 +348,7 @@ Name | Type | Description  | Notes
 
 Get project work items
 
-  Use case    User sets project internal or global identifier    [Optional] User sets isDeleted field value    User runs method execution    System search project    [Optional] If User sets isDeleted field value as true, System search all deleted workitems related to project    [Optional] If User sets isDeleted field value as false, System search all workitems related to project which are not deleted    If User did not set isDeleted field value, System search all  workitems related to project    System returns array of found workitems (listed in response model)
+ Use case  User sets project internal or global identifier  [Optional] User sets isDeleted field value  User runs method execution  System search project  [Optional] If User sets isDeleted field value as true, System search all deleted workitems related to project  [Optional] If User sets isDeleted field value as false, System search all workitems related to project which are not deleted  If User did not set isDeleted field value, System search all  workitems related to project  System returns array of found workitems (listed in response model)
 
 ### Example
 

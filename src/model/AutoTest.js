@@ -12,6 +12,7 @@
  */
 
 import ApiClient from '../ApiClient';
+import AutoTestCase from './AutoTestCase';
 import AutoTestStep from './AutoTestStep';
 import ConfigurationShort from './ConfigurationShort';
 import Label from './Label';
@@ -20,7 +21,7 @@ import LinkApiResult from './LinkApiResult';
 /**
  * The AutoTest model module.
  * @module model/AutoTest
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class AutoTest {
     /**
@@ -153,6 +154,9 @@ class AutoTest {
             if (data.hasOwnProperty('stabilityPercentage')) {
                 obj['stabilityPercentage'] = ApiClient.convertToType(data['stabilityPercentage'], 'Number');
             }
+            if (data.hasOwnProperty('autoTestCase')) {
+                obj['autoTestCase'] = ApiClient.convertToType(data['autoTestCase'], AutoTestCase);
+            }
         }
         return obj;
     }
@@ -282,6 +286,10 @@ class AutoTest {
         // ensure the json data is a string
         if (data['lastTestResultOutcome'] && !(typeof data['lastTestResultOutcome'] === 'string' || data['lastTestResultOutcome'] instanceof String)) {
             throw new Error("Expected the field `lastTestResultOutcome` to be a primitive type in the JSON string but got " + data['lastTestResultOutcome']);
+        }
+        // validate the optional field `autoTestCase`
+        if (data['autoTestCase']) { // data not null
+          AutoTestCase.validateJSON(data['autoTestCase']);
         }
 
         return true;
@@ -459,6 +467,12 @@ AutoTest.prototype['lastTestResultOutcome'] = undefined;
  * @member {Number} stabilityPercentage
  */
 AutoTest.prototype['stabilityPercentage'] = undefined;
+
+/**
+ * Auto test case linked with the autotest
+ * @member {module:model/AutoTestCase} autoTestCase
+ */
+AutoTest.prototype['autoTestCase'] = undefined;
 
 
 

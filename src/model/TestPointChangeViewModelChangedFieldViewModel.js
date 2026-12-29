@@ -17,7 +17,7 @@ import TestPointChangeViewModel from './TestPointChangeViewModel';
 /**
  * The TestPointChangeViewModelChangedFieldViewModel model module.
  * @module model/TestPointChangeViewModelChangedFieldViewModel
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class TestPointChangeViewModelChangedFieldViewModel {
     /**

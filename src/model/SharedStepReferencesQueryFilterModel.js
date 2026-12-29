@@ -20,7 +20,7 @@ import WorkItemTypeModel from './WorkItemTypeModel';
 /**
  * The SharedStepReferencesQueryFilterModel model module.
  * @module model/SharedStepReferencesQueryFilterModel
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class SharedStepReferencesQueryFilterModel {
     /**
@@ -193,7 +193,7 @@ SharedStepReferencesQueryFilterModel.prototype['states'] = undefined;
 SharedStepReferencesQueryFilterModel.prototype['priorities'] = undefined;
 
 /**
- * Collection of types of work item    Allowed values: `TestCases`, `CheckLists`, `SharedSteps`
+ * Collection of types of work item  Allowed values: `TestCases`, `CheckLists`, `SharedSteps`
  * @member {Array.<module:model/WorkItemTypeModel>} entityTypes
  */
 SharedStepReferencesQueryFilterModel.prototype['entityTypes'] = undefined;

@@ -17,7 +17,7 @@ import ExternalServiceMetadataApiResult from './ExternalServiceMetadataApiResult
 /**
  * The ExternalServicesMetadataApiResult model module.
  * @module model/ExternalServicesMetadataApiResult
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class ExternalServicesMetadataApiResult {
     /**

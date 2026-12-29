@@ -8,5 +8,6 @@ Name | Type | Description | Notes
 **code** | **String** | Code representing the test status. | 
 **name** | **String** | Name of the test status. | 
 **type** | [**TestStatusApiType**](TestStatusApiType.md) | Type of the test status (e.g., Passed, Failed). | 
+**isSystem** | **Boolean** | Identifies test status as system. | 
 
 

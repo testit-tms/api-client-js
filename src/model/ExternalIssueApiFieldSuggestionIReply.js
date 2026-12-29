@@ -13,6 +13,7 @@
 
 import ApiClient from '../ApiClient';
 import ExternalIssueApiFieldSuggestion from './ExternalIssueApiFieldSuggestion';
+import ExternalIssueApiFieldSuggestionCountReply from './ExternalIssueApiFieldSuggestionCountReply';
 import ExternalIssueApiFieldSuggestionGroup from './ExternalIssueApiFieldSuggestionGroup';
 import ExternalIssueApiFieldSuggestionGroupedReply from './ExternalIssueApiFieldSuggestionGroupedReply';
 import ExternalIssueApiFieldSuggestionReply from './ExternalIssueApiFieldSuggestionReply';
@@ -20,13 +21,13 @@ import ExternalIssueApiFieldSuggestionReply from './ExternalIssueApiFieldSuggest
 /**
  * The ExternalIssueApiFieldSuggestionIReply model module.
  * @module model/ExternalIssueApiFieldSuggestionIReply
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class ExternalIssueApiFieldSuggestionIReply {
     /**
      * Constructs a new <code>ExternalIssueApiFieldSuggestionIReply</code>.
      * @alias module:model/ExternalIssueApiFieldSuggestionIReply
-     * @param {(module:model/ExternalIssueApiFieldSuggestionGroupedReply|module:model/ExternalIssueApiFieldSuggestionReply)} instance The actual instance to initialize ExternalIssueApiFieldSuggestionIReply.
+     * @param {(module:model/ExternalIssueApiFieldSuggestionCountReply|module:model/ExternalIssueApiFieldSuggestionGroupedReply|module:model/ExternalIssueApiFieldSuggestionReply)} instance The actual instance to initialize ExternalIssueApiFieldSuggestionIReply.
      */
     constructor(instance = null) {
         if (instance === null) {
@@ -67,11 +68,27 @@ class ExternalIssueApiFieldSuggestionIReply {
             errorMessages.push("Failed to construct ExternalIssueApiFieldSuggestionGroupedReply: " + err)
         }
 
+        try {
+            if (typeof instance === "ExternalIssueApiFieldSuggestionCountReply") {
+                this.actualInstance = instance;
+            } else {
+                // plain JS object
+                // validate the object
+                ExternalIssueApiFieldSuggestionCountReply.validateJSON(instance); // throw an exception if no match
+                // create ExternalIssueApiFieldSuggestionCountReply from JS object
+                this.actualInstance = ExternalIssueApiFieldSuggestionCountReply.constructFromObject(instance);
+            }
+            match++;
+        } catch(err) {
+            // json data failed to deserialize into ExternalIssueApiFieldSuggestionCountReply
+            errorMessages.push("Failed to construct ExternalIssueApiFieldSuggestionCountReply: " + err)
+        }
+
         if (match > 1) {
-            throw new Error("Multiple matches found constructing `ExternalIssueApiFieldSuggestionIReply` with oneOf schemas ExternalIssueApiFieldSuggestionGroupedReply, ExternalIssueApiFieldSuggestionReply. Input: " + JSON.stringify(instance));
+            throw new Error("Multiple matches found constructing `ExternalIssueApiFieldSuggestionIReply` with oneOf schemas ExternalIssueApiFieldSuggestionCountReply, ExternalIssueApiFieldSuggestionGroupedReply, ExternalIssueApiFieldSuggestionReply. Input: " + JSON.stringify(instance));
         } else if (match === 0) {
             this.actualInstance = null; // clear the actual instance in case there are multiple matches
-            throw new Error("No match found constructing `ExternalIssueApiFieldSuggestionIReply` with oneOf schemas ExternalIssueApiFieldSuggestionGroupedReply, ExternalIssueApiFieldSuggestionReply. Details: " +
+            throw new Error("No match found constructing `ExternalIssueApiFieldSuggestionIReply` with oneOf schemas ExternalIssueApiFieldSuggestionCountReply, ExternalIssueApiFieldSuggestionGroupedReply, ExternalIssueApiFieldSuggestionReply. Details: " +
                             errorMessages.join(", "));
         } else { // only 1 match
             // the input is valid
@@ -90,16 +107,16 @@ class ExternalIssueApiFieldSuggestionIReply {
     }
 
     /**
-     * Gets the actual instance, which can be <code>ExternalIssueApiFieldSuggestionGroupedReply</code>, <code>ExternalIssueApiFieldSuggestionReply</code>.
-     * @return {(module:model/ExternalIssueApiFieldSuggestionGroupedReply|module:model/ExternalIssueApiFieldSuggestionReply)} The actual instance.
+     * Gets the actual instance, which can be <code>ExternalIssueApiFieldSuggestionCountReply</code>, <code>ExternalIssueApiFieldSuggestionGroupedReply</code>, <code>ExternalIssueApiFieldSuggestionReply</code>.
+     * @return {(module:model/ExternalIssueApiFieldSuggestionCountReply|module:model/ExternalIssueApiFieldSuggestionGroupedReply|module:model/ExternalIssueApiFieldSuggestionReply)} The actual instance.
      */
     getActualInstance() {
         return this.actualInstance;
     }
 
     /**
-     * Sets the actual instance, which can be <code>ExternalIssueApiFieldSuggestionGroupedReply</code>, <code>ExternalIssueApiFieldSuggestionReply</code>.
-     * @param {(module:model/ExternalIssueApiFieldSuggestionGroupedReply|module:model/ExternalIssueApiFieldSuggestionReply)} obj The actual instance.
+     * Sets the actual instance, which can be <code>ExternalIssueApiFieldSuggestionCountReply</code>, <code>ExternalIssueApiFieldSuggestionGroupedReply</code>, <code>ExternalIssueApiFieldSuggestionReply</code>.
+     * @param {(module:model/ExternalIssueApiFieldSuggestionCountReply|module:model/ExternalIssueApiFieldSuggestionGroupedReply|module:model/ExternalIssueApiFieldSuggestionReply)} obj The actual instance.
      */
     setActualInstance(obj) {
        this.actualInstance = ExternalIssueApiFieldSuggestionIReply.constructFromObject(obj).getActualInstance();
@@ -139,7 +156,7 @@ ExternalIssueApiFieldSuggestionIReply.prototype['data'] = undefined;
 ExternalIssueApiFieldSuggestionIReply.prototype['groups'] = undefined;
 
 
-ExternalIssueApiFieldSuggestionIReply.OneOf = ["ExternalIssueApiFieldSuggestionGroupedReply", "ExternalIssueApiFieldSuggestionReply"];
+ExternalIssueApiFieldSuggestionIReply.OneOf = ["ExternalIssueApiFieldSuggestionCountReply", "ExternalIssueApiFieldSuggestionGroupedReply", "ExternalIssueApiFieldSuggestionReply"];
 
 export default ExternalIssueApiFieldSuggestionIReply;
 

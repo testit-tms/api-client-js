@@ -23,6 +23,7 @@ Name | Type | Description | Notes
 **createdById** | **String** |  | 
 **modifiedById** | **String** |  | [optional] 
 **globalId** | **Number** |  | 
+**externalId** | **String** |  | [optional] 
 **id** | **String** |  | 
 **sectionId** | **String** |  | 
 **description** | **String** |  | [optional] 

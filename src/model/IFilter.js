@@ -16,11 +16,12 @@ import CollectionFilter from './CollectionFilter';
 import CollectionOperator from './CollectionOperator';
 import CompositeFilter from './CompositeFilter';
 import Filter from './Filter';
+import JsonElement from './JsonElement';
 
 /**
  * The IFilter model module.
  * @module model/IFilter
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class IFilter {
     /**
@@ -150,7 +151,7 @@ IFilter.prototype['filters'] = undefined;
 IFilter.prototype['operator'] = undefined;
 
 /**
- * @member {String} value
+ * @member {module:model/JsonElement} value
  */
 IFilter.prototype['value'] = undefined;
 

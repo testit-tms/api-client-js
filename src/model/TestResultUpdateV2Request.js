@@ -23,7 +23,7 @@ import TestStatusType from './TestStatusType';
 /**
  * The TestResultUpdateV2Request model module.
  * @module model/TestResultUpdateV2Request
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class TestResultUpdateV2Request {
     /**

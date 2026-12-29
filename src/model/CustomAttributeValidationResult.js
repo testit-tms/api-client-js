@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CustomAttributeValidationResult model module.
  * @module model/CustomAttributeValidationResult
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class CustomAttributeValidationResult {
     /**

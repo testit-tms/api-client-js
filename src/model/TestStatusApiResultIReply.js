@@ -13,6 +13,7 @@
 
 import ApiClient from '../ApiClient';
 import TestStatusApiResult from './TestStatusApiResult';
+import TestStatusApiResultCountReply from './TestStatusApiResultCountReply';
 import TestStatusApiResultGroup from './TestStatusApiResultGroup';
 import TestStatusApiResultGroupedReply from './TestStatusApiResultGroupedReply';
 import TestStatusApiResultReply from './TestStatusApiResultReply';
@@ -20,13 +21,13 @@ import TestStatusApiResultReply from './TestStatusApiResultReply';
 /**
  * The TestStatusApiResultIReply model module.
  * @module model/TestStatusApiResultIReply
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class TestStatusApiResultIReply {
     /**
      * Constructs a new <code>TestStatusApiResultIReply</code>.
      * @alias module:model/TestStatusApiResultIReply
-     * @param {(module:model/TestStatusApiResultGroupedReply|module:model/TestStatusApiResultReply)} instance The actual instance to initialize TestStatusApiResultIReply.
+     * @param {(module:model/TestStatusApiResultCountReply|module:model/TestStatusApiResultGroupedReply|module:model/TestStatusApiResultReply)} instance The actual instance to initialize TestStatusApiResultIReply.
      */
     constructor(instance = null) {
         if (instance === null) {
@@ -67,11 +68,27 @@ class TestStatusApiResultIReply {
             errorMessages.push("Failed to construct TestStatusApiResultGroupedReply: " + err)
         }
 
+        try {
+            if (typeof instance === "TestStatusApiResultCountReply") {
+                this.actualInstance = instance;
+            } else {
+                // plain JS object
+                // validate the object
+                TestStatusApiResultCountReply.validateJSON(instance); // throw an exception if no match
+                // create TestStatusApiResultCountReply from JS object
+                this.actualInstance = TestStatusApiResultCountReply.constructFromObject(instance);
+            }
+            match++;
+        } catch(err) {
+            // json data failed to deserialize into TestStatusApiResultCountReply
+            errorMessages.push("Failed to construct TestStatusApiResultCountReply: " + err)
+        }
+
         if (match > 1) {
-            throw new Error("Multiple matches found constructing `TestStatusApiResultIReply` with oneOf schemas TestStatusApiResultGroupedReply, TestStatusApiResultReply. Input: " + JSON.stringify(instance));
+            throw new Error("Multiple matches found constructing `TestStatusApiResultIReply` with oneOf schemas TestStatusApiResultCountReply, TestStatusApiResultGroupedReply, TestStatusApiResultReply. Input: " + JSON.stringify(instance));
         } else if (match === 0) {
             this.actualInstance = null; // clear the actual instance in case there are multiple matches
-            throw new Error("No match found constructing `TestStatusApiResultIReply` with oneOf schemas TestStatusApiResultGroupedReply, TestStatusApiResultReply. Details: " +
+            throw new Error("No match found constructing `TestStatusApiResultIReply` with oneOf schemas TestStatusApiResultCountReply, TestStatusApiResultGroupedReply, TestStatusApiResultReply. Details: " +
                             errorMessages.join(", "));
         } else { // only 1 match
             // the input is valid
@@ -90,16 +107,16 @@ class TestStatusApiResultIReply {
     }
 
     /**
-     * Gets the actual instance, which can be <code>TestStatusApiResultGroupedReply</code>, <code>TestStatusApiResultReply</code>.
-     * @return {(module:model/TestStatusApiResultGroupedReply|module:model/TestStatusApiResultReply)} The actual instance.
+     * Gets the actual instance, which can be <code>TestStatusApiResultCountReply</code>, <code>TestStatusApiResultGroupedReply</code>, <code>TestStatusApiResultReply</code>.
+     * @return {(module:model/TestStatusApiResultCountReply|module:model/TestStatusApiResultGroupedReply|module:model/TestStatusApiResultReply)} The actual instance.
      */
     getActualInstance() {
         return this.actualInstance;
     }
 
     /**
-     * Sets the actual instance, which can be <code>TestStatusApiResultGroupedReply</code>, <code>TestStatusApiResultReply</code>.
-     * @param {(module:model/TestStatusApiResultGroupedReply|module:model/TestStatusApiResultReply)} obj The actual instance.
+     * Sets the actual instance, which can be <code>TestStatusApiResultCountReply</code>, <code>TestStatusApiResultGroupedReply</code>, <code>TestStatusApiResultReply</code>.
+     * @param {(module:model/TestStatusApiResultCountReply|module:model/TestStatusApiResultGroupedReply|module:model/TestStatusApiResultReply)} obj The actual instance.
      */
     setActualInstance(obj) {
        this.actualInstance = TestStatusApiResultIReply.constructFromObject(obj).getActualInstance();
@@ -139,7 +156,7 @@ TestStatusApiResultIReply.prototype['data'] = undefined;
 TestStatusApiResultIReply.prototype['groups'] = undefined;
 
 
-TestStatusApiResultIReply.OneOf = ["TestStatusApiResultGroupedReply", "TestStatusApiResultReply"];
+TestStatusApiResultIReply.OneOf = ["TestStatusApiResultCountReply", "TestStatusApiResultGroupedReply", "TestStatusApiResultReply"];
 
 export default TestStatusApiResultIReply;
 

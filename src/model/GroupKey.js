@@ -12,17 +12,18 @@
  */
 
 import ApiClient from '../ApiClient';
+import JsonElement from './JsonElement';
 
 /**
  * The GroupKey model module.
  * @module model/GroupKey
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class GroupKey {
     /**
      * Constructs a new <code>GroupKey</code>.
      * @alias module:model/GroupKey
-     * @param value {String} 
+     * @param value {module:model/JsonElement} 
      */
     constructor(value) { 
         
@@ -50,7 +51,7 @@ class GroupKey {
             obj = obj || new GroupKey();
 
             if (data.hasOwnProperty('value')) {
-                obj['value'] = ApiClient.convertToType(data['value'], 'String');
+                obj['value'] = ApiClient.convertToType(data['value'], JsonElement);
             }
             if (data.hasOwnProperty('displayValue')) {
                 obj['displayValue'] = ApiClient.convertToType(data['displayValue'], 'String');
@@ -71,9 +72,9 @@ class GroupKey {
                 throw new Error("The required field `" + property + "` is not found in the JSON data: " + JSON.stringify(data));
             }
         }
-        // ensure the json data is a string
-        if (data['value'] && !(typeof data['value'] === 'string' || data['value'] instanceof String)) {
-            throw new Error("Expected the field `value` to be a primitive type in the JSON string but got " + data['value']);
+        // validate the optional field `value`
+        if (data['value']) { // data not null
+          JsonElement.validateJSON(data['value']);
         }
         // ensure the json data is a string
         if (data['displayValue'] && !(typeof data['displayValue'] === 'string' || data['displayValue'] instanceof String)) {
@@ -89,7 +90,7 @@ class GroupKey {
 GroupKey.RequiredProperties = ["value"];
 
 /**
- * @member {String} value
+ * @member {module:model/JsonElement} value
  */
 GroupKey.prototype['value'] = undefined;
 

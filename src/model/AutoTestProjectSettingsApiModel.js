@@ -17,7 +17,7 @@ import WorkItemUpdatingFieldsApiModel from './WorkItemUpdatingFieldsApiModel';
 /**
  * The AutoTestProjectSettingsApiModel model module.
  * @module model/AutoTestProjectSettingsApiModel
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class AutoTestProjectSettingsApiModel {
     /**
@@ -185,14 +185,14 @@ AutoTestProjectSettingsApiModel.prototype['archiveOutdatedTestRunsEnabled'] = un
 AutoTestProjectSettingsApiModel.prototype['testRunsArchiveLimitEnabled'] = undefined;
 
 /**
- *  The retention period in days for test runs. After this period,  outdated test runs may be archived based on project settings
+ *  The retention period in days for test runs. After this period, outdated test runs may be archived based on project settings
  * @member {Number} testRunsRetentionPeriodDays
  * @default 180
  */
 AutoTestProjectSettingsApiModel.prototype['testRunsRetentionPeriodDays'] = 180;
 
 /**
- * Maximum number of active test runs to keep. When this limit is exceeded,  older test runs are automatically archived
+ * Maximum number of active test runs to keep. When this limit is exceeded, older test runs are automatically archived
  * @member {Number} maxActiveTestRunsCount
  * @default 500
  */

@@ -14,6 +14,7 @@
 
 import ApiClient from './ApiClient';
 import AIServiceModelApiResult from './model/AIServiceModelApiResult';
+import AIServiceModelApiResultCountReply from './model/AIServiceModelApiResultCountReply';
 import AIServiceModelApiResultGroup from './model/AIServiceModelApiResultGroup';
 import AIServiceModelApiResultGroupedReply from './model/AIServiceModelApiResultGroupedReply';
 import AIServiceModelApiResultIReply from './model/AIServiceModelApiResultIReply';
@@ -36,8 +37,10 @@ import AutoTestApiResult from './model/AutoTestApiResult';
 import AutoTestAverageDurationApiResult from './model/AutoTestAverageDurationApiResult';
 import AutoTestBulkDeleteApiModel from './model/AutoTestBulkDeleteApiModel';
 import AutoTestBulkDeleteApiResult from './model/AutoTestBulkDeleteApiResult';
+import AutoTestCase from './model/AutoTestCase';
 import AutoTestCaseApiModel from './model/AutoTestCaseApiModel';
 import AutoTestCaseModel from './model/AutoTestCaseModel';
+import AutoTestCaseResult from './model/AutoTestCaseResult';
 import AutoTestChangeViewModel from './model/AutoTestChangeViewModel';
 import AutoTestChangeViewModelArrayChangedFieldViewModel from './model/AutoTestChangeViewModelArrayChangedFieldViewModel';
 import AutoTestClassCountApiModel from './model/AutoTestClassCountApiModel';
@@ -95,6 +98,18 @@ import ConfigurationExtractionModel from './model/ConfigurationExtractionModel';
 import ConfigurationFilterApiModel from './model/ConfigurationFilterApiModel';
 import ConfigurationFilterModel from './model/ConfigurationFilterModel';
 import ConfigurationModel from './model/ConfigurationModel';
+import ConfigurationParameterApiModel from './model/ConfigurationParameterApiModel';
+import ConfigurationParameterApiResult from './model/ConfigurationParameterApiResult';
+import ConfigurationParameterPreviewApiResult from './model/ConfigurationParameterPreviewApiResult';
+import ConfigurationParameterPreviewApiResultCountReply from './model/ConfigurationParameterPreviewApiResultCountReply';
+import ConfigurationParameterPreviewApiResultGroup from './model/ConfigurationParameterPreviewApiResultGroup';
+import ConfigurationParameterPreviewApiResultGroupedReply from './model/ConfigurationParameterPreviewApiResultGroupedReply';
+import ConfigurationParameterPreviewApiResultIReply from './model/ConfigurationParameterPreviewApiResultIReply';
+import ConfigurationParameterPreviewApiResultReply from './model/ConfigurationParameterPreviewApiResultReply';
+import ConfigurationParameterProjectApiModel from './model/ConfigurationParameterProjectApiModel';
+import ConfigurationParameterValueApiModel from './model/ConfigurationParameterValueApiModel';
+import ConfigurationParameterValueApiResult from './model/ConfigurationParameterValueApiResult';
+import ConfigurationParameterValueApiResultApiCollectionPreview from './model/ConfigurationParameterValueApiResultApiCollectionPreview';
 import ConfigurationPostModel from './model/ConfigurationPostModel';
 import ConfigurationPutModel from './model/ConfigurationPutModel';
 import ConfigurationSelectApiModel from './model/ConfigurationSelectApiModel';
@@ -113,6 +128,7 @@ import CreateProjectFailureCategoryApiModel from './model/CreateProjectFailureCa
 import CreateStepApiModel from './model/CreateStepApiModel';
 import CreateTagApiModel from './model/CreateTagApiModel';
 import CreateTestPlanApiModel from './model/CreateTestPlanApiModel';
+import CreateTestRunAndFillByAutoTestCasesApiModel from './model/CreateTestRunAndFillByAutoTestCasesApiModel';
 import CreateTestRunAndFillByAutoTestsApiModel from './model/CreateTestRunAndFillByAutoTestsApiModel';
 import CreateTestRunAndFillByConfigurationsApiModel from './model/CreateTestRunAndFillByConfigurationsApiModel';
 import CreateTestRunAndFillByWorkItemsApiModel from './model/CreateTestRunAndFillByWorkItemsApiModel';
@@ -120,11 +136,9 @@ import CreateTestStatusApiModel from './model/CreateTestStatusApiModel';
 import CreateUserApiModel from './model/CreateUserApiModel';
 import CreateWorkItemApiModel from './model/CreateWorkItemApiModel';
 import CreateWorkItemCommentApiModel from './model/CreateWorkItemCommentApiModel';
-import CreateWorkItemPreviewsApiModel from './model/CreateWorkItemPreviewsApiModel';
 import CreateWorkflowApiModel from './model/CreateWorkflowApiModel';
 import CustomAttributeApiResult from './model/CustomAttributeApiResult';
 import CustomAttributeChangeModel from './model/CustomAttributeChangeModel';
-import CustomAttributeGetModel from './model/CustomAttributeGetModel';
 import CustomAttributeModel from './model/CustomAttributeModel';
 import CustomAttributeOptionApiResult from './model/CustomAttributeOptionApiResult';
 import CustomAttributeOptionModel from './model/CustomAttributeOptionModel';
@@ -154,6 +168,7 @@ import ExternalFormLinkModel from './model/ExternalFormLinkModel';
 import ExternalFormModel from './model/ExternalFormModel';
 import ExternalIssueApiField from './model/ExternalIssueApiField';
 import ExternalIssueApiFieldSuggestion from './model/ExternalIssueApiFieldSuggestion';
+import ExternalIssueApiFieldSuggestionCountReply from './model/ExternalIssueApiFieldSuggestionCountReply';
 import ExternalIssueApiFieldSuggestionGroup from './model/ExternalIssueApiFieldSuggestionGroup';
 import ExternalIssueApiFieldSuggestionGroupedReply from './model/ExternalIssueApiFieldSuggestionGroupedReply';
 import ExternalIssueApiFieldSuggestionIReply from './model/ExternalIssueApiFieldSuggestionIReply';
@@ -180,11 +195,10 @@ import FailureCategoryGroupSearchApiModel from './model/FailureCategoryGroupSear
 import FailureCategoryItemApiResult from './model/FailureCategoryItemApiResult';
 import FailureCategoryModel from './model/FailureCategoryModel';
 import FailureClassRegexApiResult from './model/FailureClassRegexApiResult';
+import FieldFilter from './model/FieldFilter';
 import Filter from './model/Filter';
 import FilterModel from './model/FilterModel';
 import FilterOperator from './model/FilterOperator';
-import GenerateWorkItemPreviewsApiModel from './model/GenerateWorkItemPreviewsApiModel';
-import GenerateWorkItemPreviewsApiResult from './model/GenerateWorkItemPreviewsApiResult';
 import GetAIServiceModelsApiModel from './model/GetAIServiceModelsApiModel';
 import GetExternalFormApiResult from './model/GetExternalFormApiResult';
 import GetExternalIssueSuggestionsApiModel from './model/GetExternalIssueSuggestionsApiModel';
@@ -206,12 +220,17 @@ import Int64ChangedFieldViewModel from './model/Int64ChangedFieldViewModel';
 import Int64RangeSelectorModel from './model/Int64RangeSelectorModel';
 import IterationApiResult from './model/IterationApiResult';
 import IterationModel from './model/IterationModel';
+import JsonElement from './model/JsonElement';
+import JsonValueKind from './model/JsonValueKind';
 import Label from './model/Label';
 import LabelApiModel from './model/LabelApiModel';
 import LabelApiResult from './model/LabelApiResult';
 import LabelShortModel from './model/LabelShortModel';
 import LastTestResultApiResult from './model/LastTestResultApiResult';
 import LastTestResultModel from './model/LastTestResultModel';
+import LayerApiModel from './model/LayerApiModel';
+import LayerApiResult from './model/LayerApiResult';
+import LayerSource from './model/LayerSource';
 import LinkApiResult from './model/LinkApiResult';
 import LinkCreateApiModel from './model/LinkCreateApiModel';
 import LinkModel from './model/LinkModel';
@@ -226,6 +245,7 @@ import LogicalOperator from './model/LogicalOperator';
 import ManualRerunApiResult from './model/ManualRerunApiResult';
 import ManualRerunSelectTestResultsApiModel from './model/ManualRerunSelectTestResultsApiModel';
 import ManualRerunTestResultApiModel from './model/ManualRerunTestResultApiModel';
+import Mode from './model/Mode';
 import NamedEntityApiModel from './model/NamedEntityApiModel';
 import NotificationModel from './model/NotificationModel';
 import NotificationQueryFilterModel from './model/NotificationQueryFilterModel';
@@ -244,8 +264,6 @@ import ParameterShortModel from './model/ParameterShortModel';
 import ParametersFilterApiModel from './model/ParametersFilterApiModel';
 import PeriodViewModel from './model/PeriodViewModel';
 import PeriodViewModelChangedFieldViewModel from './model/PeriodViewModelChangedFieldViewModel';
-import PreviewsIssueLinkApiModel from './model/PreviewsIssueLinkApiModel';
-import PreviewsIssueLinkApiResult from './model/PreviewsIssueLinkApiResult';
 import ProblemDetails from './model/ProblemDetails';
 import ProjectApiResult from './model/ProjectApiResult';
 import ProjectAttributesFilterModel from './model/ProjectAttributesFilterModel';
@@ -260,8 +278,10 @@ import ProjectFailureCategoryApiResult from './model/ProjectFailureCategoryApiRe
 import ProjectFailureCategoryGroupItemApiResult from './model/ProjectFailureCategoryGroupItemApiResult';
 import ProjectFailureCategoryGroupItemApiResultReply from './model/ProjectFailureCategoryGroupItemApiResultReply';
 import ProjectNameApiResult from './model/ProjectNameApiResult';
+import ProjectNameApiResultApiCollectionPreview from './model/ProjectNameApiResultApiCollectionPreview';
 import ProjectSelectModel from './model/ProjectSelectModel';
 import ProjectShortApiResult from './model/ProjectShortApiResult';
+import ProjectShortApiResultCountReply from './model/ProjectShortApiResultCountReply';
 import ProjectShortApiResultGroup from './model/ProjectShortApiResultGroup';
 import ProjectShortApiResultGroupedReply from './model/ProjectShortApiResultGroupedReply';
 import ProjectShortApiResultIReply from './model/ProjectShortApiResultIReply';
@@ -279,6 +299,9 @@ import RerunTestResultApiResult from './model/RerunTestResultApiResult';
 import RerunsApiResult from './model/RerunsApiResult';
 import RoleApiModel from './model/RoleApiModel';
 import RoleApiModelApiCollection from './model/RoleApiModelApiCollection';
+import ScheduleAutoTestsReportImportApiModel from './model/ScheduleAutoTestsReportImportApiModel';
+import ScheduleAutoTestsReportImportsApiModel from './model/ScheduleAutoTestsReportImportsApiModel';
+import SearchConfigurationParametersApiModel from './model/SearchConfigurationParametersApiModel';
 import SearchCustomAttributeTemplateGetModel from './model/SearchCustomAttributeTemplateGetModel';
 import SearchExternalIssuesApiModel from './model/SearchExternalIssuesApiModel';
 import SearchTestRunsApiModel from './model/SearchTestRunsApiModel';
@@ -407,6 +430,7 @@ import TestRunFilterApiModel from './model/TestRunFilterApiModel';
 import TestRunGroupByFailureClassApiResult from './model/TestRunGroupByFailureClassApiResult';
 import TestRunGroupByStatusApiResult from './model/TestRunGroupByStatusApiResult';
 import TestRunGroupByStatusTypeApiResult from './model/TestRunGroupByStatusTypeApiResult';
+import TestRunLaunchOptionApiModel from './model/TestRunLaunchOptionApiModel';
 import TestRunNameApiResult from './model/TestRunNameApiResult';
 import TestRunSelectApiModel from './model/TestRunSelectApiModel';
 import TestRunShortApiResult from './model/TestRunShortApiResult';
@@ -416,6 +440,7 @@ import TestRunTestResultsPartialBulkSetModel from './model/TestRunTestResultsPar
 import TestRunTestResultsSelectModel from './model/TestRunTestResultsSelectModel';
 import TestRunV2ApiResult from './model/TestRunV2ApiResult';
 import TestStatusApiResult from './model/TestStatusApiResult';
+import TestStatusApiResultCountReply from './model/TestStatusApiResultCountReply';
 import TestStatusApiResultGroup from './model/TestStatusApiResultGroup';
 import TestStatusApiResultGroupedReply from './model/TestStatusApiResultGroupedReply';
 import TestStatusApiResultIReply from './model/TestStatusApiResultIReply';
@@ -493,6 +518,7 @@ import WorkItemGroupModel from './model/WorkItemGroupModel';
 import WorkItemGroupType from './model/WorkItemGroupType';
 import WorkItemIdApiModel from './model/WorkItemIdApiModel';
 import WorkItemIndexApiResult from './model/WorkItemIndexApiResult';
+import WorkItemLayerApiResult from './model/WorkItemLayerApiResult';
 import WorkItemLikeModel from './model/WorkItemLikeModel';
 import WorkItemLinkChangeViewModel from './model/WorkItemLinkChangeViewModel';
 import WorkItemLinkChangeViewModelArrayChangedFieldViewModel from './model/WorkItemLinkChangeViewModelArrayChangedFieldViewModel';
@@ -509,8 +535,6 @@ import WorkItemMovePostModel from './model/WorkItemMovePostModel';
 import WorkItemParameterKeyApiModel from './model/WorkItemParameterKeyApiModel';
 import WorkItemParameterKeyApiResult from './model/WorkItemParameterKeyApiResult';
 import WorkItemParameterKeyModel from './model/WorkItemParameterKeyModel';
-import WorkItemPreviewApiModel from './model/WorkItemPreviewApiModel';
-import WorkItemPreviewStepApiModel from './model/WorkItemPreviewStepApiModel';
 import WorkItemPriority from './model/WorkItemPriority';
 import WorkItemPriorityApiModel from './model/WorkItemPriorityApiModel';
 import WorkItemPriorityModel from './model/WorkItemPriorityModel';
@@ -534,35 +558,33 @@ import WorkflowApiResult from './model/WorkflowApiResult';
 import WorkflowExistsByNameApiResult from './model/WorkflowExistsByNameApiResult';
 import WorkflowProjectApiResult from './model/WorkflowProjectApiResult';
 import WorkflowProjectApiResultApiCollectionPreview from './model/WorkflowProjectApiResultApiCollectionPreview';
+import WorkflowProjectApiResultCountReply from './model/WorkflowProjectApiResultCountReply';
 import WorkflowProjectApiResultGroup from './model/WorkflowProjectApiResultGroup';
 import WorkflowProjectApiResultGroupedReply from './model/WorkflowProjectApiResultGroupedReply';
 import WorkflowProjectApiResultIReply from './model/WorkflowProjectApiResultIReply';
 import WorkflowProjectApiResultReply from './model/WorkflowProjectApiResultReply';
 import WorkflowShortApiResult from './model/WorkflowShortApiResult';
+import WorkflowShortApiResultCountReply from './model/WorkflowShortApiResultCountReply';
 import WorkflowShortApiResultGroup from './model/WorkflowShortApiResultGroup';
 import WorkflowShortApiResultGroupedReply from './model/WorkflowShortApiResultGroupedReply';
 import WorkflowShortApiResultIReply from './model/WorkflowShortApiResultIReply';
 import WorkflowShortApiResultReply from './model/WorkflowShortApiResultReply';
 import WorkflowStatusApiModel from './model/WorkflowStatusApiModel';
 import WorkflowStatusApiResult from './model/WorkflowStatusApiResult';
-import AIServicesAPIApi from './api/AIServicesAPIApi';
 import AttachmentsApi from './api/AttachmentsApi';
 import AutoTestsApi from './api/AutoTestsApi';
 import BackgroundJobsApi from './api/BackgroundJobsApi';
+import ConfigurationParametersApi from './api/ConfigurationParametersApi';
 import ConfigurationsApi from './api/ConfigurationsApi';
 import CustomAttributeTemplatesApi from './api/CustomAttributeTemplatesApi';
 import CustomAttributesApi from './api/CustomAttributesApi';
 import ExternalIssuesApi from './api/ExternalIssuesApi';
-import ExternalServicesApi from './api/ExternalServicesApi';
-import FailureCategoriesApi from './api/FailureCategoriesApi';
 import NotificationsApi from './api/NotificationsApi';
 import OpenIdConnectionsApi from './api/OpenIdConnectionsApi';
 import ParametersApi from './api/ParametersApi';
 import ProjectAttributeTemplatesApi from './api/ProjectAttributeTemplatesApi';
 import ProjectAttributesApi from './api/ProjectAttributesApi';
 import ProjectConfigurationsApi from './api/ProjectConfigurationsApi';
-import ProjectExternalServicesApi from './api/ProjectExternalServicesApi';
-import ProjectFailureCategoriesApi from './api/ProjectFailureCategoriesApi';
 import ProjectSectionsApi from './api/ProjectSectionsApi';
 import ProjectSettingsApi from './api/ProjectSettingsApi';
 import ProjectTestPlanAttributesApi from './api/ProjectTestPlanAttributesApi';
@@ -580,7 +602,6 @@ import TestRunsApi from './api/TestRunsApi';
 import TestStatusesApi from './api/TestStatusesApi';
 import TestSuitesApi from './api/TestSuitesApi';
 import UserRoleAssignmentsApi from './api/UserRoleAssignmentsApi';
-import UserStoragesApi from './api/UserStoragesApi';
 import UsersApi from './api/UsersApi';
 import WebhooksApi from './api/WebhooksApi';
 import WebhooksLogsApi from './api/WebhooksLogsApi';
@@ -618,7 +639,7 @@ import WorkflowsApi from './api/WorkflowsApi';
 * </pre>
 * </p>
 * @module index
-* @version 7.3.0-TMS-5.8
+* @version 7.3.2-TMS-6.0
 */
 export {
     /**
@@ -632,6 +653,12 @@ export {
      * @property {module:model/AIServiceModelApiResult}
      */
     AIServiceModelApiResult,
+
+    /**
+     * The AIServiceModelApiResultCountReply model constructor.
+     * @property {module:model/AIServiceModelApiResultCountReply}
+     */
+    AIServiceModelApiResultCountReply,
 
     /**
      * The AIServiceModelApiResultGroup model constructor.
@@ -766,6 +793,12 @@ export {
     AutoTestBulkDeleteApiResult,
 
     /**
+     * The AutoTestCase model constructor.
+     * @property {module:model/AutoTestCase}
+     */
+    AutoTestCase,
+
+    /**
      * The AutoTestCaseApiModel model constructor.
      * @property {module:model/AutoTestCaseApiModel}
      */
@@ -776,6 +809,12 @@ export {
      * @property {module:model/AutoTestCaseModel}
      */
     AutoTestCaseModel,
+
+    /**
+     * The AutoTestCaseResult model constructor.
+     * @property {module:model/AutoTestCaseResult}
+     */
+    AutoTestCaseResult,
 
     /**
      * The AutoTestChangeViewModel model constructor.
@@ -1120,6 +1159,78 @@ export {
     ConfigurationModel,
 
     /**
+     * The ConfigurationParameterApiModel model constructor.
+     * @property {module:model/ConfigurationParameterApiModel}
+     */
+    ConfigurationParameterApiModel,
+
+    /**
+     * The ConfigurationParameterApiResult model constructor.
+     * @property {module:model/ConfigurationParameterApiResult}
+     */
+    ConfigurationParameterApiResult,
+
+    /**
+     * The ConfigurationParameterPreviewApiResult model constructor.
+     * @property {module:model/ConfigurationParameterPreviewApiResult}
+     */
+    ConfigurationParameterPreviewApiResult,
+
+    /**
+     * The ConfigurationParameterPreviewApiResultCountReply model constructor.
+     * @property {module:model/ConfigurationParameterPreviewApiResultCountReply}
+     */
+    ConfigurationParameterPreviewApiResultCountReply,
+
+    /**
+     * The ConfigurationParameterPreviewApiResultGroup model constructor.
+     * @property {module:model/ConfigurationParameterPreviewApiResultGroup}
+     */
+    ConfigurationParameterPreviewApiResultGroup,
+
+    /**
+     * The ConfigurationParameterPreviewApiResultGroupedReply model constructor.
+     * @property {module:model/ConfigurationParameterPreviewApiResultGroupedReply}
+     */
+    ConfigurationParameterPreviewApiResultGroupedReply,
+
+    /**
+     * The ConfigurationParameterPreviewApiResultIReply model constructor.
+     * @property {module:model/ConfigurationParameterPreviewApiResultIReply}
+     */
+    ConfigurationParameterPreviewApiResultIReply,
+
+    /**
+     * The ConfigurationParameterPreviewApiResultReply model constructor.
+     * @property {module:model/ConfigurationParameterPreviewApiResultReply}
+     */
+    ConfigurationParameterPreviewApiResultReply,
+
+    /**
+     * The ConfigurationParameterProjectApiModel model constructor.
+     * @property {module:model/ConfigurationParameterProjectApiModel}
+     */
+    ConfigurationParameterProjectApiModel,
+
+    /**
+     * The ConfigurationParameterValueApiModel model constructor.
+     * @property {module:model/ConfigurationParameterValueApiModel}
+     */
+    ConfigurationParameterValueApiModel,
+
+    /**
+     * The ConfigurationParameterValueApiResult model constructor.
+     * @property {module:model/ConfigurationParameterValueApiResult}
+     */
+    ConfigurationParameterValueApiResult,
+
+    /**
+     * The ConfigurationParameterValueApiResultApiCollectionPreview model constructor.
+     * @property {module:model/ConfigurationParameterValueApiResultApiCollectionPreview}
+     */
+    ConfigurationParameterValueApiResultApiCollectionPreview,
+
+    /**
      * The ConfigurationPostModel model constructor.
      * @property {module:model/ConfigurationPostModel}
      */
@@ -1228,6 +1339,12 @@ export {
     CreateTestPlanApiModel,
 
     /**
+     * The CreateTestRunAndFillByAutoTestCasesApiModel model constructor.
+     * @property {module:model/CreateTestRunAndFillByAutoTestCasesApiModel}
+     */
+    CreateTestRunAndFillByAutoTestCasesApiModel,
+
+    /**
      * The CreateTestRunAndFillByAutoTestsApiModel model constructor.
      * @property {module:model/CreateTestRunAndFillByAutoTestsApiModel}
      */
@@ -1270,12 +1387,6 @@ export {
     CreateWorkItemCommentApiModel,
 
     /**
-     * The CreateWorkItemPreviewsApiModel model constructor.
-     * @property {module:model/CreateWorkItemPreviewsApiModel}
-     */
-    CreateWorkItemPreviewsApiModel,
-
-    /**
      * The CreateWorkflowApiModel model constructor.
      * @property {module:model/CreateWorkflowApiModel}
      */
@@ -1292,12 +1403,6 @@ export {
      * @property {module:model/CustomAttributeChangeModel}
      */
     CustomAttributeChangeModel,
-
-    /**
-     * The CustomAttributeGetModel model constructor.
-     * @property {module:model/CustomAttributeGetModel}
-     */
-    CustomAttributeGetModel,
 
     /**
      * The CustomAttributeModel model constructor.
@@ -1474,6 +1579,12 @@ export {
     ExternalIssueApiFieldSuggestion,
 
     /**
+     * The ExternalIssueApiFieldSuggestionCountReply model constructor.
+     * @property {module:model/ExternalIssueApiFieldSuggestionCountReply}
+     */
+    ExternalIssueApiFieldSuggestionCountReply,
+
+    /**
      * The ExternalIssueApiFieldSuggestionGroup model constructor.
      * @property {module:model/ExternalIssueApiFieldSuggestionGroup}
      */
@@ -1630,6 +1741,12 @@ export {
     FailureClassRegexApiResult,
 
     /**
+     * The FieldFilter model constructor.
+     * @property {module:model/FieldFilter}
+     */
+    FieldFilter,
+
+    /**
      * The Filter model constructor.
      * @property {module:model/Filter}
      */
@@ -1646,18 +1763,6 @@ export {
      * @property {module:model/FilterOperator}
      */
     FilterOperator,
-
-    /**
-     * The GenerateWorkItemPreviewsApiModel model constructor.
-     * @property {module:model/GenerateWorkItemPreviewsApiModel}
-     */
-    GenerateWorkItemPreviewsApiModel,
-
-    /**
-     * The GenerateWorkItemPreviewsApiResult model constructor.
-     * @property {module:model/GenerateWorkItemPreviewsApiResult}
-     */
-    GenerateWorkItemPreviewsApiResult,
 
     /**
      * The GetAIServiceModelsApiModel model constructor.
@@ -1786,6 +1891,18 @@ export {
     IterationModel,
 
     /**
+     * The JsonElement model constructor.
+     * @property {module:model/JsonElement}
+     */
+    JsonElement,
+
+    /**
+     * The JsonValueKind model constructor.
+     * @property {module:model/JsonValueKind}
+     */
+    JsonValueKind,
+
+    /**
      * The Label model constructor.
      * @property {module:model/Label}
      */
@@ -1820,6 +1937,24 @@ export {
      * @property {module:model/LastTestResultModel}
      */
     LastTestResultModel,
+
+    /**
+     * The LayerApiModel model constructor.
+     * @property {module:model/LayerApiModel}
+     */
+    LayerApiModel,
+
+    /**
+     * The LayerApiResult model constructor.
+     * @property {module:model/LayerApiResult}
+     */
+    LayerApiResult,
+
+    /**
+     * The LayerSource model constructor.
+     * @property {module:model/LayerSource}
+     */
+    LayerSource,
 
     /**
      * The LinkApiResult model constructor.
@@ -1904,6 +2039,12 @@ export {
      * @property {module:model/ManualRerunTestResultApiModel}
      */
     ManualRerunTestResultApiModel,
+
+    /**
+     * The Mode model constructor.
+     * @property {module:model/Mode}
+     */
+    Mode,
 
     /**
      * The NamedEntityApiModel model constructor.
@@ -2014,18 +2155,6 @@ export {
     PeriodViewModelChangedFieldViewModel,
 
     /**
-     * The PreviewsIssueLinkApiModel model constructor.
-     * @property {module:model/PreviewsIssueLinkApiModel}
-     */
-    PreviewsIssueLinkApiModel,
-
-    /**
-     * The PreviewsIssueLinkApiResult model constructor.
-     * @property {module:model/PreviewsIssueLinkApiResult}
-     */
-    PreviewsIssueLinkApiResult,
-
-    /**
      * The ProblemDetails model constructor.
      * @property {module:model/ProblemDetails}
      */
@@ -2110,6 +2239,12 @@ export {
     ProjectNameApiResult,
 
     /**
+     * The ProjectNameApiResultApiCollectionPreview model constructor.
+     * @property {module:model/ProjectNameApiResultApiCollectionPreview}
+     */
+    ProjectNameApiResultApiCollectionPreview,
+
+    /**
      * The ProjectSelectModel model constructor.
      * @property {module:model/ProjectSelectModel}
      */
@@ -2120,6 +2255,12 @@ export {
      * @property {module:model/ProjectShortApiResult}
      */
     ProjectShortApiResult,
+
+    /**
+     * The ProjectShortApiResultCountReply model constructor.
+     * @property {module:model/ProjectShortApiResultCountReply}
+     */
+    ProjectShortApiResultCountReply,
 
     /**
      * The ProjectShortApiResultGroup model constructor.
@@ -2222,6 +2363,24 @@ export {
      * @property {module:model/RoleApiModelApiCollection}
      */
     RoleApiModelApiCollection,
+
+    /**
+     * The ScheduleAutoTestsReportImportApiModel model constructor.
+     * @property {module:model/ScheduleAutoTestsReportImportApiModel}
+     */
+    ScheduleAutoTestsReportImportApiModel,
+
+    /**
+     * The ScheduleAutoTestsReportImportsApiModel model constructor.
+     * @property {module:model/ScheduleAutoTestsReportImportsApiModel}
+     */
+    ScheduleAutoTestsReportImportsApiModel,
+
+    /**
+     * The SearchConfigurationParametersApiModel model constructor.
+     * @property {module:model/SearchConfigurationParametersApiModel}
+     */
+    SearchConfigurationParametersApiModel,
 
     /**
      * The SearchCustomAttributeTemplateGetModel model constructor.
@@ -2992,6 +3151,12 @@ export {
     TestRunGroupByStatusTypeApiResult,
 
     /**
+     * The TestRunLaunchOptionApiModel model constructor.
+     * @property {module:model/TestRunLaunchOptionApiModel}
+     */
+    TestRunLaunchOptionApiModel,
+
+    /**
      * The TestRunNameApiResult model constructor.
      * @property {module:model/TestRunNameApiResult}
      */
@@ -3044,6 +3209,12 @@ export {
      * @property {module:model/TestStatusApiResult}
      */
     TestStatusApiResult,
+
+    /**
+     * The TestStatusApiResultCountReply model constructor.
+     * @property {module:model/TestStatusApiResultCountReply}
+     */
+    TestStatusApiResultCountReply,
 
     /**
      * The TestStatusApiResultGroup model constructor.
@@ -3508,6 +3679,12 @@ export {
     WorkItemIndexApiResult,
 
     /**
+     * The WorkItemLayerApiResult model constructor.
+     * @property {module:model/WorkItemLayerApiResult}
+     */
+    WorkItemLayerApiResult,
+
+    /**
      * The WorkItemLikeModel model constructor.
      * @property {module:model/WorkItemLikeModel}
      */
@@ -3602,18 +3779,6 @@ export {
      * @property {module:model/WorkItemParameterKeyModel}
      */
     WorkItemParameterKeyModel,
-
-    /**
-     * The WorkItemPreviewApiModel model constructor.
-     * @property {module:model/WorkItemPreviewApiModel}
-     */
-    WorkItemPreviewApiModel,
-
-    /**
-     * The WorkItemPreviewStepApiModel model constructor.
-     * @property {module:model/WorkItemPreviewStepApiModel}
-     */
-    WorkItemPreviewStepApiModel,
 
     /**
      * The WorkItemPriority model constructor.
@@ -3754,6 +3919,12 @@ export {
     WorkflowProjectApiResultApiCollectionPreview,
 
     /**
+     * The WorkflowProjectApiResultCountReply model constructor.
+     * @property {module:model/WorkflowProjectApiResultCountReply}
+     */
+    WorkflowProjectApiResultCountReply,
+
+    /**
      * The WorkflowProjectApiResultGroup model constructor.
      * @property {module:model/WorkflowProjectApiResultGroup}
      */
@@ -3782,6 +3953,12 @@ export {
      * @property {module:model/WorkflowShortApiResult}
      */
     WorkflowShortApiResult,
+
+    /**
+     * The WorkflowShortApiResultCountReply model constructor.
+     * @property {module:model/WorkflowShortApiResultCountReply}
+     */
+    WorkflowShortApiResultCountReply,
 
     /**
      * The WorkflowShortApiResultGroup model constructor.
@@ -3820,12 +3997,6 @@ export {
     WorkflowStatusApiResult,
 
     /**
-    * The AIServicesAPIApi service constructor.
-    * @property {module:api/AIServicesAPIApi}
-    */
-    AIServicesAPIApi,
-
-    /**
     * The AttachmentsApi service constructor.
     * @property {module:api/AttachmentsApi}
     */
@@ -3842,6 +4013,12 @@ export {
     * @property {module:api/BackgroundJobsApi}
     */
     BackgroundJobsApi,
+
+    /**
+    * The ConfigurationParametersApi service constructor.
+    * @property {module:api/ConfigurationParametersApi}
+    */
+    ConfigurationParametersApi,
 
     /**
     * The ConfigurationsApi service constructor.
@@ -3866,18 +4043,6 @@ export {
     * @property {module:api/ExternalIssuesApi}
     */
     ExternalIssuesApi,
-
-    /**
-    * The ExternalServicesApi service constructor.
-    * @property {module:api/ExternalServicesApi}
-    */
-    ExternalServicesApi,
-
-    /**
-    * The FailureCategoriesApi service constructor.
-    * @property {module:api/FailureCategoriesApi}
-    */
-    FailureCategoriesApi,
 
     /**
     * The NotificationsApi service constructor.
@@ -3914,18 +4079,6 @@ export {
     * @property {module:api/ProjectConfigurationsApi}
     */
     ProjectConfigurationsApi,
-
-    /**
-    * The ProjectExternalServicesApi service constructor.
-    * @property {module:api/ProjectExternalServicesApi}
-    */
-    ProjectExternalServicesApi,
-
-    /**
-    * The ProjectFailureCategoriesApi service constructor.
-    * @property {module:api/ProjectFailureCategoriesApi}
-    */
-    ProjectFailureCategoriesApi,
 
     /**
     * The ProjectSectionsApi service constructor.
@@ -4028,12 +4181,6 @@ export {
     * @property {module:api/UserRoleAssignmentsApi}
     */
     UserRoleAssignmentsApi,
-
-    /**
-    * The UserStoragesApi service constructor.
-    * @property {module:api/UserStoragesApi}
-    */
-    UserStoragesApi,
 
     /**
     * The UsersApi service constructor.

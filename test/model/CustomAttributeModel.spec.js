@@ -60,8 +60,14 @@
       //expect(instance).to.be();
     });
 
-    it('should have the property targets (base name: "targets")', function() {
-      // uncomment below and update the code to test the property targets
+    it('should have the property code (base name: "code")', function() {
+      // uncomment below and update the code to test the property code
+      //var instance = new TestitApiClient.CustomAttributeModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property type (base name: "type")', function() {
+      // uncomment below and update the code to test the property type
       //var instance = new TestitApiClient.CustomAttributeModel();
       //expect(instance).to.be();
     });
@@ -72,8 +78,14 @@
       //expect(instance).to.be();
     });
 
-    it('should have the property type (base name: "type")', function() {
-      // uncomment below and update the code to test the property type
+    it('should have the property targets (base name: "targets")', function() {
+      // uncomment below and update the code to test the property targets
+      //var instance = new TestitApiClient.CustomAttributeModel();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property isReadOnly (base name: "isReadOnly")', function() {
+      // uncomment below and update the code to test the property isReadOnly
       //var instance = new TestitApiClient.CustomAttributeModel();
       //expect(instance).to.be();
     });

@@ -15,6 +15,7 @@ import ApiClient from '../ApiClient';
 import DateTimeRangeSelectorModel from './DateTimeRangeSelectorModel';
 import Int32RangeSelectorModel from './Int32RangeSelectorModel';
 import Int64RangeSelectorModel from './Int64RangeSelectorModel';
+import LayerSource from './LayerSource';
 import WorkItemExternalMetadataFilterApiModel from './WorkItemExternalMetadataFilterApiModel';
 import WorkItemLinkFilterApiModel from './WorkItemLinkFilterApiModel';
 import WorkItemPriorityModel from './WorkItemPriorityModel';
@@ -25,7 +26,7 @@ import WorkItemTypeModel from './WorkItemTypeModel';
 /**
  * The WorkItemFilterApiModel model module.
  * @module model/WorkItemFilterApiModel
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class WorkItemFilterApiModel {
     /**
@@ -86,6 +87,9 @@ class WorkItemFilterApiModel {
             if (data.hasOwnProperty('sectionIds')) {
                 obj['sectionIds'] = ApiClient.convertToType(data['sectionIds'], ['String']);
             }
+            if (data.hasOwnProperty('namespaceIds')) {
+                obj['namespaceIds'] = ApiClient.convertToType(data['namespaceIds'], ['String']);
+            }
             if (data.hasOwnProperty('createdByIds')) {
                 obj['createdByIds'] = ApiClient.convertToType(data['createdByIds'], ['String']);
             }
@@ -137,6 +141,15 @@ class WorkItemFilterApiModel {
             if (data.hasOwnProperty('externalMetadata')) {
                 obj['externalMetadata'] = ApiClient.convertToType(data['externalMetadata'], WorkItemExternalMetadataFilterApiModel);
             }
+            if (data.hasOwnProperty('layers')) {
+                obj['layers'] = ApiClient.convertToType(data['layers'], ['String']);
+            }
+            if (data.hasOwnProperty('layerSources')) {
+                obj['layerSources'] = ApiClient.convertToType(data['layerSources'], [LayerSource]);
+            }
+            if (data.hasOwnProperty('externalId')) {
+                obj['externalId'] = ApiClient.convertToType(data['externalId'], 'String');
+            }
         }
         return obj;
     }
@@ -178,6 +191,10 @@ class WorkItemFilterApiModel {
         // ensure the json data is an array
         if (!Array.isArray(data['sectionIds'])) {
             throw new Error("Expected the field `sectionIds` to be an array in the JSON data but got " + data['sectionIds']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['namespaceIds'])) {
+            throw new Error("Expected the field `namespaceIds` to be an array in the JSON data but got " + data['namespaceIds']);
         }
         // ensure the json data is an array
         if (!Array.isArray(data['createdByIds'])) {
@@ -242,6 +259,18 @@ class WorkItemFilterApiModel {
         // validate the optional field `externalMetadata`
         if (data['externalMetadata']) { // data not null
           WorkItemExternalMetadataFilterApiModel.validateJSON(data['externalMetadata']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['layers'])) {
+            throw new Error("Expected the field `layers` to be an array in the JSON data but got " + data['layers']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['layerSources'])) {
+            throw new Error("Expected the field `layerSources` to be an array in the JSON data but got " + data['layerSources']);
+        }
+        // ensure the json data is a string
+        if (data['externalId'] && !(typeof data['externalId'] === 'string' || data['externalId'] instanceof String)) {
+            throw new Error("Expected the field `externalId` to be a primitive type in the JSON string but got " + data['externalId']);
         }
 
         return true;
@@ -311,6 +340,12 @@ WorkItemFilterApiModel.prototype['isDeleted'] = undefined;
  * @member {Array.<String>} sectionIds
  */
 WorkItemFilterApiModel.prototype['sectionIds'] = undefined;
+
+/**
+ * Collection of namespace identifiers
+ * @member {Array.<String>} namespaceIds
+ */
+WorkItemFilterApiModel.prototype['namespaceIds'] = undefined;
 
 /**
  * Collection of identifiers of users who created work item
@@ -413,6 +448,24 @@ WorkItemFilterApiModel.prototype['links'] = undefined;
  * @member {module:model/WorkItemExternalMetadataFilterApiModel} externalMetadata
  */
 WorkItemFilterApiModel.prototype['externalMetadata'] = undefined;
+
+/**
+ * Specifies auto test case layers to search for
+ * @member {Array.<String>} layers
+ */
+WorkItemFilterApiModel.prototype['layers'] = undefined;
+
+/**
+ * Specifies list of auto test case layer sources to search for
+ * @member {Array.<module:model/LayerSource>} layerSources
+ */
+WorkItemFilterApiModel.prototype['layerSources'] = undefined;
+
+/**
+ * External identifier of the work item
+ * @member {String} externalId
+ */
+WorkItemFilterApiModel.prototype['externalId'] = undefined;
 
 
 

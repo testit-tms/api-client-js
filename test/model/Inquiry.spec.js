@@ -78,6 +78,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property mode (base name: "mode")', function() {
+      // uncomment below and update the code to test the property mode
+      //var instance = new TestitApiClient.Inquiry();
+      //expect(instance).to.be();
+    });
+
   });
 
 }));

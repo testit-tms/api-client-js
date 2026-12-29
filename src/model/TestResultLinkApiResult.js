@@ -17,7 +17,7 @@ import LinkType from './LinkType';
 /**
  * The TestResultLinkApiResult model module.
  * @module model/TestResultLinkApiResult
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class TestResultLinkApiResult {
     /**

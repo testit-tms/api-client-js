@@ -13,6 +13,7 @@
 
 import ApiClient from '../ApiClient';
 import AIServiceModelApiResult from './AIServiceModelApiResult';
+import AIServiceModelApiResultCountReply from './AIServiceModelApiResultCountReply';
 import AIServiceModelApiResultGroup from './AIServiceModelApiResultGroup';
 import AIServiceModelApiResultGroupedReply from './AIServiceModelApiResultGroupedReply';
 import AIServiceModelApiResultReply from './AIServiceModelApiResultReply';
@@ -20,13 +21,13 @@ import AIServiceModelApiResultReply from './AIServiceModelApiResultReply';
 /**
  * The AIServiceModelApiResultIReply model module.
  * @module model/AIServiceModelApiResultIReply
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class AIServiceModelApiResultIReply {
     /**
      * Constructs a new <code>AIServiceModelApiResultIReply</code>.
      * @alias module:model/AIServiceModelApiResultIReply
-     * @param {(module:model/AIServiceModelApiResultGroupedReply|module:model/AIServiceModelApiResultReply)} instance The actual instance to initialize AIServiceModelApiResultIReply.
+     * @param {(module:model/AIServiceModelApiResultCountReply|module:model/AIServiceModelApiResultGroupedReply|module:model/AIServiceModelApiResultReply)} instance The actual instance to initialize AIServiceModelApiResultIReply.
      */
     constructor(instance = null) {
         if (instance === null) {
@@ -67,11 +68,27 @@ class AIServiceModelApiResultIReply {
             errorMessages.push("Failed to construct AIServiceModelApiResultGroupedReply: " + err)
         }
 
+        try {
+            if (typeof instance === "AIServiceModelApiResultCountReply") {
+                this.actualInstance = instance;
+            } else {
+                // plain JS object
+                // validate the object
+                AIServiceModelApiResultCountReply.validateJSON(instance); // throw an exception if no match
+                // create AIServiceModelApiResultCountReply from JS object
+                this.actualInstance = AIServiceModelApiResultCountReply.constructFromObject(instance);
+            }
+            match++;
+        } catch(err) {
+            // json data failed to deserialize into AIServiceModelApiResultCountReply
+            errorMessages.push("Failed to construct AIServiceModelApiResultCountReply: " + err)
+        }
+
         if (match > 1) {
-            throw new Error("Multiple matches found constructing `AIServiceModelApiResultIReply` with oneOf schemas AIServiceModelApiResultGroupedReply, AIServiceModelApiResultReply. Input: " + JSON.stringify(instance));
+            throw new Error("Multiple matches found constructing `AIServiceModelApiResultIReply` with oneOf schemas AIServiceModelApiResultCountReply, AIServiceModelApiResultGroupedReply, AIServiceModelApiResultReply. Input: " + JSON.stringify(instance));
         } else if (match === 0) {
             this.actualInstance = null; // clear the actual instance in case there are multiple matches
-            throw new Error("No match found constructing `AIServiceModelApiResultIReply` with oneOf schemas AIServiceModelApiResultGroupedReply, AIServiceModelApiResultReply. Details: " +
+            throw new Error("No match found constructing `AIServiceModelApiResultIReply` with oneOf schemas AIServiceModelApiResultCountReply, AIServiceModelApiResultGroupedReply, AIServiceModelApiResultReply. Details: " +
                             errorMessages.join(", "));
         } else { // only 1 match
             // the input is valid
@@ -90,16 +107,16 @@ class AIServiceModelApiResultIReply {
     }
 
     /**
-     * Gets the actual instance, which can be <code>AIServiceModelApiResultGroupedReply</code>, <code>AIServiceModelApiResultReply</code>.
-     * @return {(module:model/AIServiceModelApiResultGroupedReply|module:model/AIServiceModelApiResultReply)} The actual instance.
+     * Gets the actual instance, which can be <code>AIServiceModelApiResultCountReply</code>, <code>AIServiceModelApiResultGroupedReply</code>, <code>AIServiceModelApiResultReply</code>.
+     * @return {(module:model/AIServiceModelApiResultCountReply|module:model/AIServiceModelApiResultGroupedReply|module:model/AIServiceModelApiResultReply)} The actual instance.
      */
     getActualInstance() {
         return this.actualInstance;
     }
 
     /**
-     * Sets the actual instance, which can be <code>AIServiceModelApiResultGroupedReply</code>, <code>AIServiceModelApiResultReply</code>.
-     * @param {(module:model/AIServiceModelApiResultGroupedReply|module:model/AIServiceModelApiResultReply)} obj The actual instance.
+     * Sets the actual instance, which can be <code>AIServiceModelApiResultCountReply</code>, <code>AIServiceModelApiResultGroupedReply</code>, <code>AIServiceModelApiResultReply</code>.
+     * @param {(module:model/AIServiceModelApiResultCountReply|module:model/AIServiceModelApiResultGroupedReply|module:model/AIServiceModelApiResultReply)} obj The actual instance.
      */
     setActualInstance(obj) {
        this.actualInstance = AIServiceModelApiResultIReply.constructFromObject(obj).getActualInstance();
@@ -139,7 +156,7 @@ AIServiceModelApiResultIReply.prototype['data'] = undefined;
 AIServiceModelApiResultIReply.prototype['groups'] = undefined;
 
 
-AIServiceModelApiResultIReply.OneOf = ["AIServiceModelApiResultGroupedReply", "AIServiceModelApiResultReply"];
+AIServiceModelApiResultIReply.OneOf = ["AIServiceModelApiResultCountReply", "AIServiceModelApiResultGroupedReply", "AIServiceModelApiResultReply"];
 
 export default AIServiceModelApiResultIReply;
 

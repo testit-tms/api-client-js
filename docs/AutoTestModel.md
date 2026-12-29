@@ -19,6 +19,7 @@ Name | Type | Description | Notes
 **lastTestResultOutcome** | **String** | Outcome of the autotest last test result | [optional] 
 **lastTestResultStatus** | [**TestStatusModel**](TestStatusModel.md) | Status of the autotest last test result | [optional] 
 **stabilityPercentage** | **Number** | Stability percentage of the autotest | [optional] 
+**autoTestCase** | [**AutoTestCaseModel**](AutoTestCaseModel.md) | Auto test case linked with the autotest | [optional] 
 **externalId** | **String** | External ID of the autotest | 
 **links** | [**[LinkPutModel]**](LinkPutModel.md) | Collection of the autotest links | [optional] 
 **projectId** | **String** | Unique ID of the autotest project | 

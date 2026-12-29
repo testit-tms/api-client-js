@@ -16,17 +16,17 @@ import ApiClient from '../ApiClient';
 /**
  * The AutoTestCaseModel model module.
  * @module model/AutoTestCaseModel
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class AutoTestCaseModel {
     /**
      * Constructs a new <code>AutoTestCaseModel</code>.
      * @alias module:model/AutoTestCaseModel
-     * @param id {String} 
+     * @param globalId {Number} Global ID of the auto test case
      */
-    constructor(id) { 
+    constructor(globalId) { 
         
-        AutoTestCaseModel.initialize(this, id);
+        AutoTestCaseModel.initialize(this, globalId);
     }
 
     /**
@@ -34,8 +34,8 @@ class AutoTestCaseModel {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj, id) { 
-        obj['id'] = id;
+    static initialize(obj, globalId) { 
+        obj['globalId'] = globalId;
     }
 
     /**
@@ -49,8 +49,8 @@ class AutoTestCaseModel {
         if (data) {
             obj = obj || new AutoTestCaseModel();
 
-            if (data.hasOwnProperty('id')) {
-                obj['id'] = ApiClient.convertToType(data['id'], 'String');
+            if (data.hasOwnProperty('globalId')) {
+                obj['globalId'] = ApiClient.convertToType(data['globalId'], 'Number');
             }
         }
         return obj;
@@ -68,10 +68,6 @@ class AutoTestCaseModel {
                 throw new Error("The required field `" + property + "` is not found in the JSON data: " + JSON.stringify(data));
             }
         }
-        // ensure the json data is a string
-        if (data['id'] && !(typeof data['id'] === 'string' || data['id'] instanceof String)) {
-            throw new Error("Expected the field `id` to be a primitive type in the JSON string but got " + data['id']);
-        }
 
         return true;
     }
@@ -79,12 +75,13 @@ class AutoTestCaseModel {
 
 }
 
-AutoTestCaseModel.RequiredProperties = ["id"];
+AutoTestCaseModel.RequiredProperties = ["globalId"];
 
 /**
- * @member {String} id
+ * Global ID of the auto test case
+ * @member {Number} globalId
  */
-AutoTestCaseModel.prototype['id'] = undefined;
+AutoTestCaseModel.prototype['globalId'] = undefined;
 
 
 

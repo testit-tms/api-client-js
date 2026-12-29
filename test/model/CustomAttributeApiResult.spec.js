@@ -96,6 +96,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property isReadOnly (base name: "isReadOnly")', function() {
+      // uncomment below and update the code to test the property isReadOnly
+      //var instance = new TestitApiClient.CustomAttributeApiResult();
+      //expect(instance).to.be();
+    });
+
     it('should have the property isGlobal (base name: "isGlobal")', function() {
       // uncomment below and update the code to test the property isGlobal
       //var instance = new TestitApiClient.CustomAttributeApiResult();

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateFailureClassRegexApiModel model module.
  * @module model/UpdateFailureClassRegexApiModel
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class UpdateFailureClassRegexApiModel {
     /**

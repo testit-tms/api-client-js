@@ -17,7 +17,7 @@ import LinkType from './LinkType';
 /**
  * The LinkShortModel model module.
  * @module model/LinkShortModel
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class LinkShortModel {
     /**

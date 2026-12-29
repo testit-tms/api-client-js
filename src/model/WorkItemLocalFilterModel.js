@@ -24,7 +24,7 @@ import WorkItemTypeModel from './WorkItemTypeModel';
 /**
  * The WorkItemLocalFilterModel model module.
  * @module model/WorkItemLocalFilterModel
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class WorkItemLocalFilterModel {
     /**
@@ -73,6 +73,9 @@ class WorkItemLocalFilterModel {
             }
             if (data.hasOwnProperty('sectionIds')) {
                 obj['sectionIds'] = ApiClient.convertToType(data['sectionIds'], ['String']);
+            }
+            if (data.hasOwnProperty('namespaceIds')) {
+                obj['namespaceIds'] = ApiClient.convertToType(data['namespaceIds'], ['String']);
             }
             if (data.hasOwnProperty('createdByIds')) {
                 obj['createdByIds'] = ApiClient.convertToType(data['createdByIds'], ['String']);
@@ -125,6 +128,9 @@ class WorkItemLocalFilterModel {
             if (data.hasOwnProperty('externalMetadata')) {
                 obj['externalMetadata'] = ApiClient.convertToType(data['externalMetadata'], WorkItemExternalMetadataFilterModel);
             }
+            if (data.hasOwnProperty('externalId')) {
+                obj['externalId'] = ApiClient.convertToType(data['externalId'], 'String');
+            }
         }
         return obj;
     }
@@ -150,6 +156,10 @@ class WorkItemLocalFilterModel {
         // ensure the json data is an array
         if (!Array.isArray(data['sectionIds'])) {
             throw new Error("Expected the field `sectionIds` to be an array in the JSON data but got " + data['sectionIds']);
+        }
+        // ensure the json data is an array
+        if (!Array.isArray(data['namespaceIds'])) {
+            throw new Error("Expected the field `namespaceIds` to be an array in the JSON data but got " + data['namespaceIds']);
         }
         // ensure the json data is an array
         if (!Array.isArray(data['createdByIds'])) {
@@ -215,6 +225,10 @@ class WorkItemLocalFilterModel {
         if (data['externalMetadata']) { // data not null
           WorkItemExternalMetadataFilterModel.validateJSON(data['externalMetadata']);
         }
+        // ensure the json data is a string
+        if (data['externalId'] && !(typeof data['externalId'] === 'string' || data['externalId'] instanceof String)) {
+            throw new Error("Expected the field `externalId` to be a primitive type in the JSON string but got " + data['externalId']);
+        }
 
         return true;
     }
@@ -259,6 +273,12 @@ WorkItemLocalFilterModel.prototype['isDeleted'] = undefined;
  * @member {Array.<String>} sectionIds
  */
 WorkItemLocalFilterModel.prototype['sectionIds'] = undefined;
+
+/**
+ * Collection of namespace identifiers
+ * @member {Array.<String>} namespaceIds
+ */
+WorkItemLocalFilterModel.prototype['namespaceIds'] = undefined;
 
 /**
  * Collection of identifiers of users who created work item
@@ -361,6 +381,12 @@ WorkItemLocalFilterModel.prototype['links'] = undefined;
  * @member {module:model/WorkItemExternalMetadataFilterModel} externalMetadata
  */
 WorkItemLocalFilterModel.prototype['externalMetadata'] = undefined;
+
+/**
+ * External identifier of the work item
+ * @member {String} externalId
+ */
+WorkItemLocalFilterModel.prototype['externalId'] = undefined;
 
 
 

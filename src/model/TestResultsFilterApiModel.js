@@ -21,7 +21,7 @@ import TestStatusApiType from './TestStatusApiType';
 /**
  * The TestResultsFilterApiModel model module.
  * @module model/TestResultsFilterApiModel
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class TestResultsFilterApiModel {
     /**

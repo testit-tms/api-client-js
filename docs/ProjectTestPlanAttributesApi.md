@@ -18,7 +18,7 @@ Method | HTTP request | Description
 
 Add attributes to project&#39;s test plans
 
-  Use case    User sets project internal or global identifier and attributes identifiers    User runs method execution    System updates project and add attributes to project for test plans    System returns no content response
+ Use case  User sets project internal or global identifier and attributes identifiers  User runs method execution  System updates project and add attributes to project for test plans  System returns no content response
 
 ### Example
 
@@ -77,7 +77,7 @@ null (empty response body)
 
 Delete attribute from project&#39;s test plans
 
-  Use case    User sets project internal or global identifier and attribute identifier    User runs method execution    System updates project and delete attribute from project for test plans    System returns no content response
+ Use case  User sets project internal or global identifier and attribute identifier  User runs method execution  System updates project and delete attribute from project for test plans  System returns no content response
 
 ### Example
 
@@ -134,7 +134,7 @@ null (empty response body)
 
 Get project&#39;s test plan attributes
 
-  Use case    User runs method execution    System returns project for test plans attributes by project identifier
+ Use case  User runs method execution  System returns project for test plans attributes by project identifier
 
 ### Example
 
@@ -185,7 +185,7 @@ Name | Type | Description  | Notes
 
 ## searchTestPlanAttributesInProject
 
-> [CustomAttributeGetModel] searchTestPlanAttributesInProject(projectId, opts)
+> [CustomAttributeModel] searchTestPlanAttributesInProject(projectId, opts)
 
 Search for attributes used in the project test plans
 
@@ -238,7 +238,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**[CustomAttributeGetModel]**](CustomAttributeGetModel.md)
+[**[CustomAttributeModel]**](CustomAttributeModel.md)
 
 ### Authorization
 
@@ -256,7 +256,7 @@ Name | Type | Description  | Notes
 
 Update attribute of project&#39;s test plans
 
-  Use case    User sets project internal or global identifier and attribute model    User runs method execution    System updates project and project attribute for test plan    System returns no content response
+ Use case  User sets project internal or global identifier and attribute model  User runs method execution  System updates project and project attribute for test plan  System returns no content response
 
 ### Example
 

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AttachmentUpdateRequest model module.
  * @module model/AttachmentUpdateRequest
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class AttachmentUpdateRequest {
     /**

@@ -17,7 +17,7 @@ import WorkItemUpdatingFieldsApiResult from './WorkItemUpdatingFieldsApiResult';
 /**
  * The AutoTestProjectSettingsApiResult model module.
  * @module model/AutoTestProjectSettingsApiResult
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class AutoTestProjectSettingsApiResult {
     /**
@@ -33,8 +33,8 @@ class AutoTestProjectSettingsApiResult {
      * @param workItemUpdatingFields {module:model/WorkItemUpdatingFieldsApiResult} Autotest to work item updating fields
      * @param archiveOutdatedTestRunsEnabled {Boolean} Indicates whether archiving of outdated test runs is enabled for the project.
      * @param testRunsArchiveLimitEnabled {Boolean} Indicates whether a limit is enforced on the number of archived test runs.
-     * @param testRunsRetentionPeriodDays {Number}  The retention period in days for test runs. After this period,  outdated test runs may be archived based on project settings
-     * @param maxActiveTestRunsCount {Number} Maximum number of active test runs to keep. When this limit is exceeded,  older test runs are automatically archived
+     * @param testRunsRetentionPeriodDays {Number}  The retention period in days for test runs. After this period, outdated test runs may be archived based on project settings
+     * @param maxActiveTestRunsCount {Number} Maximum number of active test runs to keep. When this limit is exceeded, older test runs are automatically archived
      */
     constructor(projectId, isFlakyAuto, flakyStabilityPercentage, flakyTestRunCount, rerunEnabled, rerunAttemptsCount, workItemUpdatingEnabled, workItemUpdatingFields, archiveOutdatedTestRunsEnabled, testRunsArchiveLimitEnabled, testRunsRetentionPeriodDays, maxActiveTestRunsCount) { 
         
@@ -202,13 +202,13 @@ AutoTestProjectSettingsApiResult.prototype['archiveOutdatedTestRunsEnabled'] = u
 AutoTestProjectSettingsApiResult.prototype['testRunsArchiveLimitEnabled'] = undefined;
 
 /**
- *  The retention period in days for test runs. After this period,  outdated test runs may be archived based on project settings
+ *  The retention period in days for test runs. After this period, outdated test runs may be archived based on project settings
  * @member {Number} testRunsRetentionPeriodDays
  */
 AutoTestProjectSettingsApiResult.prototype['testRunsRetentionPeriodDays'] = undefined;
 
 /**
- * Maximum number of active test runs to keep. When this limit is exceeded,  older test runs are automatically archived
+ * Maximum number of active test runs to keep. When this limit is exceeded, older test runs are automatically archived
  * @member {Number} maxActiveTestRunsCount
  */
 AutoTestProjectSettingsApiResult.prototype['maxActiveTestRunsCount'] = undefined;

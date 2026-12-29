@@ -19,6 +19,7 @@ Name | Type | Description | Notes
 **state** | [**WorkItemStateApiModel**](WorkItemStateApiModel.md) | State of the work item | 
 **priority** | [**WorkItemPriorityApiModel**](WorkItemPriorityApiModel.md) | Priority level of the work item | 
 **isAutomated** | **Boolean** |  | 
+**externalId** | **String** | External identifier of the work item from external systems | [optional] 
 **attributes** | **{String: Object}** | Set of custom attributes associated with the work item | 
 **tags** | [**[TagModel]**](TagModel.md) | Set of tags applied to the work item | 
 **sectionPreconditionSteps** | [**[StepModel]**](StepModel.md) | Set of section precondition steps that need to be executed before starting the work item steps | 

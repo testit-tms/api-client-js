@@ -18,26 +18,27 @@ import CustomAttributeType from './CustomAttributeType';
 /**
  * The CustomAttributeApiResult model module.
  * @module model/CustomAttributeApiResult
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class CustomAttributeApiResult {
     /**
      * Constructs a new <code>CustomAttributeApiResult</code>.
      * @alias module:model/CustomAttributeApiResult
      * @param id {String} Unique ID of the attribute
-     * @param options {Array.<module:model/CustomAttributeOptionApiResult>} Collection of the attribute options      Available for attributes of type `options` and `multiple options` only
+     * @param options {Array.<module:model/CustomAttributeOptionApiResult>} Collection of the attribute options   Available for attributes of type `options` and `multiple options` only
      * @param type {module:model/CustomAttributeType} Type of the attribute
      * @param isDeleted {Boolean} Indicates if the attribute is deleted
      * @param name {String} Name of the attribute
      * @param isEnabled {Boolean} Indicates if the attribute is enabled
      * @param isRequired {Boolean} Indicates if the attribute value is mandatory to specify
+     * @param isReadOnly {Boolean} Indicates if the attribute value is read-only
      * @param isGlobal {Boolean} Indicates if the attribute is available across all projects
      * @param isSystem {Boolean} Indicates if the attribute is system
-     * @param targets {Array.<String>} Collection of the attribute targets      Defines where the attribute can be used (e.g., TestCases, AutoTestCases, TestPlans)
+     * @param targets {Array.<String>} Collection of the attribute targets   Defines where the attribute can be used (e.g., TestCases, AutoTestCases, TestPlans)
      */
-    constructor(id, options, type, isDeleted, name, isEnabled, isRequired, isGlobal, isSystem, targets) { 
+    constructor(id, options, type, isDeleted, name, isEnabled, isRequired, isReadOnly, isGlobal, isSystem, targets) { 
         
-        CustomAttributeApiResult.initialize(this, id, options, type, isDeleted, name, isEnabled, isRequired, isGlobal, isSystem, targets);
+        CustomAttributeApiResult.initialize(this, id, options, type, isDeleted, name, isEnabled, isRequired, isReadOnly, isGlobal, isSystem, targets);
     }
 
     /**
@@ -45,7 +46,7 @@ class CustomAttributeApiResult {
      * This method is used by the constructors of any subclasses, in order to implement multiple inheritance (mix-ins).
      * Only for internal use.
      */
-    static initialize(obj, id, options, type, isDeleted, name, isEnabled, isRequired, isGlobal, isSystem, targets) { 
+    static initialize(obj, id, options, type, isDeleted, name, isEnabled, isRequired, isReadOnly, isGlobal, isSystem, targets) { 
         obj['id'] = id;
         obj['options'] = options;
         obj['type'] = type;
@@ -53,6 +54,7 @@ class CustomAttributeApiResult {
         obj['name'] = name;
         obj['isEnabled'] = isEnabled;
         obj['isRequired'] = isRequired;
+        obj['isReadOnly'] = isReadOnly;
         obj['isGlobal'] = isGlobal;
         obj['isSystem'] = isSystem;
         obj['targets'] = targets;
@@ -89,6 +91,9 @@ class CustomAttributeApiResult {
             }
             if (data.hasOwnProperty('isRequired')) {
                 obj['isRequired'] = ApiClient.convertToType(data['isRequired'], 'Boolean');
+            }
+            if (data.hasOwnProperty('isReadOnly')) {
+                obj['isReadOnly'] = ApiClient.convertToType(data['isReadOnly'], 'Boolean');
             }
             if (data.hasOwnProperty('isGlobal')) {
                 obj['isGlobal'] = ApiClient.convertToType(data['isGlobal'], 'Boolean');
@@ -144,7 +149,7 @@ class CustomAttributeApiResult {
 
 }
 
-CustomAttributeApiResult.RequiredProperties = ["id", "options", "type", "isDeleted", "name", "isEnabled", "isRequired", "isGlobal", "isSystem", "targets"];
+CustomAttributeApiResult.RequiredProperties = ["id", "options", "type", "isDeleted", "name", "isEnabled", "isRequired", "isReadOnly", "isGlobal", "isSystem", "targets"];
 
 /**
  * Unique ID of the attribute
@@ -153,7 +158,7 @@ CustomAttributeApiResult.RequiredProperties = ["id", "options", "type", "isDelet
 CustomAttributeApiResult.prototype['id'] = undefined;
 
 /**
- * Collection of the attribute options      Available for attributes of type `options` and `multiple options` only
+ * Collection of the attribute options   Available for attributes of type `options` and `multiple options` only
  * @member {Array.<module:model/CustomAttributeOptionApiResult>} options
  */
 CustomAttributeApiResult.prototype['options'] = undefined;
@@ -189,6 +194,12 @@ CustomAttributeApiResult.prototype['isEnabled'] = undefined;
 CustomAttributeApiResult.prototype['isRequired'] = undefined;
 
 /**
+ * Indicates if the attribute value is read-only
+ * @member {Boolean} isReadOnly
+ */
+CustomAttributeApiResult.prototype['isReadOnly'] = undefined;
+
+/**
  * Indicates if the attribute is available across all projects
  * @member {Boolean} isGlobal
  */
@@ -201,7 +212,7 @@ CustomAttributeApiResult.prototype['isGlobal'] = undefined;
 CustomAttributeApiResult.prototype['isSystem'] = undefined;
 
 /**
- * Collection of the attribute targets      Defines where the attribute can be used (e.g., TestCases, AutoTestCases, TestPlans)
+ * Collection of the attribute targets   Defines where the attribute can be used (e.g., TestCases, AutoTestCases, TestPlans)
  * @member {Array.<String>} targets
  */
 CustomAttributeApiResult.prototype['targets'] = undefined;

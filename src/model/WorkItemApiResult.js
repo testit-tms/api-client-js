@@ -28,7 +28,7 @@ import WorkItemStateApiModel from './WorkItemStateApiModel';
 /**
  * The WorkItemApiResult model module.
  * @module model/WorkItemApiResult
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class WorkItemApiResult {
     /**
@@ -164,6 +164,9 @@ class WorkItemApiResult {
             if (data.hasOwnProperty('isAutomated')) {
                 obj['isAutomated'] = ApiClient.convertToType(data['isAutomated'], 'Boolean');
             }
+            if (data.hasOwnProperty('externalId')) {
+                obj['externalId'] = ApiClient.convertToType(data['externalId'], 'String');
+            }
             if (data.hasOwnProperty('attributes')) {
                 obj['attributes'] = ApiClient.convertToType(data['attributes'], {'String': Object});
             }
@@ -257,6 +260,10 @@ class WorkItemApiResult {
         // ensure the json data is a string
         if (data['description'] && !(typeof data['description'] === 'string' || data['description'] instanceof String)) {
             throw new Error("Expected the field `description` to be a primitive type in the JSON string but got " + data['description']);
+        }
+        // ensure the json data is a string
+        if (data['externalId'] && !(typeof data['externalId'] === 'string' || data['externalId'] instanceof String)) {
+            throw new Error("Expected the field `externalId` to be a primitive type in the JSON string but got " + data['externalId']);
         }
         if (data['tags']) { // data not null
             // ensure the json data is an array
@@ -483,6 +490,12 @@ WorkItemApiResult.prototype['priority'] = undefined;
  * @member {Boolean} isAutomated
  */
 WorkItemApiResult.prototype['isAutomated'] = undefined;
+
+/**
+ * External identifier of the work item from external systems
+ * @member {String} externalId
+ */
+WorkItemApiResult.prototype['externalId'] = undefined;
 
 /**
  * Set of custom attributes associated with the work item

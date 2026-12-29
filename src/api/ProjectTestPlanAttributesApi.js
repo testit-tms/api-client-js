@@ -13,7 +13,6 @@
 
 
 import ApiClient from "../ApiClient";
-import CustomAttributeGetModel from '../model/CustomAttributeGetModel';
 import CustomAttributeModel from '../model/CustomAttributeModel';
 import CustomAttributeTestPlanProjectRelationPutModel from '../model/CustomAttributeTestPlanProjectRelationPutModel';
 import ProblemDetails from '../model/ProblemDetails';
@@ -23,7 +22,7 @@ import ValidationProblemDetails from '../model/ValidationProblemDetails';
 /**
 * ProjectTestPlanAttributes service.
 * @module api/ProjectTestPlanAttributesApi
-* @version 7.3.0-TMS-5.8
+* @version 7.3.2-TMS-6.0
 */
 export default class ProjectTestPlanAttributesApi {
 
@@ -42,7 +41,7 @@ export default class ProjectTestPlanAttributesApi {
 
     /**
      * Add attributes to project's test plans
-     *   Use case    User sets project internal or global identifier and attributes identifiers    User runs method execution    System updates project and add attributes to project for test plans    System returns no content response
+     *  Use case  User sets project internal or global identifier and attributes identifiers  User runs method execution  System updates project and add attributes to project for test plans  System returns no content response
      * @param {String} projectId Project internal (UUID) or global (integer) identifier
      * @param {Object} opts Optional parameters
      * @param {Array.<String>} [requestBody] 
@@ -79,7 +78,7 @@ export default class ProjectTestPlanAttributesApi {
 
     /**
      * Add attributes to project's test plans
-     *   Use case    User sets project internal or global identifier and attributes identifiers    User runs method execution    System updates project and add attributes to project for test plans    System returns no content response
+     *  Use case  User sets project internal or global identifier and attributes identifiers  User runs method execution  System updates project and add attributes to project for test plans  System returns no content response
      * @param {String} projectId Project internal (UUID) or global (integer) identifier
      * @param {Object} opts Optional parameters
      * @param {Array.<String>} opts.requestBody 
@@ -95,7 +94,7 @@ export default class ProjectTestPlanAttributesApi {
 
     /**
      * Delete attribute from project's test plans
-     *   Use case    User sets project internal or global identifier and attribute identifier    User runs method execution    System updates project and delete attribute from project for test plans    System returns no content response
+     *  Use case  User sets project internal or global identifier and attribute identifier  User runs method execution  System updates project and delete attribute from project for test plans  System returns no content response
      * @param {String} projectId Project internal (UUID) or global (integer) identifier
      * @param {String} attributeId 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing HTTP response
@@ -135,7 +134,7 @@ export default class ProjectTestPlanAttributesApi {
 
     /**
      * Delete attribute from project's test plans
-     *   Use case    User sets project internal or global identifier and attribute identifier    User runs method execution    System updates project and delete attribute from project for test plans    System returns no content response
+     *  Use case  User sets project internal or global identifier and attribute identifier  User runs method execution  System updates project and delete attribute from project for test plans  System returns no content response
      * @param {String} projectId Project internal (UUID) or global (integer) identifier
      * @param {String} attributeId 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}
@@ -150,7 +149,7 @@ export default class ProjectTestPlanAttributesApi {
 
     /**
      * Get project's test plan attributes
-     *   Use case    User runs method execution    System returns project for test plans attributes by project identifier
+     *  Use case  User runs method execution  System returns project for test plans attributes by project identifier
      * @param {String} projectId Project internal (UUID) or global (integer) identifier
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link Array.<module:model/CustomAttributeModel>} and HTTP response
      */
@@ -184,7 +183,7 @@ export default class ProjectTestPlanAttributesApi {
 
     /**
      * Get project's test plan attributes
-     *   Use case    User runs method execution    System returns project for test plans attributes by project identifier
+     *  Use case  User runs method execution  System returns project for test plans attributes by project identifier
      * @param {String} projectId Project internal (UUID) or global (integer) identifier
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link Array.<module:model/CustomAttributeModel>}
      */
@@ -206,7 +205,7 @@ export default class ProjectTestPlanAttributesApi {
      * @param {String} [searchField] Property name for searching
      * @param {String} [searchValue] Value for searching
      * @param {module:model/ProjectAttributesFilterModel} [projectAttributesFilterModel] 
-     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link Array.<module:model/CustomAttributeGetModel>} and HTTP response
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link Array.<module:model/CustomAttributeModel>} and HTTP response
      */
     searchTestPlanAttributesInProjectWithHttpInfo(projectId, opts) {
       opts = opts || {};
@@ -234,7 +233,7 @@ export default class ProjectTestPlanAttributesApi {
       let authNames = ['PrivateToken', 'Cookies'];
       let contentTypes = ['application/json'];
       let accepts = ['application/json'];
-      let returnType = [CustomAttributeGetModel];
+      let returnType = [CustomAttributeModel];
       return this.apiClient.callApi(
         '/api/v2/projects/{projectId}/testPlans/attributes/search', 'POST',
         pathParams, queryParams, headerParams, formParams, postBody,
@@ -252,7 +251,7 @@ export default class ProjectTestPlanAttributesApi {
      * @param {String} opts.searchField Property name for searching
      * @param {String} opts.searchValue Value for searching
      * @param {module:model/ProjectAttributesFilterModel} opts.projectAttributesFilterModel 
-     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link Array.<module:model/CustomAttributeGetModel>}
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link Array.<module:model/CustomAttributeModel>}
      */
     searchTestPlanAttributesInProject(projectId, opts) {
       return this.searchTestPlanAttributesInProjectWithHttpInfo(projectId, opts)
@@ -264,7 +263,7 @@ export default class ProjectTestPlanAttributesApi {
 
     /**
      * Update attribute of project's test plans
-     *   Use case    User sets project internal or global identifier and attribute model    User runs method execution    System updates project and project attribute for test plan    System returns no content response
+     *  Use case  User sets project internal or global identifier and attribute model  User runs method execution  System updates project and project attribute for test plan  System returns no content response
      * @param {String} projectId Project internal (UUID) or global (integer) identifier
      * @param {Object} opts Optional parameters
      * @param {module:model/CustomAttributeTestPlanProjectRelationPutModel} [customAttributeTestPlanProjectRelationPutModel] 
@@ -301,7 +300,7 @@ export default class ProjectTestPlanAttributesApi {
 
     /**
      * Update attribute of project's test plans
-     *   Use case    User sets project internal or global identifier and attribute model    User runs method execution    System updates project and project attribute for test plan    System returns no content response
+     *  Use case  User sets project internal or global identifier and attribute model  User runs method execution  System updates project and project attribute for test plan  System returns no content response
      * @param {String} projectId Project internal (UUID) or global (integer) identifier
      * @param {Object} opts Optional parameters
      * @param {module:model/CustomAttributeTestPlanProjectRelationPutModel} opts.customAttributeTestPlanProjectRelationPutModel 

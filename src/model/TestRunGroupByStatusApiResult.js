@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TestRunGroupByStatusApiResult model module.
  * @module model/TestRunGroupByStatusApiResult
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class TestRunGroupByStatusApiResult {
     /**

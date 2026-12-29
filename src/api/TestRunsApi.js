@@ -38,7 +38,7 @@ import ValidationProblemDetails from '../model/ValidationProblemDetails';
 /**
 * TestRuns service.
 * @module api/TestRunsApi
-* @version 7.3.0-TMS-5.8
+* @version 7.3.2-TMS-6.0
 */
 export default class TestRunsApi {
 
@@ -57,7 +57,7 @@ export default class TestRunsApi {
 
     /**
      * Delete multiple test runs
-     *   Use case    User sets selection parameters of test runs    System search and delete collection of test runs    System returns the number of deleted test runs
+     *  Use case  User sets selection parameters of test runs  System search and delete collection of test runs  System returns the number of deleted test runs
      * @param {Object} opts Optional parameters
      * @param {module:model/TestRunSelectApiModel} [testRunSelectApiModel] 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link Number} and HTTP response
@@ -88,7 +88,7 @@ export default class TestRunsApi {
 
     /**
      * Delete multiple test runs
-     *   Use case    User sets selection parameters of test runs    System search and delete collection of test runs    System returns the number of deleted test runs
+     *  Use case  User sets selection parameters of test runs  System search and delete collection of test runs  System returns the number of deleted test runs
      * @param {Object} opts Optional parameters
      * @param {module:model/TestRunSelectApiModel} opts.testRunSelectApiModel 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link Number}
@@ -149,7 +149,7 @@ export default class TestRunsApi {
 
     /**
      * Delete test run
-     *   Use case    User sets test run internal (guid format) identifier    System search and delete test run
+     *  Use case  User sets test run internal (guid format) identifier  System search and delete test run
      * @param {String} id Test run internal (UUID) identifier
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing HTTP response
      */
@@ -183,7 +183,7 @@ export default class TestRunsApi {
 
     /**
      * Delete test run
-     *   Use case    User sets test run internal (guid format) identifier    System search and delete test run
+     *  Use case  User sets test run internal (guid format) identifier  System search and delete test run
      * @param {String} id Test run internal (UUID) identifier
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}
      */
@@ -250,7 +250,7 @@ export default class TestRunsApi {
 
     /**
      * Permanently delete test run from archive
-     *   Use case    User sets archived test run internal (guid format) identifier    System search and purge archived test run
+     *  Use case  User sets archived test run internal (guid format) identifier  System search and purge archived test run
      * @param {String} id Test run internal (UUID) identifier
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing HTTP response
      */
@@ -284,7 +284,7 @@ export default class TestRunsApi {
 
     /**
      * Permanently delete test run from archive
-     *   Use case    User sets archived test run internal (guid format) identifier    System search and purge archived test run
+     *  Use case  User sets archived test run internal (guid format) identifier  System search and purge archived test run
      * @param {String} id Test run internal (UUID) identifier
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}
      */
@@ -349,7 +349,7 @@ export default class TestRunsApi {
 
     /**
      * Restore test run from the archive
-     *   Use case    User sets archived test run internal (guid format) identifier    System search and restore test run
+     *  Use case  User sets archived test run internal (guid format) identifier  System search and restore test run
      * @param {String} id Unique ID of the test run
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing HTTP response
      */
@@ -383,7 +383,7 @@ export default class TestRunsApi {
 
     /**
      * Restore test run from the archive
-     *   Use case    User sets archived test run internal (guid format) identifier    System search and restore test run
+     *  Use case  User sets archived test run internal (guid format) identifier  System search and restore test run
      * @param {String} id Unique ID of the test run
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}
      */
@@ -591,7 +591,7 @@ export default class TestRunsApi {
 
     /**
      * Permanently delete multiple test runs from archive
-     *   Use case    User sets selection parameters of archived test runs    System search and delete collection of archived test runs    System returns the number of deleted archived test runs
+     *  Use case  User sets selection parameters of archived test runs  System search and delete collection of archived test runs  System returns the number of deleted archived test runs
      * @param {Object} opts Optional parameters
      * @param {module:model/TestRunSelectApiModel} [testRunSelectApiModel] 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link Number} and HTTP response
@@ -622,7 +622,7 @@ export default class TestRunsApi {
 
     /**
      * Permanently delete multiple test runs from archive
-     *   Use case    User sets selection parameters of archived test runs    System search and delete collection of archived test runs    System returns the number of deleted archived test runs
+     *  Use case  User sets selection parameters of archived test runs  System search and delete collection of archived test runs  System returns the number of deleted archived test runs
      * @param {Object} opts Optional parameters
      * @param {module:model/TestRunSelectApiModel} opts.testRunSelectApiModel 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link Number}
@@ -637,7 +637,7 @@ export default class TestRunsApi {
 
     /**
      * Restore multiple test runs from the archive
-     *   Use case    User sets selection parameters of archived test runs    System search and restore collection of archived test runs    System returns the number of restored test runs
+     *  Use case  User sets selection parameters of archived test runs  System search and restore collection of archived test runs  System returns the number of restored test runs
      * @param {Object} opts Optional parameters
      * @param {module:model/TestRunSelectApiModel} [testRunSelectApiModel] 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link Number} and HTTP response
@@ -668,7 +668,7 @@ export default class TestRunsApi {
 
     /**
      * Restore multiple test runs from the archive
-     *   Use case    User sets selection parameters of archived test runs    System search and restore collection of archived test runs    System returns the number of restored test runs
+     *  Use case  User sets selection parameters of archived test runs  System search and restore collection of archived test runs  System returns the number of restored test runs
      * @param {Object} opts Optional parameters
      * @param {module:model/TestRunSelectApiModel} opts.testRunSelectApiModel 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link Number}
@@ -786,7 +786,7 @@ export default class TestRunsApi {
 
     /**
      * Complete TestRun
-     *   Use case    User sets test run identifier    User runs method execution    System completes test run    System returns no content response
+     *  Use case  User sets test run identifier  User runs method execution  System completes test run  System returns no content response
      * @param {String} id Test Run internal identifier (GUID format)
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing HTTP response
      */
@@ -820,7 +820,7 @@ export default class TestRunsApi {
 
     /**
      * Complete TestRun
-     *   Use case    User sets test run identifier    User runs method execution    System completes test run    System returns no content response
+     *  Use case  User sets test run identifier  User runs method execution  System completes test run  System returns no content response
      * @param {String} id Test Run internal identifier (GUID format)
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}
      */
@@ -834,7 +834,7 @@ export default class TestRunsApi {
 
     /**
      * Create test runs based on autotests and configurations
-     * This method creates a test run based on an autotest and a configuration.  The difference between the `POST /api/v2/testRuns/byWorkItems` and `POST /api/v2/testRuns/byConfigurations` methods is  that in this method there is no need to create a test plan and work items (test cases and checklists).
+     * This method creates a test run based on an autotest and a configuration. The difference between the `POST /api/v2/testRuns/byWorkItems` and `POST /api/v2/testRuns/byConfigurations` methods is that in this method there is no need to create a test plan and work items (test cases and checklists).
      * @param {Object} opts Optional parameters
      * @param {module:model/CreateTestRunAndFillByAutoTestsApiModel} [createTestRunAndFillByAutoTestsApiModel] 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/TestRunV2ApiResult} and HTTP response
@@ -865,7 +865,7 @@ export default class TestRunsApi {
 
     /**
      * Create test runs based on autotests and configurations
-     * This method creates a test run based on an autotest and a configuration.  The difference between the `POST /api/v2/testRuns/byWorkItems` and `POST /api/v2/testRuns/byConfigurations` methods is  that in this method there is no need to create a test plan and work items (test cases and checklists).
+     * This method creates a test run based on an autotest and a configuration. The difference between the `POST /api/v2/testRuns/byWorkItems` and `POST /api/v2/testRuns/byConfigurations` methods is that in this method there is no need to create a test plan and work items (test cases and checklists).
      * @param {Object} opts Optional parameters
      * @param {module:model/CreateTestRunAndFillByAutoTestsApiModel} opts.createTestRunAndFillByAutoTestsApiModel 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/TestRunV2ApiResult}
@@ -880,7 +880,7 @@ export default class TestRunsApi {
 
     /**
      * Create test runs picking the needed test points
-     * This method creates a test run based on a combination of a configuration and a work item(test case or checklist).  Before you create a test run using this method, make sure to create a test plan. Work items must be automated.  This method is different from the `POST /api/v2/testRuns/byWorkItems` method because of the ability to send a  jagged array within the \"<b>testPointSelectors</b>\" parameter.
+     * This method creates a test run based on a combination of a configuration and a work item(test case or checklist). Before you create a test run using this method, make sure to create a test plan. Work items must be automated. This method is different from the `POST /api/v2/testRuns/byWorkItems` method because of the ability to send a jagged array within the \"<b>testPointSelectors</b>\" parameter.
      * @param {Object} opts Optional parameters
      * @param {module:model/CreateTestRunAndFillByConfigurationsApiModel} [createTestRunAndFillByConfigurationsApiModel] 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/TestRunV2ApiResult} and HTTP response
@@ -911,7 +911,7 @@ export default class TestRunsApi {
 
     /**
      * Create test runs picking the needed test points
-     * This method creates a test run based on a combination of a configuration and a work item(test case or checklist).  Before you create a test run using this method, make sure to create a test plan. Work items must be automated.  This method is different from the `POST /api/v2/testRuns/byWorkItems` method because of the ability to send a  jagged array within the \"<b>testPointSelectors</b>\" parameter.
+     * This method creates a test run based on a combination of a configuration and a work item(test case or checklist). Before you create a test run using this method, make sure to create a test plan. Work items must be automated. This method is different from the `POST /api/v2/testRuns/byWorkItems` method because of the ability to send a jagged array within the \"<b>testPointSelectors</b>\" parameter.
      * @param {Object} opts Optional parameters
      * @param {module:model/CreateTestRunAndFillByConfigurationsApiModel} opts.createTestRunAndFillByConfigurationsApiModel 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/TestRunV2ApiResult}
@@ -926,7 +926,7 @@ export default class TestRunsApi {
 
     /**
      * Create test run based on configurations and work items
-     * This method creates a test run based on a combination of configuration and work item (test case or checklist).  Before you create a test run using this method, make sure to create a test plan.  Work items must be automated.
+     * This method creates a test run based on a combination of configuration and work item (test case or checklist). Before you create a test run using this method, make sure to create a test plan. Work items must be automated.
      * @param {Object} opts Optional parameters
      * @param {module:model/CreateTestRunAndFillByWorkItemsApiModel} [createTestRunAndFillByWorkItemsApiModel] 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/TestRunV2ApiResult} and HTTP response
@@ -957,7 +957,7 @@ export default class TestRunsApi {
 
     /**
      * Create test run based on configurations and work items
-     * This method creates a test run based on a combination of configuration and work item (test case or checklist).  Before you create a test run using this method, make sure to create a test plan.  Work items must be automated.
+     * This method creates a test run based on a combination of configuration and work item (test case or checklist). Before you create a test run using this method, make sure to create a test plan. Work items must be automated.
      * @param {Object} opts Optional parameters
      * @param {module:model/CreateTestRunAndFillByWorkItemsApiModel} opts.createTestRunAndFillByWorkItemsApiModel 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/TestRunV2ApiResult}
@@ -972,7 +972,7 @@ export default class TestRunsApi {
 
     /**
      * Create empty TestRun
-     *   Use case    User sets test run model (listed in the request example)    User runs method execution    System creates test run    System returns test run model
+     *  Use case  User sets test run model (listed in the request example)  User runs method execution  System creates test run  System returns test run model
      * @param {Object} opts Optional parameters
      * @param {module:model/CreateEmptyTestRunApiModel} [createEmptyTestRunApiModel] 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/TestRunV2ApiResult} and HTTP response
@@ -1003,7 +1003,7 @@ export default class TestRunsApi {
 
     /**
      * Create empty TestRun
-     *   Use case    User sets test run model (listed in the request example)    User runs method execution    System creates test run    System returns test run model
+     *  Use case  User sets test run model (listed in the request example)  User runs method execution  System creates test run  System returns test run model
      * @param {Object} opts Optional parameters
      * @param {module:model/CreateEmptyTestRunApiModel} opts.createEmptyTestRunApiModel 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/TestRunV2ApiResult}
@@ -1018,7 +1018,7 @@ export default class TestRunsApi {
 
     /**
      * Get TestRun by Id
-     *   Use case    User sets test run identifier    User runs method execution    System finds test run    System returns test run
+     *  Use case  User sets test run identifier  User runs method execution  System finds test run  System returns test run
      * @param {String} id Test Run internal identifier (GUID format)
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/TestRunV2ApiResult} and HTTP response
      */
@@ -1052,7 +1052,7 @@ export default class TestRunsApi {
 
     /**
      * Get TestRun by Id
-     *   Use case    User sets test run identifier    User runs method execution    System finds test run    System returns test run
+     *  Use case  User sets test run identifier  User runs method execution  System finds test run  System returns test run
      * @param {String} id Test Run internal identifier (GUID format)
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/TestRunV2ApiResult}
      */
@@ -1119,7 +1119,7 @@ export default class TestRunsApi {
 
     /**
      * Start TestRun
-     *   Use case    User sets test run identifier    User runs method execution    System starts test run    System returns no content response
+     *  Use case  User sets test run identifier  User runs method execution  System starts test run  System returns no content response
      * @param {String} id Test Run internal identifier (GUID format)
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing HTTP response
      */
@@ -1153,7 +1153,7 @@ export default class TestRunsApi {
 
     /**
      * Start TestRun
-     *   Use case    User sets test run identifier    User runs method execution    System starts test run    System returns no content response
+     *  Use case  User sets test run identifier  User runs method execution  System starts test run  System returns no content response
      * @param {String} id Test Run internal identifier (GUID format)
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}
      */
@@ -1167,7 +1167,7 @@ export default class TestRunsApi {
 
     /**
      * Stop TestRun
-     *   Use case    User sets test run identifier    User runs method execution    System stops test run    System returns no content response
+     *  Use case  User sets test run identifier  User runs method execution  System stops test run  System returns no content response
      * @param {String} id Test Run internal identifier (GUID format)
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing HTTP response
      */
@@ -1201,7 +1201,7 @@ export default class TestRunsApi {
 
     /**
      * Stop TestRun
-     *   Use case    User sets test run identifier    User runs method execution    System stops test run    System returns no content response
+     *  Use case  User sets test run identifier  User runs method execution  System stops test run  System returns no content response
      * @param {String} id Test Run internal identifier (GUID format)
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}
      */
@@ -1215,7 +1215,7 @@ export default class TestRunsApi {
 
     /**
      * Update empty TestRun
-     *   Use case    User sets test run properties (listed in the request example)    User runs method execution    System updates test run    System returns returns no content response
+     *  Use case  User sets test run properties (listed in the request example)  User runs method execution  System updates test run  System returns returns no content response
      * @param {Object} opts Optional parameters
      * @param {module:model/UpdateEmptyTestRunApiModel} [updateEmptyTestRunApiModel] 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing HTTP response
@@ -1246,7 +1246,7 @@ export default class TestRunsApi {
 
     /**
      * Update empty TestRun
-     *   Use case    User sets test run properties (listed in the request example)    User runs method execution    System updates test run    System returns returns no content response
+     *  Use case  User sets test run properties (listed in the request example)  User runs method execution  System updates test run  System returns returns no content response
      * @param {Object} opts Optional parameters
      * @param {module:model/UpdateEmptyTestRunApiModel} opts.updateEmptyTestRunApiModel 
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}

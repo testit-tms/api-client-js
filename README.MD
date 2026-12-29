@@ -25,6 +25,7 @@
 | 5.6     | 7.1.0-TMS-5.6   |
 | 5.7     | 7.2.6-TMS-5.7   |
 | 5.8     | 7.3.1-TMS-5.8   |
+| 6.0     | 7.3.2-TMS-6.0   |
 | Cloud   | 7.2.4 +         |
 
 
@@ -74,7 +75,6 @@ All URIs are relative to *http://localhost*
 
 Class | Method | HTTP request | Description
 ------------ | ------------- | ------------- | -------------
-*TestitApiClient.AIServicesAPIApi* | [**apiV2ExternalServicesIdAiModelsPost**](docs/AIServicesAPIApi.md#apiV2ExternalServicesIdAiModelsPost) | **POST** /api/v2/external-services/{id}/ai/models | Ask for models with inquiry filter, cached
 *TestitApiClient.AttachmentsApi* | [**apiV2AttachmentsIdDelete**](docs/AttachmentsApi.md#apiV2AttachmentsIdDelete) | **DELETE** /api/v2/attachments/{id} | Delete attachment file
 *TestitApiClient.AttachmentsApi* | [**apiV2AttachmentsIdGet**](docs/AttachmentsApi.md#apiV2AttachmentsIdGet) | **GET** /api/v2/attachments/{id} | Download attachment file
 *TestitApiClient.AttachmentsApi* | [**apiV2AttachmentsIdMetadataGet**](docs/AttachmentsApi.md#apiV2AttachmentsIdMetadataGet) | **GET** /api/v2/attachments/{id}/metadata | Get attachment metadata
@@ -106,6 +106,11 @@ Class | Method | HTTP request | Description
 *TestitApiClient.BackgroundJobsApi* | [**apiV2BackgroundJobsIdGet**](docs/BackgroundJobsApi.md#apiV2BackgroundJobsIdGet) | **GET** /api/v2/backgroundJobs/{id} | Get background job by ID
 *TestitApiClient.BackgroundJobsApi* | [**apiV2BackgroundJobsIdStatusGet**](docs/BackgroundJobsApi.md#apiV2BackgroundJobsIdStatusGet) | **GET** /api/v2/backgroundJobs/{id}/status | Get background job status by job ID
 *TestitApiClient.BackgroundJobsApi* | [**apiV2BackgroundJobsSearchPost**](docs/BackgroundJobsApi.md#apiV2BackgroundJobsSearchPost) | **POST** /api/v2/backgroundJobs/search | Search for user background jobs
+*TestitApiClient.ConfigurationParametersApi* | [**apiV2ConfigurationParametersConfigurationParameterIdDelete**](docs/ConfigurationParametersApi.md#apiV2ConfigurationParametersConfigurationParameterIdDelete) | **DELETE** /api/v2/configuration-parameters/{configurationParameterId} | Deletes configuration parameter
+*TestitApiClient.ConfigurationParametersApi* | [**apiV2ConfigurationParametersConfigurationParameterIdGet**](docs/ConfigurationParametersApi.md#apiV2ConfigurationParametersConfigurationParameterIdGet) | **GET** /api/v2/configuration-parameters/{configurationParameterId} | Gets configuration parameter by its identifier
+*TestitApiClient.ConfigurationParametersApi* | [**apiV2ConfigurationParametersConfigurationParameterIdPut**](docs/ConfigurationParametersApi.md#apiV2ConfigurationParametersConfigurationParameterIdPut) | **PUT** /api/v2/configuration-parameters/{configurationParameterId} | Updates configuration parameter
+*TestitApiClient.ConfigurationParametersApi* | [**apiV2ConfigurationParametersPost**](docs/ConfigurationParametersApi.md#apiV2ConfigurationParametersPost) | **POST** /api/v2/configuration-parameters | Creates new configuration parameter
+*TestitApiClient.ConfigurationParametersApi* | [**apiV2ConfigurationParametersSearchPost**](docs/ConfigurationParametersApi.md#apiV2ConfigurationParametersSearchPost) | **POST** /api/v2/configuration-parameters/search | Searches for configuration parameters
 *TestitApiClient.ConfigurationsApi* | [**apiV2ConfigurationsCreateByParametersPost**](docs/ConfigurationsApi.md#apiV2ConfigurationsCreateByParametersPost) | **POST** /api/v2/configurations/createByParameters | Create configurations by parameters
 *TestitApiClient.ConfigurationsApi* | [**apiV2ConfigurationsDeleteBulkPost**](docs/ConfigurationsApi.md#apiV2ConfigurationsDeleteBulkPost) | **POST** /api/v2/configurations/delete/bulk | Delete multiple configurations
 *TestitApiClient.ConfigurationsApi* | [**apiV2ConfigurationsIdDelete**](docs/ConfigurationsApi.md#apiV2ConfigurationsIdDelete) | **DELETE** /api/v2/configurations/{id} | Delete configuration
@@ -134,21 +139,6 @@ Class | Method | HTTP request | Description
 *TestitApiClient.CustomAttributesApi* | [**apiV2CustomAttributesIdGet**](docs/CustomAttributesApi.md#apiV2CustomAttributesIdGet) | **GET** /api/v2/customAttributes/{id} | Get attribute
 *TestitApiClient.CustomAttributesApi* | [**apiV2CustomAttributesSearchPost**](docs/CustomAttributesApi.md#apiV2CustomAttributesSearchPost) | **POST** /api/v2/customAttributes/search | Search for attributes
 *TestitApiClient.ExternalIssuesApi* | [**apiV2ExternalIssuesSuggestionsPost**](docs/ExternalIssuesApi.md#apiV2ExternalIssuesSuggestionsPost) | **POST** /api/v2/external-issues/suggestions | Returns list of suggestions from available external issues
-*TestitApiClient.ExternalServicesApi* | [**apiV2ExternalServicesMetadataGet**](docs/ExternalServicesApi.md#apiV2ExternalServicesMetadataGet) | **GET** /api/v2/external-services/metadata | Retrieves the metadata for all available external services
-*TestitApiClient.FailureCategoriesApi* | [**apiV2AutotestsFailureCategoriesGroupingSearchPost**](docs/FailureCategoriesApi.md#apiV2AutotestsFailureCategoriesGroupingSearchPost) | **POST** /api/v2/autotests/failure-categories/grouping-search | Get failure categories with support for filtering, sorting and grouping
-*TestitApiClient.FailureCategoriesApi* | [**apiV2AutotestsFailureCategoriesIdDelete**](docs/FailureCategoriesApi.md#apiV2AutotestsFailureCategoriesIdDelete) | **DELETE** /api/v2/autotests/failure-categories/{id} | Delete failure category
-*TestitApiClient.FailureCategoriesApi* | [**apiV2AutotestsFailureCategoriesIdGet**](docs/FailureCategoriesApi.md#apiV2AutotestsFailureCategoriesIdGet) | **GET** /api/v2/autotests/failure-categories/{id} | Get failure category by ID
-*TestitApiClient.FailureCategoriesApi* | [**apiV2AutotestsFailureCategoriesNameNameExistsGet**](docs/FailureCategoriesApi.md#apiV2AutotestsFailureCategoriesNameNameExistsGet) | **GET** /api/v2/autotests/failure-categories/name/{name}/exists | Check failure category with the specified name already exists
-*TestitApiClient.FailureCategoriesApi* | [**apiV2AutotestsFailureCategoriesPost**](docs/FailureCategoriesApi.md#apiV2AutotestsFailureCategoriesPost) | **POST** /api/v2/autotests/failure-categories | Create failure category
-*TestitApiClient.FailureCategoriesApi* | [**apiV2AutotestsFailureCategoriesPut**](docs/FailureCategoriesApi.md#apiV2AutotestsFailureCategoriesPut) | **PUT** /api/v2/autotests/failure-categories | Update failure category
-*TestitApiClient.FailureCategoriesApi* | [**apiV2AutotestsFailureCategoriesSearchPost**](docs/FailureCategoriesApi.md#apiV2AutotestsFailureCategoriesSearchPost) | **POST** /api/v2/autotests/failure-categories/search | 
-*TestitApiClient.FailureCategoriesApi* | [**apiV2AutotestsResultReasonsGroupingSearchPost**](docs/FailureCategoriesApi.md#apiV2AutotestsResultReasonsGroupingSearchPost) | **POST** /api/v2/autotests/resultReasons/grouping-search | Get failure categories with support for filtering, sorting and grouping
-*TestitApiClient.FailureCategoriesApi* | [**apiV2AutotestsResultReasonsIdDelete**](docs/FailureCategoriesApi.md#apiV2AutotestsResultReasonsIdDelete) | **DELETE** /api/v2/autotests/resultReasons/{id} | Delete failure category
-*TestitApiClient.FailureCategoriesApi* | [**apiV2AutotestsResultReasonsIdGet**](docs/FailureCategoriesApi.md#apiV2AutotestsResultReasonsIdGet) | **GET** /api/v2/autotests/resultReasons/{id} | Get failure category by ID
-*TestitApiClient.FailureCategoriesApi* | [**apiV2AutotestsResultReasonsNameNameExistsGet**](docs/FailureCategoriesApi.md#apiV2AutotestsResultReasonsNameNameExistsGet) | **GET** /api/v2/autotests/resultReasons/name/{name}/exists | Check failure category with the specified name already exists
-*TestitApiClient.FailureCategoriesApi* | [**apiV2AutotestsResultReasonsPost**](docs/FailureCategoriesApi.md#apiV2AutotestsResultReasonsPost) | **POST** /api/v2/autotests/resultReasons | Create failure category
-*TestitApiClient.FailureCategoriesApi* | [**apiV2AutotestsResultReasonsPut**](docs/FailureCategoriesApi.md#apiV2AutotestsResultReasonsPut) | **PUT** /api/v2/autotests/resultReasons | Update failure category
-*TestitApiClient.FailureCategoriesApi* | [**apiV2AutotestsResultReasonsSearchPost**](docs/FailureCategoriesApi.md#apiV2AutotestsResultReasonsSearchPost) | **POST** /api/v2/autotests/resultReasons/search | 
 *TestitApiClient.NotificationsApi* | [**apiV2NotificationsCountGet**](docs/NotificationsApi.md#apiV2NotificationsCountGet) | **GET** /api/v2/notifications/count | Get unread Notifications total in last 7 days
 *TestitApiClient.NotificationsApi* | [**apiV2NotificationsGet**](docs/NotificationsApi.md#apiV2NotificationsGet) | **GET** /api/v2/notifications | Get all Notifications for current User
 *TestitApiClient.NotificationsApi* | [**apiV2NotificationsIdReadPost**](docs/NotificationsApi.md#apiV2NotificationsIdReadPost) | **POST** /api/v2/notifications/{id}/read | Set Notification as read
@@ -180,17 +170,6 @@ Class | Method | HTTP request | Description
 *TestitApiClient.ProjectAttributesApi* | [**searchAttributesInProject**](docs/ProjectAttributesApi.md#searchAttributesInProject) | **POST** /api/v2/projects/{projectId}/attributes/search | Search for attributes used in the project
 *TestitApiClient.ProjectAttributesApi* | [**updateProjectsAttribute**](docs/ProjectAttributesApi.md#updateProjectsAttribute) | **PUT** /api/v2/projects/{projectId}/attributes | Edit attribute of the project
 *TestitApiClient.ProjectConfigurationsApi* | [**getConfigurationsByProjectId**](docs/ProjectConfigurationsApi.md#getConfigurationsByProjectId) | **GET** /api/v2/projects/{projectId}/configurations | Get project configurations
-*TestitApiClient.ProjectExternalServicesApi* | [**apiV2ProjectsIdExternalServicesExternalServiceIdDelete**](docs/ProjectExternalServicesApi.md#apiV2ProjectsIdExternalServicesExternalServiceIdDelete) | **DELETE** /api/v2/projects/{id}/external-services/{externalServiceId} | Disable an external service
-*TestitApiClient.ProjectExternalServicesApi* | [**apiV2ProjectsIdExternalServicesExternalServiceIdGet**](docs/ProjectExternalServicesApi.md#apiV2ProjectsIdExternalServicesExternalServiceIdGet) | **GET** /api/v2/projects/{id}/external-services/{externalServiceId} | Retrieves settings of an external service
-*TestitApiClient.ProjectExternalServicesApi* | [**apiV2ProjectsIdExternalServicesExternalServiceIdPatch**](docs/ProjectExternalServicesApi.md#apiV2ProjectsIdExternalServicesExternalServiceIdPatch) | **PATCH** /api/v2/projects/{id}/external-services/{externalServiceId} | Replaces one active external service with another
-*TestitApiClient.ProjectExternalServicesApi* | [**apiV2ProjectsIdExternalServicesExternalServiceIdPut**](docs/ProjectExternalServicesApi.md#apiV2ProjectsIdExternalServicesExternalServiceIdPut) | **PUT** /api/v2/projects/{id}/external-services/{externalServiceId} | Enable an external service
-*TestitApiClient.ProjectExternalServicesApi* | [**apiV2ProjectsIdExternalServicesGet**](docs/ProjectExternalServicesApi.md#apiV2ProjectsIdExternalServicesGet) | **GET** /api/v2/projects/{id}/external-services | Retrieves information about external services, including their integration status (enabled or not)
-*TestitApiClient.ProjectExternalServicesApi* | [**apiV2ProjectsIdExternalServicesIssuesSearchPost**](docs/ProjectExternalServicesApi.md#apiV2ProjectsIdExternalServicesIssuesSearchPost) | **POST** /api/v2/projects/{id}/external-services/issues/search | Searches for external issues using enabled external services in project
-*TestitApiClient.ProjectFailureCategoriesApi* | [**apiV2ProjectsProjectIdAutotestsFailureCategoriesGroupingSearchPost**](docs/ProjectFailureCategoriesApi.md#apiV2ProjectsProjectIdAutotestsFailureCategoriesGroupingSearchPost) | **POST** /api/v2/projects/{projectId}/autotests/failure-categories/grouping-search | Get failure categories with support for filtering, sorting and grouping
-*TestitApiClient.ProjectFailureCategoriesApi* | [**apiV2ProjectsProjectIdAutotestsFailureCategoriesIdDelete**](docs/ProjectFailureCategoriesApi.md#apiV2ProjectsProjectIdAutotestsFailureCategoriesIdDelete) | **DELETE** /api/v2/projects/{projectId}/autotests/failure-categories/{id} | Delete failure category
-*TestitApiClient.ProjectFailureCategoriesApi* | [**apiV2ProjectsProjectIdAutotestsFailureCategoriesIdGet**](docs/ProjectFailureCategoriesApi.md#apiV2ProjectsProjectIdAutotestsFailureCategoriesIdGet) | **GET** /api/v2/projects/{projectId}/autotests/failure-categories/{id} | Get failure category by ID
-*TestitApiClient.ProjectFailureCategoriesApi* | [**apiV2ProjectsProjectIdAutotestsFailureCategoriesPost**](docs/ProjectFailureCategoriesApi.md#apiV2ProjectsProjectIdAutotestsFailureCategoriesPost) | **POST** /api/v2/projects/{projectId}/autotests/failure-categories | Create failure category
-*TestitApiClient.ProjectFailureCategoriesApi* | [**apiV2ProjectsProjectIdAutotestsFailureCategoriesPut**](docs/ProjectFailureCategoriesApi.md#apiV2ProjectsProjectIdAutotestsFailureCategoriesPut) | **PUT** /api/v2/projects/{projectId}/autotests/failure-categories | Update failure category
 *TestitApiClient.ProjectSectionsApi* | [**getSectionsByProjectId**](docs/ProjectSectionsApi.md#getSectionsByProjectId) | **GET** /api/v2/projects/{projectId}/sections | Get project sections
 *TestitApiClient.ProjectSettingsApi* | [**apiV2ProjectsProjectIdSettingsAutotestsPost**](docs/ProjectSettingsApi.md#apiV2ProjectsProjectIdSettingsAutotestsPost) | **POST** /api/v2/projects/{projectId}/settings/autotests | Set autotest project settings.
 *TestitApiClient.ProjectSettingsApi* | [**getAutotestProjectSettings**](docs/ProjectSettingsApi.md#getAutotestProjectSettings) | **GET** /api/v2/projects/{projectId}/settings/autotests | Get autotest project settings.
@@ -199,19 +178,14 @@ Class | Method | HTTP request | Description
 *TestitApiClient.ProjectTestPlanAttributesApi* | [**getCustomAttributeTestPlanProjectRelations**](docs/ProjectTestPlanAttributesApi.md#getCustomAttributeTestPlanProjectRelations) | **GET** /api/v2/projects/{projectId}/testPlans/attributes | Get project&#39;s test plan attributes
 *TestitApiClient.ProjectTestPlanAttributesApi* | [**searchTestPlanAttributesInProject**](docs/ProjectTestPlanAttributesApi.md#searchTestPlanAttributesInProject) | **POST** /api/v2/projects/{projectId}/testPlans/attributes/search | Search for attributes used in the project test plans
 *TestitApiClient.ProjectTestPlanAttributesApi* | [**updateCustomAttributeTestPlanProjectRelations**](docs/ProjectTestPlanAttributesApi.md#updateCustomAttributeTestPlanProjectRelations) | **PUT** /api/v2/projects/{projectId}/testPlans/attributes | Update attribute of project&#39;s test plans
-*TestitApiClient.ProjectTestPlanTestPointsApi* | [**apiV2ProjectsProjectIdTestPlansTestPlanIdTestPointsAnalyticsPost**](docs/ProjectTestPlanTestPointsApi.md#apiV2ProjectsProjectIdTestPlansTestPlanIdTestPointsAnalyticsPost) | **POST** /api/v2/projects/{projectId}/test-plans/{testPlanId}/test-points/analytics | Get test points analytics.
 *TestitApiClient.ProjectTestPlanTestPointsApi* | [**apiV2ProjectsProjectIdTestPlansTestPlanIdTestPointsAutotestsRerunPost**](docs/ProjectTestPlanTestPointsApi.md#apiV2ProjectsProjectIdTestPlansTestPlanIdTestPointsAutotestsRerunPost) | **POST** /api/v2/projects/{projectId}/test-plans/{testPlanId}/test-points/autotests/rerun | Rerun autotests.
 *TestitApiClient.ProjectTestPlanTestPointsApi* | [**apiV2ProjectsProjectIdTestPlansTestPlanIdTestPointsAutotestsRunPost**](docs/ProjectTestPlanTestPointsApi.md#apiV2ProjectsProjectIdTestPlansTestPlanIdTestPointsAutotestsRunPost) | **POST** /api/v2/projects/{projectId}/test-plans/{testPlanId}/test-points/autotests/run | Run autotests.
-*TestitApiClient.ProjectTestPlanTestPointsApi* | [**apiV2ProjectsProjectIdTestPlansTestPlanIdTestPointsGroupingSearchPost**](docs/ProjectTestPlanTestPointsApi.md#apiV2ProjectsProjectIdTestPlansTestPlanIdTestPointsGroupingSearchPost) | **POST** /api/v2/projects/{projectId}/test-plans/{testPlanId}/test-points/grouping-search | Search test points in test plan.
-*TestitApiClient.ProjectTestPlanTestPointsApi* | [**apiV2ProjectsProjectIdTestPlansTestPlanIdTestPointsTestersPost**](docs/ProjectTestPlanTestPointsApi.md#apiV2ProjectsProjectIdTestPlansTestPlanIdTestPointsTestersPost) | **POST** /api/v2/projects/{projectId}/test-plans/{testPlanId}/test-points/testers | Distribute test points between the users.
 *TestitApiClient.ProjectTestPlansApi* | [**apiV2ProjectsProjectIdTestPlansAnalyticsGet**](docs/ProjectTestPlansApi.md#apiV2ProjectsProjectIdTestPlansAnalyticsGet) | **GET** /api/v2/projects/{projectId}/testPlans/analytics | Get TestPlans analytics
 *TestitApiClient.ProjectTestPlansApi* | [**apiV2ProjectsProjectIdTestPlansDeleteBulkPost**](docs/ProjectTestPlansApi.md#apiV2ProjectsProjectIdTestPlansDeleteBulkPost) | **POST** /api/v2/projects/{projectId}/testPlans/delete/bulk | Delete multiple test plans
 *TestitApiClient.ProjectTestPlansApi* | [**apiV2ProjectsProjectIdTestPlansNameExistsGet**](docs/ProjectTestPlansApi.md#apiV2ProjectsProjectIdTestPlansNameExistsGet) | **GET** /api/v2/projects/{projectId}/testPlans/{name}/exists | Checks if TestPlan exists with the specified name exists for the project
 *TestitApiClient.ProjectTestPlansApi* | [**apiV2ProjectsProjectIdTestPlansPurgeBulkPost**](docs/ProjectTestPlansApi.md#apiV2ProjectsProjectIdTestPlansPurgeBulkPost) | **POST** /api/v2/projects/{projectId}/testPlans/purge/bulk | Permanently delete multiple archived test plans
 *TestitApiClient.ProjectTestPlansApi* | [**apiV2ProjectsProjectIdTestPlansRestoreBulkPost**](docs/ProjectTestPlansApi.md#apiV2ProjectsProjectIdTestPlansRestoreBulkPost) | **POST** /api/v2/projects/{projectId}/testPlans/restore/bulk | Restore multiple test plans
 *TestitApiClient.ProjectTestPlansApi* | [**apiV2ProjectsProjectIdTestPlansSearchPost**](docs/ProjectTestPlansApi.md#apiV2ProjectsProjectIdTestPlansSearchPost) | **POST** /api/v2/projects/{projectId}/testPlans/search | Get Project TestPlans with analytics
-*TestitApiClient.ProjectWorkItemsApi* | [**apiV2ProjectsProjectIdWorkItemsPreviewsBulkPost**](docs/ProjectWorkItemsApi.md#apiV2ProjectsProjectIdWorkItemsPreviewsBulkPost) | **POST** /api/v2/projects/{projectId}/work-items/previews/bulk | 
-*TestitApiClient.ProjectWorkItemsApi* | [**apiV2ProjectsProjectIdWorkItemsPreviewsPost**](docs/ProjectWorkItemsApi.md#apiV2ProjectsProjectIdWorkItemsPreviewsPost) | **POST** /api/v2/projects/{projectId}/work-items/previews | 
 *TestitApiClient.ProjectWorkItemsApi* | [**apiV2ProjectsProjectIdWorkItemsSearchGroupedPost**](docs/ProjectWorkItemsApi.md#apiV2ProjectsProjectIdWorkItemsSearchGroupedPost) | **POST** /api/v2/projects/{projectId}/workItems/search/grouped | Search for work items and group results by attribute
 *TestitApiClient.ProjectWorkItemsApi* | [**apiV2ProjectsProjectIdWorkItemsSearchIdPost**](docs/ProjectWorkItemsApi.md#apiV2ProjectsProjectIdWorkItemsSearchIdPost) | **POST** /api/v2/projects/{projectId}/workItems/search/id | Search for work items and extract IDs only
 *TestitApiClient.ProjectWorkItemsApi* | [**apiV2ProjectsProjectIdWorkItemsSearchPost**](docs/ProjectWorkItemsApi.md#apiV2ProjectsProjectIdWorkItemsSearchPost) | **POST** /api/v2/projects/{projectId}/workItems/search | Search for work items
@@ -355,8 +329,6 @@ Class | Method | HTTP request | Description
 *TestitApiClient.TestSuitesApi* | [**setConfigurationsByTestSuiteId**](docs/TestSuitesApi.md#setConfigurationsByTestSuiteId) | **POST** /api/v2/testSuites/{id}/configurations | Set Configurations By TestSuite Id
 *TestitApiClient.UserRoleAssignmentsApi* | [**apiV2UsersUserIdRolesRoleIdDelete**](docs/UserRoleAssignmentsApi.md#apiV2UsersUserIdRolesRoleIdDelete) | **DELETE** /api/v2/users/{userId}/roles/{roleId} | 
 *TestitApiClient.UserRoleAssignmentsApi* | [**apiV2UsersUserIdRolesRoleIdPost**](docs/UserRoleAssignmentsApi.md#apiV2UsersUserIdRolesRoleIdPost) | **POST** /api/v2/users/{userId}/roles/{roleId} | 
-*TestitApiClient.UserStoragesApi* | [**apiV2UserStoragesResourceGet**](docs/UserStoragesApi.md#apiV2UserStoragesResourceGet) | **GET** /api/v2/user-storages/{resource} | 
-*TestitApiClient.UserStoragesApi* | [**apiV2UserStoragesResourcePost**](docs/UserStoragesApi.md#apiV2UserStoragesResourcePost) | **POST** /api/v2/user-storages/{resource} | 
 *TestitApiClient.UsersApi* | [**apiV2UsersExistsGet**](docs/UsersApi.md#apiV2UsersExistsGet) | **GET** /api/v2/users/exists | 
 *TestitApiClient.UsersApi* | [**apiV2UsersPost**](docs/UsersApi.md#apiV2UsersPost) | **POST** /api/v2/users | 
 *TestitApiClient.UsersApi* | [**apiV2UsersUserIdDelete**](docs/UsersApi.md#apiV2UsersUserIdDelete) | **DELETE** /api/v2/users/{userId} | 
@@ -419,6 +391,7 @@ Class | Method | HTTP request | Description
 ## Documentation for Models
 
  - [TestitApiClient.AIServiceModelApiResult](docs/AIServiceModelApiResult.md)
+ - [TestitApiClient.AIServiceModelApiResultCountReply](docs/AIServiceModelApiResultCountReply.md)
  - [TestitApiClient.AIServiceModelApiResultGroup](docs/AIServiceModelApiResultGroup.md)
  - [TestitApiClient.AIServiceModelApiResultGroupedReply](docs/AIServiceModelApiResultGroupedReply.md)
  - [TestitApiClient.AIServiceModelApiResultIReply](docs/AIServiceModelApiResultIReply.md)
@@ -441,8 +414,10 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.AutoTestAverageDurationApiResult](docs/AutoTestAverageDurationApiResult.md)
  - [TestitApiClient.AutoTestBulkDeleteApiModel](docs/AutoTestBulkDeleteApiModel.md)
  - [TestitApiClient.AutoTestBulkDeleteApiResult](docs/AutoTestBulkDeleteApiResult.md)
+ - [TestitApiClient.AutoTestCase](docs/AutoTestCase.md)
  - [TestitApiClient.AutoTestCaseApiModel](docs/AutoTestCaseApiModel.md)
  - [TestitApiClient.AutoTestCaseModel](docs/AutoTestCaseModel.md)
+ - [TestitApiClient.AutoTestCaseResult](docs/AutoTestCaseResult.md)
  - [TestitApiClient.AutoTestChangeViewModel](docs/AutoTestChangeViewModel.md)
  - [TestitApiClient.AutoTestChangeViewModelArrayChangedFieldViewModel](docs/AutoTestChangeViewModelArrayChangedFieldViewModel.md)
  - [TestitApiClient.AutoTestClassCountApiModel](docs/AutoTestClassCountApiModel.md)
@@ -500,6 +475,18 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.ConfigurationFilterApiModel](docs/ConfigurationFilterApiModel.md)
  - [TestitApiClient.ConfigurationFilterModel](docs/ConfigurationFilterModel.md)
  - [TestitApiClient.ConfigurationModel](docs/ConfigurationModel.md)
+ - [TestitApiClient.ConfigurationParameterApiModel](docs/ConfigurationParameterApiModel.md)
+ - [TestitApiClient.ConfigurationParameterApiResult](docs/ConfigurationParameterApiResult.md)
+ - [TestitApiClient.ConfigurationParameterPreviewApiResult](docs/ConfigurationParameterPreviewApiResult.md)
+ - [TestitApiClient.ConfigurationParameterPreviewApiResultCountReply](docs/ConfigurationParameterPreviewApiResultCountReply.md)
+ - [TestitApiClient.ConfigurationParameterPreviewApiResultGroup](docs/ConfigurationParameterPreviewApiResultGroup.md)
+ - [TestitApiClient.ConfigurationParameterPreviewApiResultGroupedReply](docs/ConfigurationParameterPreviewApiResultGroupedReply.md)
+ - [TestitApiClient.ConfigurationParameterPreviewApiResultIReply](docs/ConfigurationParameterPreviewApiResultIReply.md)
+ - [TestitApiClient.ConfigurationParameterPreviewApiResultReply](docs/ConfigurationParameterPreviewApiResultReply.md)
+ - [TestitApiClient.ConfigurationParameterProjectApiModel](docs/ConfigurationParameterProjectApiModel.md)
+ - [TestitApiClient.ConfigurationParameterValueApiModel](docs/ConfigurationParameterValueApiModel.md)
+ - [TestitApiClient.ConfigurationParameterValueApiResult](docs/ConfigurationParameterValueApiResult.md)
+ - [TestitApiClient.ConfigurationParameterValueApiResultApiCollectionPreview](docs/ConfigurationParameterValueApiResultApiCollectionPreview.md)
  - [TestitApiClient.ConfigurationPostModel](docs/ConfigurationPostModel.md)
  - [TestitApiClient.ConfigurationPutModel](docs/ConfigurationPutModel.md)
  - [TestitApiClient.ConfigurationSelectApiModel](docs/ConfigurationSelectApiModel.md)
@@ -518,6 +505,7 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.CreateStepApiModel](docs/CreateStepApiModel.md)
  - [TestitApiClient.CreateTagApiModel](docs/CreateTagApiModel.md)
  - [TestitApiClient.CreateTestPlanApiModel](docs/CreateTestPlanApiModel.md)
+ - [TestitApiClient.CreateTestRunAndFillByAutoTestCasesApiModel](docs/CreateTestRunAndFillByAutoTestCasesApiModel.md)
  - [TestitApiClient.CreateTestRunAndFillByAutoTestsApiModel](docs/CreateTestRunAndFillByAutoTestsApiModel.md)
  - [TestitApiClient.CreateTestRunAndFillByConfigurationsApiModel](docs/CreateTestRunAndFillByConfigurationsApiModel.md)
  - [TestitApiClient.CreateTestRunAndFillByWorkItemsApiModel](docs/CreateTestRunAndFillByWorkItemsApiModel.md)
@@ -525,11 +513,9 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.CreateUserApiModel](docs/CreateUserApiModel.md)
  - [TestitApiClient.CreateWorkItemApiModel](docs/CreateWorkItemApiModel.md)
  - [TestitApiClient.CreateWorkItemCommentApiModel](docs/CreateWorkItemCommentApiModel.md)
- - [TestitApiClient.CreateWorkItemPreviewsApiModel](docs/CreateWorkItemPreviewsApiModel.md)
  - [TestitApiClient.CreateWorkflowApiModel](docs/CreateWorkflowApiModel.md)
  - [TestitApiClient.CustomAttributeApiResult](docs/CustomAttributeApiResult.md)
  - [TestitApiClient.CustomAttributeChangeModel](docs/CustomAttributeChangeModel.md)
- - [TestitApiClient.CustomAttributeGetModel](docs/CustomAttributeGetModel.md)
  - [TestitApiClient.CustomAttributeModel](docs/CustomAttributeModel.md)
  - [TestitApiClient.CustomAttributeOptionApiResult](docs/CustomAttributeOptionApiResult.md)
  - [TestitApiClient.CustomAttributeOptionModel](docs/CustomAttributeOptionModel.md)
@@ -559,6 +545,7 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.ExternalFormModel](docs/ExternalFormModel.md)
  - [TestitApiClient.ExternalIssueApiField](docs/ExternalIssueApiField.md)
  - [TestitApiClient.ExternalIssueApiFieldSuggestion](docs/ExternalIssueApiFieldSuggestion.md)
+ - [TestitApiClient.ExternalIssueApiFieldSuggestionCountReply](docs/ExternalIssueApiFieldSuggestionCountReply.md)
  - [TestitApiClient.ExternalIssueApiFieldSuggestionGroup](docs/ExternalIssueApiFieldSuggestionGroup.md)
  - [TestitApiClient.ExternalIssueApiFieldSuggestionGroupedReply](docs/ExternalIssueApiFieldSuggestionGroupedReply.md)
  - [TestitApiClient.ExternalIssueApiFieldSuggestionIReply](docs/ExternalIssueApiFieldSuggestionIReply.md)
@@ -585,11 +572,10 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.FailureCategoryItemApiResult](docs/FailureCategoryItemApiResult.md)
  - [TestitApiClient.FailureCategoryModel](docs/FailureCategoryModel.md)
  - [TestitApiClient.FailureClassRegexApiResult](docs/FailureClassRegexApiResult.md)
+ - [TestitApiClient.FieldFilter](docs/FieldFilter.md)
  - [TestitApiClient.Filter](docs/Filter.md)
  - [TestitApiClient.FilterModel](docs/FilterModel.md)
  - [TestitApiClient.FilterOperator](docs/FilterOperator.md)
- - [TestitApiClient.GenerateWorkItemPreviewsApiModel](docs/GenerateWorkItemPreviewsApiModel.md)
- - [TestitApiClient.GenerateWorkItemPreviewsApiResult](docs/GenerateWorkItemPreviewsApiResult.md)
  - [TestitApiClient.GetAIServiceModelsApiModel](docs/GetAIServiceModelsApiModel.md)
  - [TestitApiClient.GetExternalFormApiResult](docs/GetExternalFormApiResult.md)
  - [TestitApiClient.GetExternalIssueSuggestionsApiModel](docs/GetExternalIssueSuggestionsApiModel.md)
@@ -611,12 +597,17 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.Int64RangeSelectorModel](docs/Int64RangeSelectorModel.md)
  - [TestitApiClient.IterationApiResult](docs/IterationApiResult.md)
  - [TestitApiClient.IterationModel](docs/IterationModel.md)
+ - [TestitApiClient.JsonElement](docs/JsonElement.md)
+ - [TestitApiClient.JsonValueKind](docs/JsonValueKind.md)
  - [TestitApiClient.Label](docs/Label.md)
  - [TestitApiClient.LabelApiModel](docs/LabelApiModel.md)
  - [TestitApiClient.LabelApiResult](docs/LabelApiResult.md)
  - [TestitApiClient.LabelShortModel](docs/LabelShortModel.md)
  - [TestitApiClient.LastTestResultApiResult](docs/LastTestResultApiResult.md)
  - [TestitApiClient.LastTestResultModel](docs/LastTestResultModel.md)
+ - [TestitApiClient.LayerApiModel](docs/LayerApiModel.md)
+ - [TestitApiClient.LayerApiResult](docs/LayerApiResult.md)
+ - [TestitApiClient.LayerSource](docs/LayerSource.md)
  - [TestitApiClient.LinkApiResult](docs/LinkApiResult.md)
  - [TestitApiClient.LinkCreateApiModel](docs/LinkCreateApiModel.md)
  - [TestitApiClient.LinkModel](docs/LinkModel.md)
@@ -631,6 +622,7 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.ManualRerunApiResult](docs/ManualRerunApiResult.md)
  - [TestitApiClient.ManualRerunSelectTestResultsApiModel](docs/ManualRerunSelectTestResultsApiModel.md)
  - [TestitApiClient.ManualRerunTestResultApiModel](docs/ManualRerunTestResultApiModel.md)
+ - [TestitApiClient.Mode](docs/Mode.md)
  - [TestitApiClient.NamedEntityApiModel](docs/NamedEntityApiModel.md)
  - [TestitApiClient.NotificationModel](docs/NotificationModel.md)
  - [TestitApiClient.NotificationQueryFilterModel](docs/NotificationQueryFilterModel.md)
@@ -649,8 +641,6 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.ParametersFilterApiModel](docs/ParametersFilterApiModel.md)
  - [TestitApiClient.PeriodViewModel](docs/PeriodViewModel.md)
  - [TestitApiClient.PeriodViewModelChangedFieldViewModel](docs/PeriodViewModelChangedFieldViewModel.md)
- - [TestitApiClient.PreviewsIssueLinkApiModel](docs/PreviewsIssueLinkApiModel.md)
- - [TestitApiClient.PreviewsIssueLinkApiResult](docs/PreviewsIssueLinkApiResult.md)
  - [TestitApiClient.ProblemDetails](docs/ProblemDetails.md)
  - [TestitApiClient.ProjectApiResult](docs/ProjectApiResult.md)
  - [TestitApiClient.ProjectAttributesFilterModel](docs/ProjectAttributesFilterModel.md)
@@ -665,8 +655,10 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.ProjectFailureCategoryGroupItemApiResult](docs/ProjectFailureCategoryGroupItemApiResult.md)
  - [TestitApiClient.ProjectFailureCategoryGroupItemApiResultReply](docs/ProjectFailureCategoryGroupItemApiResultReply.md)
  - [TestitApiClient.ProjectNameApiResult](docs/ProjectNameApiResult.md)
+ - [TestitApiClient.ProjectNameApiResultApiCollectionPreview](docs/ProjectNameApiResultApiCollectionPreview.md)
  - [TestitApiClient.ProjectSelectModel](docs/ProjectSelectModel.md)
  - [TestitApiClient.ProjectShortApiResult](docs/ProjectShortApiResult.md)
+ - [TestitApiClient.ProjectShortApiResultCountReply](docs/ProjectShortApiResultCountReply.md)
  - [TestitApiClient.ProjectShortApiResultGroup](docs/ProjectShortApiResultGroup.md)
  - [TestitApiClient.ProjectShortApiResultGroupedReply](docs/ProjectShortApiResultGroupedReply.md)
  - [TestitApiClient.ProjectShortApiResultIReply](docs/ProjectShortApiResultIReply.md)
@@ -684,6 +676,9 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.RerunsApiResult](docs/RerunsApiResult.md)
  - [TestitApiClient.RoleApiModel](docs/RoleApiModel.md)
  - [TestitApiClient.RoleApiModelApiCollection](docs/RoleApiModelApiCollection.md)
+ - [TestitApiClient.ScheduleAutoTestsReportImportApiModel](docs/ScheduleAutoTestsReportImportApiModel.md)
+ - [TestitApiClient.ScheduleAutoTestsReportImportsApiModel](docs/ScheduleAutoTestsReportImportsApiModel.md)
+ - [TestitApiClient.SearchConfigurationParametersApiModel](docs/SearchConfigurationParametersApiModel.md)
  - [TestitApiClient.SearchCustomAttributeTemplateGetModel](docs/SearchCustomAttributeTemplateGetModel.md)
  - [TestitApiClient.SearchExternalIssuesApiModel](docs/SearchExternalIssuesApiModel.md)
  - [TestitApiClient.SearchTestRunsApiModel](docs/SearchTestRunsApiModel.md)
@@ -812,6 +807,7 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.TestRunGroupByFailureClassApiResult](docs/TestRunGroupByFailureClassApiResult.md)
  - [TestitApiClient.TestRunGroupByStatusApiResult](docs/TestRunGroupByStatusApiResult.md)
  - [TestitApiClient.TestRunGroupByStatusTypeApiResult](docs/TestRunGroupByStatusTypeApiResult.md)
+ - [TestitApiClient.TestRunLaunchOptionApiModel](docs/TestRunLaunchOptionApiModel.md)
  - [TestitApiClient.TestRunNameApiResult](docs/TestRunNameApiResult.md)
  - [TestitApiClient.TestRunSelectApiModel](docs/TestRunSelectApiModel.md)
  - [TestitApiClient.TestRunShortApiResult](docs/TestRunShortApiResult.md)
@@ -821,6 +817,7 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.TestRunTestResultsSelectModel](docs/TestRunTestResultsSelectModel.md)
  - [TestitApiClient.TestRunV2ApiResult](docs/TestRunV2ApiResult.md)
  - [TestitApiClient.TestStatusApiResult](docs/TestStatusApiResult.md)
+ - [TestitApiClient.TestStatusApiResultCountReply](docs/TestStatusApiResultCountReply.md)
  - [TestitApiClient.TestStatusApiResultGroup](docs/TestStatusApiResultGroup.md)
  - [TestitApiClient.TestStatusApiResultGroupedReply](docs/TestStatusApiResultGroupedReply.md)
  - [TestitApiClient.TestStatusApiResultIReply](docs/TestStatusApiResultIReply.md)
@@ -898,6 +895,7 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.WorkItemGroupType](docs/WorkItemGroupType.md)
  - [TestitApiClient.WorkItemIdApiModel](docs/WorkItemIdApiModel.md)
  - [TestitApiClient.WorkItemIndexApiResult](docs/WorkItemIndexApiResult.md)
+ - [TestitApiClient.WorkItemLayerApiResult](docs/WorkItemLayerApiResult.md)
  - [TestitApiClient.WorkItemLikeModel](docs/WorkItemLikeModel.md)
  - [TestitApiClient.WorkItemLinkChangeViewModel](docs/WorkItemLinkChangeViewModel.md)
  - [TestitApiClient.WorkItemLinkChangeViewModelArrayChangedFieldViewModel](docs/WorkItemLinkChangeViewModelArrayChangedFieldViewModel.md)
@@ -914,8 +912,6 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.WorkItemParameterKeyApiModel](docs/WorkItemParameterKeyApiModel.md)
  - [TestitApiClient.WorkItemParameterKeyApiResult](docs/WorkItemParameterKeyApiResult.md)
  - [TestitApiClient.WorkItemParameterKeyModel](docs/WorkItemParameterKeyModel.md)
- - [TestitApiClient.WorkItemPreviewApiModel](docs/WorkItemPreviewApiModel.md)
- - [TestitApiClient.WorkItemPreviewStepApiModel](docs/WorkItemPreviewStepApiModel.md)
  - [TestitApiClient.WorkItemPriority](docs/WorkItemPriority.md)
  - [TestitApiClient.WorkItemPriorityApiModel](docs/WorkItemPriorityApiModel.md)
  - [TestitApiClient.WorkItemPriorityModel](docs/WorkItemPriorityModel.md)
@@ -939,11 +935,13 @@ Class | Method | HTTP request | Description
  - [TestitApiClient.WorkflowExistsByNameApiResult](docs/WorkflowExistsByNameApiResult.md)
  - [TestitApiClient.WorkflowProjectApiResult](docs/WorkflowProjectApiResult.md)
  - [TestitApiClient.WorkflowProjectApiResultApiCollectionPreview](docs/WorkflowProjectApiResultApiCollectionPreview.md)
+ - [TestitApiClient.WorkflowProjectApiResultCountReply](docs/WorkflowProjectApiResultCountReply.md)
  - [TestitApiClient.WorkflowProjectApiResultGroup](docs/WorkflowProjectApiResultGroup.md)
  - [TestitApiClient.WorkflowProjectApiResultGroupedReply](docs/WorkflowProjectApiResultGroupedReply.md)
  - [TestitApiClient.WorkflowProjectApiResultIReply](docs/WorkflowProjectApiResultIReply.md)
  - [TestitApiClient.WorkflowProjectApiResultReply](docs/WorkflowProjectApiResultReply.md)
  - [TestitApiClient.WorkflowShortApiResult](docs/WorkflowShortApiResult.md)
+ - [TestitApiClient.WorkflowShortApiResultCountReply](docs/WorkflowShortApiResultCountReply.md)
  - [TestitApiClient.WorkflowShortApiResultGroup](docs/WorkflowShortApiResultGroup.md)
  - [TestitApiClient.WorkflowShortApiResultGroupedReply](docs/WorkflowShortApiResultGroupedReply.md)
  - [TestitApiClient.WorkflowShortApiResultIReply](docs/WorkflowShortApiResultIReply.md)

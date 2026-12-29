@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The TestPlanGroupByStatusCode model module.
  * @module model/TestPlanGroupByStatusCode
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class TestPlanGroupByStatusCode {
     /**

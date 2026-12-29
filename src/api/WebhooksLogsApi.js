@@ -20,7 +20,7 @@ import WebhookLogApiResult from '../model/WebhookLogApiResult';
 /**
 * WebhooksLogs service.
 * @module api/WebhooksLogsApi
-* @version 7.3.0-TMS-5.8
+* @version 7.3.2-TMS-6.0
 */
 export default class WebhooksLogsApi {
 

@@ -13,6 +13,7 @@
 
 import ApiClient from '../ApiClient';
 import WorkflowShortApiResult from './WorkflowShortApiResult';
+import WorkflowShortApiResultCountReply from './WorkflowShortApiResultCountReply';
 import WorkflowShortApiResultGroup from './WorkflowShortApiResultGroup';
 import WorkflowShortApiResultGroupedReply from './WorkflowShortApiResultGroupedReply';
 import WorkflowShortApiResultReply from './WorkflowShortApiResultReply';
@@ -20,13 +21,13 @@ import WorkflowShortApiResultReply from './WorkflowShortApiResultReply';
 /**
  * The WorkflowShortApiResultIReply model module.
  * @module model/WorkflowShortApiResultIReply
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class WorkflowShortApiResultIReply {
     /**
      * Constructs a new <code>WorkflowShortApiResultIReply</code>.
      * @alias module:model/WorkflowShortApiResultIReply
-     * @param {(module:model/WorkflowShortApiResultGroupedReply|module:model/WorkflowShortApiResultReply)} instance The actual instance to initialize WorkflowShortApiResultIReply.
+     * @param {(module:model/WorkflowShortApiResultCountReply|module:model/WorkflowShortApiResultGroupedReply|module:model/WorkflowShortApiResultReply)} instance The actual instance to initialize WorkflowShortApiResultIReply.
      */
     constructor(instance = null) {
         if (instance === null) {
@@ -67,11 +68,27 @@ class WorkflowShortApiResultIReply {
             errorMessages.push("Failed to construct WorkflowShortApiResultGroupedReply: " + err)
         }
 
+        try {
+            if (typeof instance === "WorkflowShortApiResultCountReply") {
+                this.actualInstance = instance;
+            } else {
+                // plain JS object
+                // validate the object
+                WorkflowShortApiResultCountReply.validateJSON(instance); // throw an exception if no match
+                // create WorkflowShortApiResultCountReply from JS object
+                this.actualInstance = WorkflowShortApiResultCountReply.constructFromObject(instance);
+            }
+            match++;
+        } catch(err) {
+            // json data failed to deserialize into WorkflowShortApiResultCountReply
+            errorMessages.push("Failed to construct WorkflowShortApiResultCountReply: " + err)
+        }
+
         if (match > 1) {
-            throw new Error("Multiple matches found constructing `WorkflowShortApiResultIReply` with oneOf schemas WorkflowShortApiResultGroupedReply, WorkflowShortApiResultReply. Input: " + JSON.stringify(instance));
+            throw new Error("Multiple matches found constructing `WorkflowShortApiResultIReply` with oneOf schemas WorkflowShortApiResultCountReply, WorkflowShortApiResultGroupedReply, WorkflowShortApiResultReply. Input: " + JSON.stringify(instance));
         } else if (match === 0) {
             this.actualInstance = null; // clear the actual instance in case there are multiple matches
-            throw new Error("No match found constructing `WorkflowShortApiResultIReply` with oneOf schemas WorkflowShortApiResultGroupedReply, WorkflowShortApiResultReply. Details: " +
+            throw new Error("No match found constructing `WorkflowShortApiResultIReply` with oneOf schemas WorkflowShortApiResultCountReply, WorkflowShortApiResultGroupedReply, WorkflowShortApiResultReply. Details: " +
                             errorMessages.join(", "));
         } else { // only 1 match
             // the input is valid
@@ -90,16 +107,16 @@ class WorkflowShortApiResultIReply {
     }
 
     /**
-     * Gets the actual instance, which can be <code>WorkflowShortApiResultGroupedReply</code>, <code>WorkflowShortApiResultReply</code>.
-     * @return {(module:model/WorkflowShortApiResultGroupedReply|module:model/WorkflowShortApiResultReply)} The actual instance.
+     * Gets the actual instance, which can be <code>WorkflowShortApiResultCountReply</code>, <code>WorkflowShortApiResultGroupedReply</code>, <code>WorkflowShortApiResultReply</code>.
+     * @return {(module:model/WorkflowShortApiResultCountReply|module:model/WorkflowShortApiResultGroupedReply|module:model/WorkflowShortApiResultReply)} The actual instance.
      */
     getActualInstance() {
         return this.actualInstance;
     }
 
     /**
-     * Sets the actual instance, which can be <code>WorkflowShortApiResultGroupedReply</code>, <code>WorkflowShortApiResultReply</code>.
-     * @param {(module:model/WorkflowShortApiResultGroupedReply|module:model/WorkflowShortApiResultReply)} obj The actual instance.
+     * Sets the actual instance, which can be <code>WorkflowShortApiResultCountReply</code>, <code>WorkflowShortApiResultGroupedReply</code>, <code>WorkflowShortApiResultReply</code>.
+     * @param {(module:model/WorkflowShortApiResultCountReply|module:model/WorkflowShortApiResultGroupedReply|module:model/WorkflowShortApiResultReply)} obj The actual instance.
      */
     setActualInstance(obj) {
        this.actualInstance = WorkflowShortApiResultIReply.constructFromObject(obj).getActualInstance();
@@ -139,7 +156,7 @@ WorkflowShortApiResultIReply.prototype['data'] = undefined;
 WorkflowShortApiResultIReply.prototype['groups'] = undefined;
 
 
-WorkflowShortApiResultIReply.OneOf = ["WorkflowShortApiResultGroupedReply", "WorkflowShortApiResultReply"];
+WorkflowShortApiResultIReply.OneOf = ["WorkflowShortApiResultCountReply", "WorkflowShortApiResultGroupedReply", "WorkflowShortApiResultReply"];
 
 export default WorkflowShortApiResultIReply;
 

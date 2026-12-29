@@ -28,7 +28,7 @@ import WorkItemTypeModel from './WorkItemTypeModel';
 /**
  * The WorkItemModel model module.
  * @module model/WorkItemModel
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class WorkItemModel {
     /**
@@ -165,6 +165,9 @@ class WorkItemModel {
             }
             if (data.hasOwnProperty('globalId')) {
                 obj['globalId'] = ApiClient.convertToType(data['globalId'], 'Number');
+            }
+            if (data.hasOwnProperty('externalId')) {
+                obj['externalId'] = ApiClient.convertToType(data['externalId'], 'String');
             }
             if (data.hasOwnProperty('id')) {
                 obj['id'] = ApiClient.convertToType(data['id'], 'String');
@@ -309,6 +312,10 @@ class WorkItemModel {
         // ensure the json data is a string
         if (data['modifiedById'] && !(typeof data['modifiedById'] === 'string' || data['modifiedById'] instanceof String)) {
             throw new Error("Expected the field `modifiedById` to be a primitive type in the JSON string but got " + data['modifiedById']);
+        }
+        // ensure the json data is a string
+        if (data['externalId'] && !(typeof data['externalId'] === 'string' || data['externalId'] instanceof String)) {
+            throw new Error("Expected the field `externalId` to be a primitive type in the JSON string but got " + data['externalId']);
         }
         // ensure the json data is a string
         if (data['id'] && !(typeof data['id'] === 'string' || data['id'] instanceof String)) {
@@ -482,6 +489,11 @@ WorkItemModel.prototype['modifiedById'] = undefined;
  * @member {Number} globalId
  */
 WorkItemModel.prototype['globalId'] = undefined;
+
+/**
+ * @member {String} externalId
+ */
+WorkItemModel.prototype['externalId'] = undefined;
 
 /**
  * @member {String} id

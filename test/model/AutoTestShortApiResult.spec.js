@@ -54,6 +54,12 @@
       //expect(instance).to.be.a(TestitApiClient.AutoTestShortApiResult);
     });
 
+    it('should have the property globalId (base name: "globalId")', function() {
+      // uncomment below and update the code to test the property globalId
+      //var instance = new TestitApiClient.AutoTestShortApiResult();
+      //expect(instance).to.be();
+    });
+
     it('should have the property id (base name: "id")', function() {
       // uncomment below and update the code to test the property id
       //var instance = new TestitApiClient.AutoTestShortApiResult();
@@ -66,20 +72,20 @@
       //expect(instance).to.be();
     });
 
-    it('should have the property name (base name: "name")', function() {
-      // uncomment below and update the code to test the property name
-      //var instance = new TestitApiClient.AutoTestShortApiResult();
-      //expect(instance).to.be();
-    });
-
     it('should have the property externalId (base name: "externalId")', function() {
       // uncomment below and update the code to test the property externalId
       //var instance = new TestitApiClient.AutoTestShortApiResult();
       //expect(instance).to.be();
     });
 
-    it('should have the property globalId (base name: "globalId")', function() {
-      // uncomment below and update the code to test the property globalId
+    it('should have the property name (base name: "name")', function() {
+      // uncomment below and update the code to test the property name
+      //var instance = new TestitApiClient.AutoTestShortApiResult();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property autoTestCaseGlobalId (base name: "autoTestCaseGlobalId")', function() {
+      // uncomment below and update the code to test the property autoTestCaseGlobalId
       //var instance = new TestitApiClient.AutoTestShortApiResult();
       //expect(instance).to.be();
     });

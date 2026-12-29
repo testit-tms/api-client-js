@@ -13,6 +13,7 @@
 
 import ApiClient from '../ApiClient';
 import WorkflowProjectApiResult from './WorkflowProjectApiResult';
+import WorkflowProjectApiResultCountReply from './WorkflowProjectApiResultCountReply';
 import WorkflowProjectApiResultGroup from './WorkflowProjectApiResultGroup';
 import WorkflowProjectApiResultGroupedReply from './WorkflowProjectApiResultGroupedReply';
 import WorkflowProjectApiResultReply from './WorkflowProjectApiResultReply';
@@ -20,13 +21,13 @@ import WorkflowProjectApiResultReply from './WorkflowProjectApiResultReply';
 /**
  * The WorkflowProjectApiResultIReply model module.
  * @module model/WorkflowProjectApiResultIReply
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class WorkflowProjectApiResultIReply {
     /**
      * Constructs a new <code>WorkflowProjectApiResultIReply</code>.
      * @alias module:model/WorkflowProjectApiResultIReply
-     * @param {(module:model/WorkflowProjectApiResultGroupedReply|module:model/WorkflowProjectApiResultReply)} instance The actual instance to initialize WorkflowProjectApiResultIReply.
+     * @param {(module:model/WorkflowProjectApiResultCountReply|module:model/WorkflowProjectApiResultGroupedReply|module:model/WorkflowProjectApiResultReply)} instance The actual instance to initialize WorkflowProjectApiResultIReply.
      */
     constructor(instance = null) {
         if (instance === null) {
@@ -67,11 +68,27 @@ class WorkflowProjectApiResultIReply {
             errorMessages.push("Failed to construct WorkflowProjectApiResultGroupedReply: " + err)
         }
 
+        try {
+            if (typeof instance === "WorkflowProjectApiResultCountReply") {
+                this.actualInstance = instance;
+            } else {
+                // plain JS object
+                // validate the object
+                WorkflowProjectApiResultCountReply.validateJSON(instance); // throw an exception if no match
+                // create WorkflowProjectApiResultCountReply from JS object
+                this.actualInstance = WorkflowProjectApiResultCountReply.constructFromObject(instance);
+            }
+            match++;
+        } catch(err) {
+            // json data failed to deserialize into WorkflowProjectApiResultCountReply
+            errorMessages.push("Failed to construct WorkflowProjectApiResultCountReply: " + err)
+        }
+
         if (match > 1) {
-            throw new Error("Multiple matches found constructing `WorkflowProjectApiResultIReply` with oneOf schemas WorkflowProjectApiResultGroupedReply, WorkflowProjectApiResultReply. Input: " + JSON.stringify(instance));
+            throw new Error("Multiple matches found constructing `WorkflowProjectApiResultIReply` with oneOf schemas WorkflowProjectApiResultCountReply, WorkflowProjectApiResultGroupedReply, WorkflowProjectApiResultReply. Input: " + JSON.stringify(instance));
         } else if (match === 0) {
             this.actualInstance = null; // clear the actual instance in case there are multiple matches
-            throw new Error("No match found constructing `WorkflowProjectApiResultIReply` with oneOf schemas WorkflowProjectApiResultGroupedReply, WorkflowProjectApiResultReply. Details: " +
+            throw new Error("No match found constructing `WorkflowProjectApiResultIReply` with oneOf schemas WorkflowProjectApiResultCountReply, WorkflowProjectApiResultGroupedReply, WorkflowProjectApiResultReply. Details: " +
                             errorMessages.join(", "));
         } else { // only 1 match
             // the input is valid
@@ -90,16 +107,16 @@ class WorkflowProjectApiResultIReply {
     }
 
     /**
-     * Gets the actual instance, which can be <code>WorkflowProjectApiResultGroupedReply</code>, <code>WorkflowProjectApiResultReply</code>.
-     * @return {(module:model/WorkflowProjectApiResultGroupedReply|module:model/WorkflowProjectApiResultReply)} The actual instance.
+     * Gets the actual instance, which can be <code>WorkflowProjectApiResultCountReply</code>, <code>WorkflowProjectApiResultGroupedReply</code>, <code>WorkflowProjectApiResultReply</code>.
+     * @return {(module:model/WorkflowProjectApiResultCountReply|module:model/WorkflowProjectApiResultGroupedReply|module:model/WorkflowProjectApiResultReply)} The actual instance.
      */
     getActualInstance() {
         return this.actualInstance;
     }
 
     /**
-     * Sets the actual instance, which can be <code>WorkflowProjectApiResultGroupedReply</code>, <code>WorkflowProjectApiResultReply</code>.
-     * @param {(module:model/WorkflowProjectApiResultGroupedReply|module:model/WorkflowProjectApiResultReply)} obj The actual instance.
+     * Sets the actual instance, which can be <code>WorkflowProjectApiResultCountReply</code>, <code>WorkflowProjectApiResultGroupedReply</code>, <code>WorkflowProjectApiResultReply</code>.
+     * @param {(module:model/WorkflowProjectApiResultCountReply|module:model/WorkflowProjectApiResultGroupedReply|module:model/WorkflowProjectApiResultReply)} obj The actual instance.
      */
     setActualInstance(obj) {
        this.actualInstance = WorkflowProjectApiResultIReply.constructFromObject(obj).getActualInstance();
@@ -139,7 +156,7 @@ WorkflowProjectApiResultIReply.prototype['data'] = undefined;
 WorkflowProjectApiResultIReply.prototype['groups'] = undefined;
 
 
-WorkflowProjectApiResultIReply.OneOf = ["WorkflowProjectApiResultGroupedReply", "WorkflowProjectApiResultReply"];
+WorkflowProjectApiResultIReply.OneOf = ["WorkflowProjectApiResultCountReply", "WorkflowProjectApiResultGroupedReply", "WorkflowProjectApiResultReply"];
 
 export default WorkflowProjectApiResultIReply;
 

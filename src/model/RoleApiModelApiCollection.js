@@ -17,7 +17,7 @@ import RoleApiModel from './RoleApiModel';
 /**
  * The RoleApiModelApiCollection model module.
  * @module model/RoleApiModelApiCollection
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class RoleApiModelApiCollection {
     /**

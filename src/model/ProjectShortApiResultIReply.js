@@ -13,6 +13,7 @@
 
 import ApiClient from '../ApiClient';
 import ProjectShortApiResult from './ProjectShortApiResult';
+import ProjectShortApiResultCountReply from './ProjectShortApiResultCountReply';
 import ProjectShortApiResultGroup from './ProjectShortApiResultGroup';
 import ProjectShortApiResultGroupedReply from './ProjectShortApiResultGroupedReply';
 import ProjectShortApiResultReply from './ProjectShortApiResultReply';
@@ -20,13 +21,13 @@ import ProjectShortApiResultReply from './ProjectShortApiResultReply';
 /**
  * The ProjectShortApiResultIReply model module.
  * @module model/ProjectShortApiResultIReply
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class ProjectShortApiResultIReply {
     /**
      * Constructs a new <code>ProjectShortApiResultIReply</code>.
      * @alias module:model/ProjectShortApiResultIReply
-     * @param {(module:model/ProjectShortApiResultGroupedReply|module:model/ProjectShortApiResultReply)} instance The actual instance to initialize ProjectShortApiResultIReply.
+     * @param {(module:model/ProjectShortApiResultCountReply|module:model/ProjectShortApiResultGroupedReply|module:model/ProjectShortApiResultReply)} instance The actual instance to initialize ProjectShortApiResultIReply.
      */
     constructor(instance = null) {
         if (instance === null) {
@@ -67,11 +68,27 @@ class ProjectShortApiResultIReply {
             errorMessages.push("Failed to construct ProjectShortApiResultGroupedReply: " + err)
         }
 
+        try {
+            if (typeof instance === "ProjectShortApiResultCountReply") {
+                this.actualInstance = instance;
+            } else {
+                // plain JS object
+                // validate the object
+                ProjectShortApiResultCountReply.validateJSON(instance); // throw an exception if no match
+                // create ProjectShortApiResultCountReply from JS object
+                this.actualInstance = ProjectShortApiResultCountReply.constructFromObject(instance);
+            }
+            match++;
+        } catch(err) {
+            // json data failed to deserialize into ProjectShortApiResultCountReply
+            errorMessages.push("Failed to construct ProjectShortApiResultCountReply: " + err)
+        }
+
         if (match > 1) {
-            throw new Error("Multiple matches found constructing `ProjectShortApiResultIReply` with oneOf schemas ProjectShortApiResultGroupedReply, ProjectShortApiResultReply. Input: " + JSON.stringify(instance));
+            throw new Error("Multiple matches found constructing `ProjectShortApiResultIReply` with oneOf schemas ProjectShortApiResultCountReply, ProjectShortApiResultGroupedReply, ProjectShortApiResultReply. Input: " + JSON.stringify(instance));
         } else if (match === 0) {
             this.actualInstance = null; // clear the actual instance in case there are multiple matches
-            throw new Error("No match found constructing `ProjectShortApiResultIReply` with oneOf schemas ProjectShortApiResultGroupedReply, ProjectShortApiResultReply. Details: " +
+            throw new Error("No match found constructing `ProjectShortApiResultIReply` with oneOf schemas ProjectShortApiResultCountReply, ProjectShortApiResultGroupedReply, ProjectShortApiResultReply. Details: " +
                             errorMessages.join(", "));
         } else { // only 1 match
             // the input is valid
@@ -90,16 +107,16 @@ class ProjectShortApiResultIReply {
     }
 
     /**
-     * Gets the actual instance, which can be <code>ProjectShortApiResultGroupedReply</code>, <code>ProjectShortApiResultReply</code>.
-     * @return {(module:model/ProjectShortApiResultGroupedReply|module:model/ProjectShortApiResultReply)} The actual instance.
+     * Gets the actual instance, which can be <code>ProjectShortApiResultCountReply</code>, <code>ProjectShortApiResultGroupedReply</code>, <code>ProjectShortApiResultReply</code>.
+     * @return {(module:model/ProjectShortApiResultCountReply|module:model/ProjectShortApiResultGroupedReply|module:model/ProjectShortApiResultReply)} The actual instance.
      */
     getActualInstance() {
         return this.actualInstance;
     }
 
     /**
-     * Sets the actual instance, which can be <code>ProjectShortApiResultGroupedReply</code>, <code>ProjectShortApiResultReply</code>.
-     * @param {(module:model/ProjectShortApiResultGroupedReply|module:model/ProjectShortApiResultReply)} obj The actual instance.
+     * Sets the actual instance, which can be <code>ProjectShortApiResultCountReply</code>, <code>ProjectShortApiResultGroupedReply</code>, <code>ProjectShortApiResultReply</code>.
+     * @param {(module:model/ProjectShortApiResultCountReply|module:model/ProjectShortApiResultGroupedReply|module:model/ProjectShortApiResultReply)} obj The actual instance.
      */
     setActualInstance(obj) {
        this.actualInstance = ProjectShortApiResultIReply.constructFromObject(obj).getActualInstance();
@@ -139,7 +156,7 @@ ProjectShortApiResultIReply.prototype['data'] = undefined;
 ProjectShortApiResultIReply.prototype['groups'] = undefined;
 
 
-ProjectShortApiResultIReply.OneOf = ["ProjectShortApiResultGroupedReply", "ProjectShortApiResultReply"];
+ProjectShortApiResultIReply.OneOf = ["ProjectShortApiResultCountReply", "ProjectShortApiResultGroupedReply", "ProjectShortApiResultReply"];
 
 export default ProjectShortApiResultIReply;
 

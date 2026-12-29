@@ -28,7 +28,7 @@ import WorkflowShortApiResultIReply from '../model/WorkflowShortApiResultIReply'
 /**
 * Workflows service.
 * @module api/WorkflowsApi
-* @version 7.3.0-TMS-5.8
+* @version 7.3.2-TMS-6.0
 */
 export default class WorkflowsApi {
 

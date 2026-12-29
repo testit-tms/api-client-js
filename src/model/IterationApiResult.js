@@ -17,7 +17,7 @@ import ParameterShortApiResult from './ParameterShortApiResult';
 /**
  * The IterationApiResult model module.
  * @module model/IterationApiResult
- * @version 7.3.0-TMS-5.8
+ * @version 7.3.2-TMS-6.0
  */
 class IterationApiResult {
     /**

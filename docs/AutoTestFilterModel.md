@@ -26,5 +26,7 @@ Name | Type | Description | Notes
 **lastTestResultConfigurationIds** | **[String]** |  | [optional] 
 **tags** | **[String]** |  | [optional] 
 **excludeTags** | **[String]** |  | [optional] 
+**layers** | **[String]** |  | [optional] 
+**layerSources** | [**[LayerSource]**](LayerSource.md) |  | [optional] 
 
 
